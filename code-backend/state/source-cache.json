@@ -1430,12 +1430,12 @@
     ]
   },
   "models": {
-    "dataUpdatedAt": "2026-11-28T11:55:03Z",
+    "dataUpdatedAt": "2026-11-30T13:52:34Z",
     "rankings": {
       "source": "artificial-analysis",
       "sourceUrl": "https://artificialanalysis.ai/",
       "indexVersion": "5",
-      "updatedAt": "2026-11-28T11:55:03Z",
+      "updatedAt": "2026-11-30T13:52:34Z",
       "intelligence": [
         {
           "modelId": "claude-fable-5-2",
@@ -1533,58 +1533,58 @@
           "rank": 19
         },
         {
+          "modelId": "step-5",
+          "score": 40.4,
+          "rank": 20
+        },
+        {
           "modelId": "muse-spark-1-3",
           "score": 36.6,
-          "rank": 20
+          "rank": 21
         },
         {
           "modelId": "claude-haiku-5-5",
           "score": 36.5,
-          "rank": 21
+          "rank": 22
         },
         {
           "modelId": "muse-ember",
           "score": 36.1,
-          "rank": 22
+          "rank": 23
         },
         {
           "modelId": "grok-4-7",
           "score": 35.4,
-          "rank": 23
+          "rank": 24
         },
         {
           "modelId": "tencent-hy4",
           "score": 34.6,
-          "rank": 24
+          "rank": 25
         },
         {
           "modelId": "qwen3-8-max",
           "score": 33.7,
-          "rank": 25
+          "rank": 26
         },
         {
           "modelId": "deepseek-v4-1-flash-1017",
           "score": 32.4,
-          "rank": 26
+          "rank": 27
         },
         {
           "modelId": "gpt-5-6-terra",
           "score": 32.2,
-          "rank": 27
+          "rank": 28
         },
         {
           "modelId": "glm-5-3",
           "score": 31.6,
-          "rank": 28
+          "rank": 29
         },
         {
           "modelId": "ernie-5-5-flash",
           "score": 31.3,
-          "rank": 29
-        },
-        {
-          "modelId": "grok-4-6-xhigh",
-          "score": 31,
           "rank": 30
         }
       ],
@@ -1601,7 +1601,7 @@
         "outputCost": 50.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1-xhigh",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "claude-fable-5-2",
@@ -1613,7 +1613,7 @@
         "outputCost": 40.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "claude-haiku-5-5",
@@ -1625,7 +1625,7 @@
         "outputCost": 0.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "claude-opus-5",
@@ -1637,7 +1637,7 @@
         "outputCost": 25.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "claude-opus-5-5",
@@ -1649,7 +1649,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "claude-sonnet-5-5",
@@ -1661,7 +1661,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "deepseek-v4-1-flash-1017",
@@ -1673,7 +1673,7 @@
         "outputCost": 1.2,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "ernie-5-5-flash",
@@ -1685,7 +1685,7 @@
         "outputCost": 1.13,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/ernie-5-5-flash",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gemini-4-argon",
@@ -1697,7 +1697,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gemini-4-carbon",
@@ -1709,7 +1709,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gemini-4-hydrogen",
@@ -1721,7 +1721,7 @@
         "outputCost": 7.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gemini-4-neon",
@@ -1733,7 +1733,7 @@
         "outputCost": 15.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "glm-5-3",
@@ -1745,7 +1745,7 @@
         "outputCost": 4.4,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/glm-5-3",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gpt-5-6-terra",
@@ -1757,7 +1757,7 @@
         "outputCost": 12.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-terra",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gpt-6-1-sol",
@@ -1769,7 +1769,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gpt-6-1-terra",
@@ -1781,7 +1781,7 @@
         "outputCost": 5.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gpt-6-2-astra",
@@ -1793,7 +1793,7 @@
         "outputCost": 40.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gpt-6-2-sol",
@@ -1805,7 +1805,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gpt-6-astra",
@@ -1817,7 +1817,7 @@
         "outputCost": 50.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "gpt-6-sol",
@@ -1829,19 +1829,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
-      },
-      {
-        "id": "grok-4-6-xhigh",
-        "name": "Grok 4.6",
-        "vendor": "SpaceXAI",
-        "aaId": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
-        "releasedAt": "2026-08-12",
-        "inputCost": 2.0,
-        "outputCost": 6.0,
-        "priceSource": "artificial-analysis",
-        "priceSourceUrl": "https://artificialanalysis.ai/models/grok-4-6-xhigh",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "grok-4-7",
@@ -1853,7 +1841,7 @@
         "outputCost": 6.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/grok-4-7",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "kimi-k3-1-pro",
@@ -1865,7 +1853,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "muse-ember",
@@ -1877,7 +1865,7 @@
         "outputCost": 0.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/muse-ember",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "muse-spark-1-3",
@@ -1889,7 +1877,7 @@
         "outputCost": 4.25,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "muse-wonder",
@@ -1901,7 +1889,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "muse-wonder-full",
@@ -1925,7 +1913,7 @@
         "outputCost": 6.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "qwen4-max",
@@ -1937,7 +1925,19 @@
         "outputCost": 4.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
+      },
+      {
+        "id": "step-5",
+        "name": "Step 5",
+        "vendor": "StepFun",
+        "aaId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "releasedAt": "2026-11-30",
+        "inputCost": 1.0,
+        "outputCost": 2.7,
+        "priceSource": "artificial-analysis",
+        "priceSourceUrl": "https://artificialanalysis.ai/models/step-5",
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       },
       {
         "id": "tencent-hy4",
@@ -1949,7 +1949,7 @@
         "outputCost": 2.501,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/tencent-hy4",
-        "priceUpdatedAt": "2026-11-28T11:55:03Z"
+        "priceUpdatedAt": "2026-11-30T13:52:34Z"
       }
     ],
     "plans": [
@@ -2401,24 +2401,24 @@
         "status": "available",
         "source": "official",
         "sourceUrl": "https://www.xfyun.cn/doc/spark/CodingPlan.html",
-        "updatedAt": "2026-11-28",
+        "updatedAt": "2026-11-30",
         "checkMethod": "auto"
       }
     ]
   },
   "github": {
     "source": "github-trending",
-    "dataUpdatedAt": "2026-11-28T11:55:03Z",
+    "dataUpdatedAt": "2026-11-30T13:52:34Z",
     "week": {
       "period": "weekly",
       "sourceUrl": "https://github.com/trending?since=weekly",
-      "fetchedAt": "2026-11-28T11:55:03Z",
+      "fetchedAt": "2026-11-30T13:52:34Z",
       "items": [
         {
           "repo": "mvanhorn/last30days-skill",
           "sourceRank": 1,
-          "stars": 76582,
-          "periodStars": 5072,
+          "stars": 77921,
+          "periodStars": 4898,
           "language": "Python",
           "description": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
           "url": "https://github.com/mvanhorn/last30days-skill"
@@ -2426,8 +2426,8 @@
         {
           "repo": "jingyaogong/minimind",
           "sourceRank": 7,
-          "stars": 72404,
-          "periodStars": 4688,
+          "stars": 73456,
+          "periodStars": 4471,
           "language": "Python",
           "description": "从零训练一个 6400 万参数的小型 LLM，只需约 2 小时。",
           "url": "https://github.com/jingyaogong/minimind"
@@ -2435,8 +2435,8 @@
         {
           "repo": "anthropics/skills",
           "sourceRank": 6,
-          "stars": 201707,
-          "periodStars": 3556,
+          "stars": 202610,
+          "periodStars": 3478,
           "language": "Python",
           "description": "Agent Skills 的公开仓库",
           "url": "https://github.com/anthropics/skills"
@@ -2444,8 +2444,8 @@
         {
           "repo": "google-labs-code/stitch-skills",
           "sourceRank": 2,
-          "stars": 13731,
-          "periodStars": 2616,
+          "stars": 14678,
+          "periodStars": 2387,
           "language": "TypeScript",
           "description": "配合 Stitch MCP 服务器使用的 Agent Skills 库，每个技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体",
           "url": "https://github.com/google-labs-code/stitch-skills"
@@ -2453,98 +2453,89 @@
         {
           "repo": "alibaba/open-code-review",
           "sourceRank": 1,
-          "stars": 56998,
-          "periodStars": 2335,
+          "stars": 57391,
+          "periodStars": 1958,
           "language": "Go",
           "description": "阿里大规模实战检验的代码审查工具：确定性流水线 + LLM Agent 混合架构，行级精确评论，内置多语言规则集（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI / Anthropic。",
           "url": "https://github.com/alibaba/open-code-review"
         },
         {
-          "repo": "GoogleChrome/modern-web-guidance-src",
-          "sourceRank": 3,
-          "stars": 11543,
-          "periodStars": 2008,
-          "language": "TypeScript",
-          "description": "让编码智能体及时掌握最新 Web 最佳实践",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
-        },
-        {
-          "repo": "Likely7/Veyra-NRVideo",
-          "sourceRank": 2,
-          "stars": 6361,
-          "periodStars": 1815,
-          "language": "C++",
-          "description": "借助 DLSS 5 让 PS5 GTA6 达到 120FPS。一款 Windows 视频播放与采集增强工具，支持视频、图像和采集卡源的实时预览，结合 AI 超分辨率、DLSS5 图像增强与帧生成，带来新一代视觉体验。",
-          "url": "https://github.com/Likely7/Veyra-NRVideo"
-        },
-        {
           "repo": "addyosmani/agent-skills",
           "sourceRank": 8,
-          "stars": 120867,
-          "periodStars": 1481,
+          "stars": 121512,
+          "periodStars": 1681,
           "language": "JavaScript",
           "description": "面向 AI 编程 Agent 的生产级工程技能集。",
           "url": "https://github.com/addyosmani/agent-skills"
         },
         {
+          "repo": "GoogleChrome/modern-web-guidance-src",
+          "sourceRank": 3,
+          "stars": 11919,
+          "periodStars": 1662,
+          "language": "TypeScript",
+          "description": "让编码智能体及时掌握最新 Web 最佳实践",
+          "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+        },
+        {
           "repo": "vercel-labs/agent-browser",
           "sourceRank": 1,
-          "stars": 54393,
-          "periodStars": 1300,
+          "stars": 54740,
+          "periodStars": 1290,
           "language": "Rust",
           "description": "面向 AI 智能体的浏览器自动化 CLI",
           "url": "https://github.com/vercel-labs/agent-browser"
         },
         {
-          "repo": "dream-num/univer",
-          "sourceRank": 8,
-          "stars": 32044,
-          "periodStars": 1280,
-          "language": "TypeScript",
-          "description": "使用 Univer Office SDK 构建你自己的 AI 办公套件。将编辑、计算、协作与文件处理能力集成到产品中，面向人与 AI 智能体。基于可扩展的开源核心。",
-          "url": "https://github.com/dream-num/univer"
-        },
-        {
-          "repo": "openvinotoolkit/openvino",
-          "sourceRank": 9,
-          "stars": 12990,
-          "periodStars": 1227,
+          "repo": "Likely7/Veyra-NRVideo",
+          "sourceRank": 2,
+          "stars": 6538,
+          "periodStars": 1247,
           "language": "C++",
-          "description": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
-          "url": "https://github.com/openvinotoolkit/openvino"
-        },
-        {
-          "repo": "ChromeDevTools/chrome-devtools-mcp",
-          "sourceRank": 5,
-          "stars": 59670,
-          "periodStars": 1150,
-          "language": "TypeScript",
-          "description": "面向编码智能体的 Chrome DevTools",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          "description": "借助 DLSS 5 让 PS5 GTA6 达到 120FPS。一款 Windows 视频播放与采集增强工具，支持视频、图像和采集卡源的实时预览，结合 AI 超分辨率、DLSS5 图像增强与帧生成，带来新一代视觉体验。",
+          "url": "https://github.com/Likely7/Veyra-NRVideo"
         },
         {
           "repo": "Anil-matcha/Open-Generative-AI",
           "sourceRank": 1,
-          "stars": 36635,
-          "periodStars": 1066,
+          "stars": 36972,
+          "periodStars": 1200,
           "language": "JavaScript",
           "description": "无审查的开源 AI 视频平台替代方案，免费 AI 图像与视频生成工作室，支持 600+ 模型（Flux、Midjourney、Kling、Sora、Veo），无内容过滤，可自托管，MIT 许可。",
           "url": "https://github.com/Anil-matcha/Open-Generative-AI"
         },
         {
-          "repo": "Tencent/LoopForge",
+          "repo": "openvinotoolkit/openvino",
+          "sourceRank": 9,
+          "stars": 13238,
+          "periodStars": 1098,
+          "language": "C++",
+          "description": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
+          "url": "https://github.com/openvinotoolkit/openvino"
+        },
+        {
+          "repo": "dream-num/univer",
+          "sourceRank": 8,
+          "stars": 32218,
+          "periodStars": 1068,
+          "language": "TypeScript",
+          "description": "使用 Univer Office SDK 构建你自己的 AI 办公套件。将编辑、计算、协作与文件处理能力集成到产品中，面向人与 AI 智能体。基于可扩展的开源核心。",
+          "url": "https://github.com/dream-num/univer"
+        },
+        {
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
           "sourceRank": 5,
-          "stars": 6114,
-          "periodStars": 1044,
-          "language": "Go",
-          "description": "自托管编码代理交付工作流。用脚本和人工审批门编排 CodeBuddy、Codex 与 Claude Code。含面向编码助手的本地工作流。",
-          "url": "https://github.com/Tencent/LoopForge"
+          "stars": 59906,
+          "periodStars": 1061,
+          "language": "TypeScript",
+          "description": "面向编码智能体的 Chrome DevTools",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
         },
         {
           "repo": "ggml-org/llama.cpp",
           "sourceRank": 3,
-          "stars": 136466,
-          "periodStars": 1032,
+          "stars": 136724,
+          "periodStars": 1005,
           "language": "C++",
           "description": "用 C/C++ 实现的大模型推理引擎。",
           "url": "https://github.com/ggml-org/llama.cpp"
@@ -2552,17 +2543,26 @@
         {
           "repo": "CopilotKit/OpenBot",
           "sourceRank": 17,
-          "stars": 13854,
-          "periodStars": 754,
+          "stars": 14064,
+          "periodStars": 826,
           "language": "TypeScript",
           "description": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前决定、执行后记录。可接入任意 AG-UI 代理。",
           "url": "https://github.com/CopilotKit/OpenBot"
         },
         {
+          "repo": "Tencent/LoopForge",
+          "sourceRank": 5,
+          "stars": 6284,
+          "periodStars": 742,
+          "language": "Go",
+          "description": "自托管编码代理交付工作流。用脚本和人工审批门编排 CodeBuddy、Codex 与 Claude Code。含面向编码助手的本地工作流。",
+          "url": "https://github.com/Tencent/LoopForge"
+        },
+        {
           "repo": "rasbt/LLMs-from-scratch",
-          "sourceRank": 19,
-          "stars": 109175,
-          "periodStars": 471,
+          "sourceRank": 20,
+          "stars": 109336,
+          "periodStars": 495,
           "language": "Jupyter Notebook",
           "description": "从零开始，用 PyTorch 逐步实现类似 ChatGPT 的大语言模型",
           "url": "https://github.com/rasbt/LLMs-from-scratch"
@@ -2570,107 +2570,107 @@
         {
           "repo": "metadist/synaplan",
           "sourceRank": 2,
-          "stars": 1282,
-          "periodStars": 282,
+          "stars": 1351,
+          "periodStars": 255,
           "language": "PHP",
           "description": "掌控流程：一个开源 AI 平台，整合知识、模型与渠道——网页、WhatsApp、邮件、Outlook、Nextcloud 和 ownCloud。本地与云端模型并行，每条回答均显示成本。",
           "url": "https://github.com/metadist/synaplan"
         },
         {
-          "repo": "opensandbox-group/OpenSandbox",
-          "sourceRank": 6,
-          "stars": 17994,
-          "periodStars": 274,
-          "language": "Go",
-          "description": "面向 AI 代理的安全、快速、可扩展沙箱运行时。",
-          "url": "https://github.com/opensandbox-group/OpenSandbox"
-        },
-        {
           "repo": "PostHog/posthog",
           "sourceRank": 14,
-          "stars": 41214,
-          "periodStars": 231,
+          "stars": 41256,
+          "periodStars": 246,
           "language": "Python",
           "description": "PostHog 是构建自主运行产品的领先平台。开发者工具涵盖 AI 可观测性、分析、会话回放、功能开关、实验、错误追踪、日志等，捕获代理诊断问题、发现机会和交付修复所需的全部上下文。可通过 Slack、网页、桌面或 MCP 统一操控。",
           "url": "https://github.com/PostHog/posthog"
         },
         {
+          "repo": "opensandbox-group/OpenSandbox",
+          "sourceRank": 6,
+          "stars": 18024,
+          "periodStars": 223,
+          "language": "Go",
+          "description": "面向 AI 代理的安全、快速、可扩展沙箱运行时。",
+          "url": "https://github.com/opensandbox-group/OpenSandbox"
+        },
+        {
           "repo": "google-labs-code/design.md",
           "sourceRank": 18,
-          "stars": 29192,
-          "periodStars": 211,
+          "stars": 29226,
+          "periodStars": 197,
           "language": "TypeScript",
           "description": "一种向编码代理描述视觉标识的格式规范。DESIGN.md 让代理对设计系统形成持久、结构化的理解。",
           "url": "https://github.com/google-labs-code/design.md"
         },
         {
-          "repo": "microsoft/BitNet",
-          "sourceRank": 6,
-          "stars": 42514,
-          "periodStars": 200,
-          "language": "C++",
-          "description": "1-bit LLM 官方推理框架",
-          "url": "https://github.com/microsoft/BitNet"
-        },
-        {
           "repo": "QwenLM/qwen-code",
           "sourceRank": 10,
-          "stars": 31001,
-          "periodStars": 193,
+          "stars": 31048,
+          "periodStars": 186,
           "language": "TypeScript",
           "description": "一个运行在终端中的开源 AI 编码代理。",
           "url": "https://github.com/QwenLM/qwen-code"
         },
         {
-          "repo": "microsoft/PyRIT",
-          "sourceRank": 10,
-          "stars": 5160,
-          "periodStars": 166,
-          "language": "Python",
-          "description": "微软开源 AI 红队测试工具包。通过自动扫描、自适应多轮攻击和 Web UI 测试生成式 AI 系统。",
-          "url": "https://github.com/microsoft/PyRIT"
-        },
-        {
-          "repo": "MoFeng2223/BrimDeck",
-          "sourceRank": 9,
-          "stars": 1022,
-          "periodStars": 149,
-          "language": "C#",
-          "description": "Windows 11 灵动岛，支持 AI 编码工具配额、用量追踪、音乐控制等。",
-          "url": "https://github.com/MoFeng2223/BrimDeck"
-        },
-        {
           "repo": "runkids/skillshare",
           "sourceRank": 4,
-          "stars": 3400,
-          "periodStars": 133,
+          "stars": 3483,
+          "periodStars": 182,
           "language": "Go",
           "description": "📚 一条命令将技能、智能体、MCP、插件同步到所有 AI CLI 工具，简化团队共享。",
           "url": "https://github.com/runkids/skillshare"
         },
         {
-          "repo": "jeecgboot/JeecgBoot",
-          "sourceRank": 3,
-          "stars": 48657,
-          "periodStars": 120,
-          "language": "Java",
-          "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
-          "url": "https://github.com/jeecgboot/JeecgBoot"
+          "repo": "MoFeng2223/BrimDeck",
+          "sourceRank": 10,
+          "stars": 1081,
+          "periodStars": 177,
+          "language": "C#",
+          "description": "Windows 11 灵动岛，支持 AI 编码工具配额、用量追踪、音乐控制等。",
+          "url": "https://github.com/MoFeng2223/BrimDeck"
+        },
+        {
+          "repo": "microsoft/PyRIT",
+          "sourceRank": 10,
+          "stars": 5201,
+          "periodStars": 164,
+          "language": "Python",
+          "description": "微软开源 AI 红队测试工具包。通过自动扫描、自适应多轮攻击和 Web UI 测试生成式 AI 系统。",
+          "url": "https://github.com/microsoft/PyRIT"
+        },
+        {
+          "repo": "microsoft/BitNet",
+          "sourceRank": 6,
+          "stars": 42550,
+          "periodStars": 145,
+          "language": "C++",
+          "description": "1-bit LLM 官方推理框架",
+          "url": "https://github.com/microsoft/BitNet"
         },
         {
           "repo": "datawhalechina/happy-llm",
-          "sourceRank": 16,
-          "stars": 35131,
-          "periodStars": 115,
+          "sourceRank": 17,
+          "stars": 35166,
+          "periodStars": 106,
           "language": "Jupyter Notebook",
           "description": "📚 从零开始构建大模型",
           "url": "https://github.com/datawhalechina/happy-llm"
         },
         {
+          "repo": "jeecgboot/JeecgBoot",
+          "sourceRank": 3,
+          "stars": 48678,
+          "periodStars": 106,
+          "language": "Java",
+          "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
+          "url": "https://github.com/jeecgboot/JeecgBoot"
+        },
+        {
           "repo": "ggml-org/ggml",
           "sourceRank": 5,
-          "stars": 16242,
-          "periodStars": 107,
+          "stars": 16258,
+          "periodStars": 95,
           "language": "C++",
           "description": "面向机器学习的张量库",
           "url": "https://github.com/ggml-org/ggml"
@@ -2678,8 +2678,8 @@
         {
           "repo": "kagent-dev/kagent",
           "sourceRank": 8,
-          "stars": 4570,
-          "periodStars": 96,
+          "stars": 4587,
+          "periodStars": 89,
           "language": "Go",
           "description": "云原生智能体 AI | Discord：https://bit.ly/kagentdiscord",
           "url": "https://github.com/kagent-dev/kagent"
@@ -2689,103 +2689,103 @@
     "month": {
       "period": "monthly",
       "sourceUrl": "https://github.com/trending?since=monthly",
-      "fetchedAt": "2026-11-28T11:55:03Z",
+      "fetchedAt": "2026-11-30T13:52:34Z",
       "items": [
         {
           "repo": "cloudflare/security-audit-skill",
           "sourceRank": 1,
-          "stars": 79430,
-          "periodStars": 30171,
+          "stars": 80369,
+          "periodStars": 27928,
           "language": "JavaScript",
           "description": "面向编码代理的技能，用于多阶段安全审计，产出可独立验证、机器可读的结果",
           "url": "https://github.com/cloudflare/security-audit-skill"
         },
         {
-          "repo": "pbakaus/impeccable",
-          "sourceRank": 1,
-          "stars": 118285,
-          "periodStars": 28497,
-          "language": "Rust",
-          "description": "让 AI 工具在设计中表现更佳的设计语言。",
-          "url": "https://github.com/pbakaus/impeccable"
-        },
-        {
           "repo": "vercel-labs/agent-desktop",
           "sourceRank": 7,
-          "stars": 27184,
-          "periodStars": 25411,
+          "stars": 27493,
+          "periodStars": 25694,
           "language": "Rust",
           "description": "面向 AI 智能体的计算机使用 CLI",
           "url": "https://github.com/vercel-labs/agent-desktop"
         },
         {
+          "repo": "pbakaus/impeccable",
+          "sourceRank": 1,
+          "stars": 119305,
+          "periodStars": 24980,
+          "language": "Rust",
+          "description": "让 AI 工具在设计中表现更佳的设计语言。",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
           "repo": "Nutlope/hallmark",
           "sourceRank": 1,
-          "stars": 62285,
-          "periodStars": 24421,
+          "stars": 63336,
+          "periodStars": 21544,
           "language": "CSS",
           "description": "面向 Claude Code、Cursor 和 Codex 的反 AI 套路设计技能",
           "url": "https://github.com/Nutlope/hallmark"
         },
         {
-          "repo": "heygen-com/hyperframes",
-          "sourceRank": 6,
-          "stars": 91774,
-          "periodStars": 18066,
-          "language": "TypeScript",
-          "description": "编写 HTML。渲染视频。为代理而构建。",
-          "url": "https://github.com/heygen-com/hyperframes"
-        },
-        {
           "repo": "anthropics/skills",
           "sourceRank": 1,
-          "stars": 201707,
-          "periodStars": 17791,
+          "stars": 202610,
+          "periodStars": 18120,
           "language": "Python",
           "description": "Agent Skills 的公开仓库",
           "url": "https://github.com/anthropics/skills"
         },
         {
+          "repo": "heygen-com/hyperframes",
+          "sourceRank": 6,
+          "stars": 93073,
+          "periodStars": 17617,
+          "language": "TypeScript",
+          "description": "编写 HTML。渲染视频。为代理而构建。",
+          "url": "https://github.com/heygen-com/hyperframes"
+        },
+        {
           "repo": "tashfeenahmed/freellmapi",
           "sourceRank": 11,
-          "stars": 59527,
-          "periodStars": 16970,
+          "stars": 60504,
+          "periodStars": 16696,
           "language": "TypeScript",
           "description": "每月 74 亿 token 的免费通道：聚合 34 家免费 LLM 供应商、635 个免费模型端点，统一到单个 /v1 接口，支持智能路由与自动故障转移，仅供个人试验。",
           "url": "https://github.com/tashfeenahmed/freellmapi"
         },
         {
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "sourceRank": 8,
+          "stars": 156182,
+          "periodStars": 13912,
+          "language": "Python",
+          "description": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
           "repo": "mvanhorn/last30days-skill",
-          "sourceRank": 12,
-          "stars": 76582,
-          "periodStars": 10883,
+          "sourceRank": 13,
+          "stars": 77921,
+          "periodStars": 11715,
           "language": "Python",
           "description": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
           "url": "https://github.com/mvanhorn/last30days-skill"
         },
         {
           "repo": "harry0703/MoneyPrinterTurbo",
-          "sourceRank": 15,
-          "stars": 146092,
-          "periodStars": 10857,
+          "sourceRank": 16,
+          "stars": 146786,
+          "periodStars": 10850,
           "language": "Python",
           "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
           "url": "https://github.com/harry0703/MoneyPrinterTurbo"
         },
         {
-          "repo": "AgriciDaniel/claude-seo",
-          "sourceRank": 5,
-          "stars": 32961,
-          "periodStars": 10462,
-          "language": "Python",
-          "description": "Claude Code 通用 SEO 技能。26 个子技能与 19 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链、本地 SEO、电商、国际 SEO、Google API 及 PDF/Excel 报告。9 个可选扩展用于实时 SEO 数据。",
-          "url": "https://github.com/AgriciDaniel/claude-seo"
-        },
-        {
           "repo": "addyosmani/agent-skills",
           "sourceRank": 14,
-          "stars": 120867,
-          "periodStars": 10141,
+          "stars": 121512,
+          "periodStars": 10033,
           "language": "JavaScript",
           "description": "面向 AI 编程 Agent 的生产级工程技能集。",
           "url": "https://github.com/addyosmani/agent-skills"
@@ -2793,26 +2793,35 @@
         {
           "repo": "vercel-labs/agent-browser",
           "sourceRank": 2,
-          "stars": 54393,
-          "periodStars": 9765,
+          "stars": 54740,
+          "periodStars": 9951,
           "language": "Rust",
           "description": "面向 AI 智能体的浏览器自动化 CLI",
           "url": "https://github.com/vercel-labs/agent-browser"
         },
         {
+          "repo": "AgriciDaniel/claude-seo",
+          "sourceRank": 5,
+          "stars": 33455,
+          "periodStars": 9620,
+          "language": "Python",
+          "description": "Claude Code 通用 SEO 技能。26 个子技能与 19 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链、本地 SEO、电商、国际 SEO、Google API 及 PDF/Excel 报告。9 个可选扩展用于实时 SEO 数据。",
+          "url": "https://github.com/AgriciDaniel/claude-seo"
+        },
+        {
           "repo": "xerj-org/xerj",
           "sourceRank": 10,
-          "stars": 22445,
-          "periodStars": 7954,
+          "stars": 22893,
+          "periodStars": 8301,
           "language": "Rust",
           "description": "XERJ 是 AI 搜索数据的新方式。其自动索引能力让智能体无需 grep 和 sed 的 token 浪费即可了解你的数据。一条命令即可索引代码、文档、日志和 PDF，用于搜索、RAG、安全审计和智能体记忆，token 消耗比 grep 少 40 倍。兼容 Elasticsearch，现有客户端可直接使用。",
           "url": "https://github.com/xerj-org/xerj"
         },
         {
           "repo": "TauricResearch/TradingAgents",
-          "sourceRank": 9,
-          "stars": 123985,
-          "periodStars": 7212,
+          "sourceRank": 10,
+          "stars": 124186,
+          "periodStars": 6330,
           "language": "TypeScript",
           "description": "TradingAgents：多智能体 LLM 金融交易框架",
           "url": "https://github.com/TauricResearch/TradingAgents"
@@ -2820,8 +2829,8 @@
         {
           "repo": "CopilotKit/OpenBot",
           "sourceRank": 8,
-          "stars": 13854,
-          "periodStars": 6546,
+          "stars": 14064,
+          "periodStars": 6221,
           "language": "TypeScript",
           "description": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前决定、执行后记录。可接入任意 AG-UI 代理。",
           "url": "https://github.com/CopilotKit/OpenBot"
@@ -2829,53 +2838,44 @@
         {
           "repo": "Likely7/Veyra-NRVideo",
           "sourceRank": 5,
-          "stars": 6361,
-          "periodStars": 5446,
+          "stars": 6538,
+          "periodStars": 5621,
           "language": "C++",
           "description": "借助 DLSS 5 让 PS5 GTA6 达到 120FPS。一款 Windows 视频播放与采集增强工具，支持视频、图像和采集卡源的实时预览，结合 AI 超分辨率、DLSS5 图像增强与帧生成，带来新一代视觉体验。",
           "url": "https://github.com/Likely7/Veyra-NRVideo"
         },
         {
-          "repo": "NVIDIA/SkillSpector",
-          "sourceRank": 10,
-          "stars": 28002,
-          "periodStars": 5300,
-          "language": "Python",
-          "description": "AI 智能体技能安全扫描器。在安装 Claude Code、Codex 和 MCP 技能前，检测漏洞、恶意模式、安全风险、提示注入、数据外泄与供应链风险。",
-          "url": "https://github.com/NVIDIA/SkillSpector"
-        },
-        {
-          "repo": "ggml-org/llama.cpp",
-          "sourceRank": 11,
-          "stars": 136466,
-          "periodStars": 5135,
-          "language": "C++",
-          "description": "用 C/C++ 实现的大模型推理引擎。",
-          "url": "https://github.com/ggml-org/llama.cpp"
-        },
-        {
-          "repo": "JetBrains/thinkrail",
-          "sourceRank": 7,
-          "stars": 8482,
-          "periodStars": 4916,
-          "language": "TypeScript",
-          "description": "ThinkRail 是一款智能体 IDE，使用越多越智能",
-          "url": "https://github.com/JetBrains/thinkrail"
-        },
-        {
           "repo": "google-labs-code/stitch-skills",
           "sourceRank": 5,
-          "stars": 13731,
-          "periodStars": 4912,
+          "stars": 14678,
+          "periodStars": 5529,
           "language": "TypeScript",
           "description": "配合 Stitch MCP 服务器使用的 Agent Skills 库，每个技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体",
           "url": "https://github.com/google-labs-code/stitch-skills"
         },
         {
+          "repo": "ggml-org/llama.cpp",
+          "sourceRank": 11,
+          "stars": 136724,
+          "periodStars": 5181,
+          "language": "C++",
+          "description": "用 C/C++ 实现的大模型推理引擎。",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "repo": "NVIDIA/SkillSpector",
+          "sourceRank": 11,
+          "stars": 28279,
+          "periodStars": 4936,
+          "language": "Python",
+          "description": "AI 智能体技能安全扫描器。在安装 Claude Code、Codex 和 MCP 技能前，检测漏洞、恶意模式、安全风险、提示注入、数据外泄与供应链风险。",
+          "url": "https://github.com/NVIDIA/SkillSpector"
+        },
+        {
           "repo": "citrolabs/ego-lite",
           "sourceRank": 6,
-          "stars": 24843,
-          "periodStars": 4797,
+          "stars": 25060,
+          "periodStars": 4416,
           "language": "JavaScript",
           "description": "面向 AI 智能体的最快浏览器自动化工具，可与 Codex 或 Claude Code 等 AI 智能体共享已登录的浏览器状态，且不干扰用户。零成本、零配置。",
           "url": "https://github.com/citrolabs/ego-lite"
@@ -2883,8 +2883,8 @@
         {
           "repo": "vercel-labs/skills",
           "sourceRank": 9,
-          "stars": 41220,
-          "periodStars": 4453,
+          "stars": 41463,
+          "periodStars": 4394,
           "language": "TypeScript",
           "description": "开放的智能体技能工具 - npx skills",
           "url": "https://github.com/vercel-labs/skills"
@@ -2892,81 +2892,290 @@
         {
           "repo": "multica-ai/multica",
           "sourceRank": 17,
-          "stars": 58252,
-          "periodStars": 4433,
+          "stars": 58476,
+          "periodStars": 4329,
           "language": "Go",
           "description": "让人类与 AI 智能体作为一个团队协作——开源且可自托管。",
           "url": "https://github.com/multica-ai/multica"
         },
         {
-          "repo": "AstrBotDevs/AstrBot",
-          "sourceRank": 13,
-          "stars": 47676,
-          "periodStars": 3759,
-          "language": "Python",
-          "description": "AI Agent 助手与开发框架，集成多种 IM 平台、LLM、插件与 AI 功能，可作为 openclaw 替代方案。",
-          "url": "https://github.com/AstrBotDevs/AstrBot"
-        },
-        {
-          "repo": "gitroomhq/postiz-app",
-          "sourceRank": 12,
-          "stars": 42570,
-          "periodStars": 3681,
-          "language": "TypeScript",
-          "description": "终极智能体社交媒体排程工具",
-          "url": "https://github.com/gitroomhq/postiz-app"
-        },
-        {
           "repo": "max-sixty/worktrunk",
           "sourceRank": 3,
-          "stars": 12809,
-          "periodStars": 3323,
+          "stars": 12849,
+          "periodStars": 3314,
           "language": "Rust",
           "description": "Worktrunk 是一个用于 Git worktree 管理的 CLI，专为并行 AI agent 工作流设计",
           "url": "https://github.com/max-sixty/worktrunk"
         },
         {
+          "repo": "AstrBotDevs/AstrBot",
+          "sourceRank": 14,
+          "stars": 47767,
+          "periodStars": 3259,
+          "language": "Python",
+          "description": "AI Agent 助手与开发框架，集成多种 IM 平台、LLM、插件与 AI 功能，可作为 openclaw 替代方案。",
+          "url": "https://github.com/AstrBotDevs/AstrBot"
+        },
+        {
+          "repo": "JetBrains/thinkrail",
+          "sourceRank": 7,
+          "stars": 8501,
+          "periodStars": 2839,
+          "language": "TypeScript",
+          "description": "ThinkRail 是一款智能体 IDE，使用越多越智能",
+          "url": "https://github.com/JetBrains/thinkrail"
+        },
+        {
+          "repo": "gitroomhq/postiz-app",
+          "sourceRank": 12,
+          "stars": 42713,
+          "periodStars": 2712,
+          "language": "TypeScript",
+          "description": "终极智能体社交媒体排程工具",
+          "url": "https://github.com/gitroomhq/postiz-app"
+        },
+        {
           "repo": "ConardLi/garden-skills",
           "sourceRank": 8,
-          "stars": 15948,
-          "periodStars": 2653,
+          "stars": 16048,
+          "periodStars": 2692,
           "language": "JavaScript",
           "description": "ConardLi 的开源 Skills 集合，包含网页设计、知识检索、图像生成等。",
           "url": "https://github.com/ConardLi/garden-skills"
         },
         {
-          "repo": "akitaonrails/ai-memory",
-          "sourceRank": 19,
-          "stars": 16540,
-          "periodStars": 2585,
-          "language": "Rust",
-          "description": "为 agent 编码 CLI 提供长期记忆，并便于在不同 agent 厂商之间交接",
-          "url": "https://github.com/akitaonrails/ai-memory"
-        },
-        {
           "repo": "QwenLM/qwen-code",
           "sourceRank": 13,
-          "stars": 31001,
-          "periodStars": 2384,
+          "stars": 31048,
+          "periodStars": 2377,
           "language": "TypeScript",
           "description": "一个运行在终端中的开源 AI 编码代理。",
           "url": "https://github.com/QwenLM/qwen-code"
         },
         {
-          "repo": "infiniflow/ragflow",
-          "sourceRank": 13,
-          "stars": 94856,
-          "periodStars": 2082,
-          "language": "Go",
-          "description": "RAGFlow 是面向智能体的数据库：由检索增强生成（RAG）引擎发展为上下文基础设施。",
-          "url": "https://github.com/infiniflow/ragflow"
+          "repo": "akitaonrails/ai-memory",
+          "sourceRank": 19,
+          "stars": 16622,
+          "periodStars": 2273,
+          "language": "Rust",
+          "description": "为 agent 编码 CLI 提供长期记忆，并便于在不同 agent 厂商之间交接",
+          "url": "https://github.com/akitaonrails/ai-memory"
         }
       ]
     }
   },
   "news": {
-    "dataUpdatedAt": "2026-11-28T11:55:03Z",
+    "dataUpdatedAt": "2026-11-30T13:52:34Z",
     "items": [
+      {
+        "title": "实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白",
+        "sourceUrl": "https://zhidx.com/p/615370.html",
+        "publishedAt": "2026-11-30T11:37:52Z",
+        "source": "智东西",
+        "summary": "智东西 作者 | 毕伟豪 编辑｜李水青 智东西11月30日报道，今天， 腾讯发布了AI原生语音助手Chatterfly ",
+        "id": "2aeeb7504aba2031b35a016a760387e2807d16be76488946d8ff4ac83a467fa4",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://zhidx.com/p/615370.html",
+        "category": "model",
+        "eventType": "model-review",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": null
+      },
+      {
+        "title": "4B！小米开源灵感球背后模型，一句话圈图还能推理",
+        "sourceUrl": "https://zhidx.com/p/615566.html",
+        "publishedAt": "2026-11-30T11:37:35Z",
+        "source": "智东西",
+        "summary": "智东西 作者 | 王涵 编辑 | 李水青 智东西11月30日报道，今日，小米发布并开源 4B多模态模型Xiaomi-Lens-0 ",
+        "id": "77b64d11ea55a1a6d0d5de998f23e7237c69e917395123429b8e59a4a39c406c",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://zhidx.com/p/615566.html",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
+      {
+        "title": "开源周刚过，百灵模型迎海外医生大考：敢唱反调、拒编证据，但仍不能替代真人医生",
+        "sourceUrl": "https://zhidx.com/p/615608.html",
+        "publishedAt": "2026-11-30T11:16:15Z",
+        "source": "智东西",
+        "summary": "智东西 作者 | 陈骏达 编辑 | 漠影 智东西11月30日报道，上周，蚂蚁百灵在一周内集中开源了 LingSante医疗健康大模型家族 的多款模型",
+        "id": "ff8fcfb55ce0bfaa3b2badaae4aef79980707ccb40c4c778fb97caa3d580f53d",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://zhidx.com/p/615608.html",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": null
+      },
+      {
+        "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
+        "sourceUrl": "https://www.aibase.com/zh/news/32605",
+        "source": "AIBase",
+        "summary": "我国蔬菜智能育种领域标志性成果“智远蔬菜大模型”于11月29日在北京正式发布。该模型由中国农业科学院蔬菜花卉研究所联合百图生科智能科技有限公司共同研发",
+        "publishedAt": "2026-11-30T07:05:29Z",
+        "id": "c809616b4ddd73376422bbd9ce5f92a6112ede5d86ab2f28ed8447cc81587e1b",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32605",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": null
+      },
+      {
+        "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
+        "sourceUrl": "https://www.aibase.com/zh/news/32603",
+        "source": "AIBase",
+        "summary": "11月30日，千问大模型团队正式发布新一代语音交互模型 Qwen-Audio-3.1-Live，主打&quot;边听、边说、边办事&quot;的全双工交互能力",
+        "publishedAt": "2026-11-30T06:46:16Z",
+        "id": "3c8799fe219f58bdc02d8ea7cb574ad4f32c17216a39db3190256ffea3089853",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32603",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
+      {
+        "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
+        "sourceUrl": "https://www.aibase.com/zh/news/32602",
+        "source": "AIBase",
+        "summary": "腾讯微信视觉团队11月27日开源电商多模态基础模型家族WeMM-Ecom，含0.8B、2B、4B、9B四款稠密模型及35B-A3B混合专家模型",
+        "publishedAt": "2026-11-30T06:44:35Z",
+        "id": "b706dfd407f19b5230c8e94f02d9679f7578b0bc9b959d54b40eaa3bd298b7e8",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32602",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
+      {
+        "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+        "sourceUrl": "https://www.qbitai.com/2026/11/513865.html",
+        "publishedAt": "2026-11-30T06:34:16Z",
+        "source": "量子位",
+        "summary": "无须传统仿真器或真机，练好后直接部署",
+        "id": "cd250484835a4b001befa55b90c222a596c568d2bec83c74f503cff0b7f6c88f",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.qbitai.com/2026/11/513865.html",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
+      {
+        "title": "腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布",
+        "sourceUrl": "https://www.aibase.com/zh/news/32598",
+        "source": "AIBase",
+        "summary": "11月30日，腾讯正式发布AI原生语音助手Chatterfly。产品理念是“不必想好，开口就好”:Chatterfly能通过智能语义识别理解用户的语音需求",
+        "publishedAt": "2026-11-30T04:48:38Z",
+        "id": "48a4be2fa659d76ca374320e9ef0e56c308b29c6b9cb5158f3889c00fa2a3c21",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32598",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
+      {
+        "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+        "sourceUrl": "https://www.qbitai.com/2026/11/513824.html",
+        "publishedAt": "2026-11-30T03:49:14Z",
+        "source": "量子位",
+        "summary": "AI在数学领域开无双了……",
+        "id": "e210335f81373558ada90208f4a5f0dbc3bea0dda0691406e666138ae2dbff61",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.qbitai.com/2026/11/513824.html",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
+      {
+        "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+        "sourceUrl": "https://www.aibase.com/zh/news/32595",
+        "source": "AIBase",
+        "summary": "11 月 30 日，教育部办公厅印发《中小学生人工智能素养框架（2026 年版）》，为智能时代的学生素养培育立规矩。",
+        "publishedAt": "2026-11-30T02:40:19Z",
+        "id": "4252aa3ed80665cd97026b52d2884eb329e2f68a4e46270bcd4740370a49ceeb",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32595",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
+      {
+        "title": "【大模型服务平台 TokenHub】&【智能体开发平台 ADP】&【云开发 CloudBase】关于腾讯云混元多款旧版本模型下线的通知",
+        "sourceUrl": "https://cloud.tencent.com/announce/detail/2602",
+        "publishedAt": "2026-11-29T16:00:00Z",
+        "source": "腾讯云 TokenHub",
+        "summary": "腾讯云公告：混元多款旧版本模型将在TokenHub、ADP、CloudBase下线。",
+        "id": "33627442c0cba760ebd5bfe70dad7cae1ee9d7c19507497428174cf05d75f462",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": "腾讯云 TokenHub",
+        "originalUrl": "https://cloud.tencent.com/announce/detail/2602",
+        "originalVerifiedAt": "2026-11-30T13:52:34Z",
+        "url": "https://cloud.tencent.com/announce/detail/2602",
+        "category": "industry",
+        "eventType": "service-retirement",
+        "addedAt": "2026-11-30T13:52:34Z",
+        "featured": true
+      },
       {
         "title": "Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍",
         "sourceUrl": "https://www.aibase.com/zh/news/32580",

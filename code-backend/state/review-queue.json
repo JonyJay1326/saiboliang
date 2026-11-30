@@ -101,18 +101,6 @@
     "createdAt": "2026-10-06T17:15:08Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "ollama/ollama",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "sourceUrl": "https://github.com/ollama/ollama"
-    },
-    "id": "7921f7142f2c4202a8a8f05128897cb6e5699547f06e39c1fe3da232627ea22d",
-    "status": "pending",
-    "createdAt": "2026-10-08T17:54:23Z"
-  },
-  {
     "kind": "plans",
     "objectId": "bigmodel-coding-plan",
     "reason": "official terms changed; retaining prior record",
@@ -924,18 +912,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "godotengine/godot",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-      "sourceUrl": "https://github.com/godotengine/godot"
-    },
-    "id": "ad925791fc2a2953a4205a927ebee5f3cb5abfcf229cacc6356b265ec57d922b",
-    "status": "pending",
-    "createdAt": "2026-11-28T11:55:03Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "astral-sh/ruff",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -945,5 +921,77 @@
     "id": "b29f6c310ea2405edecc11e7e423b1462a245ce64b27e107d45cb8e7c34abe6e",
     "status": "pending",
     "createdAt": "2026-11-28T11:55:03Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "misakano7545/workbuddy2api-panel",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "sourceUrl": "https://github.com/misakano7545/workbuddy2api-panel"
+    },
+    "id": "bbb218ba2048cf32e86023610abe51451b3751e754e3a4634099057934c5fd2a",
+    "status": "pending",
+    "createdAt": "2026-11-30T13:52:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "dariulone/cyberpunk-vr-port",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": null,
+      "sourceUrl": "https://github.com/dariulone/cyberpunk-vr-port"
+    },
+    "id": "1eb689b0fe3eee469598c1166ac624b6c583be8692b46bfff8d7ac1cd8279693",
+    "status": "pending",
+    "createdAt": "2026-11-30T13:52:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "azahar-emu/azahar",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "An open-source 3DS emulator project based on Citra.",
+      "sourceUrl": "https://github.com/azahar-emu/azahar"
+    },
+    "id": "25258a98be1de4efc67ab3277b5fc4286156b224a5861fb0d8d584ca666a1aa9",
+    "status": "pending",
+    "createdAt": "2026-11-30T13:52:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "itsfatduck/optimizerDuck",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+      "sourceUrl": "https://github.com/itsfatduck/optimizerDuck"
+    },
+    "id": "cc0aa06ca0896106c713c4dc758464c710067b940888a18b0b726d12d74b6b76",
+    "status": "pending",
+    "createdAt": "2026-11-30T13:52:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "nextcloud/server",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "☁️ Nextcloud server, a safe home for all your data",
+      "sourceUrl": "https://github.com/nextcloud/server"
+    },
+    "id": "9d97d35e2bff60b8c5e21ebded9ad79bb58816c8658001e30d8e9908a2f24fdd",
+    "status": "pending",
+    "createdAt": "2026-11-30T13:52:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ollama/ollama",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "sourceUrl": "https://github.com/ollama/ollama"
+    },
+    "id": "9ee870600bc3f4e12dc0ccae47dae8552194f1cc0aba9ac372010d7785a25bd5",
+    "status": "pending",
+    "createdAt": "2026-11-30T13:52:34Z"
   }
 ]
