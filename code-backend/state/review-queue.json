@@ -124,17 +124,6 @@
     "createdAt": "2026-10-11T07:43:59Z"
   },
   {
-    "kind": "plans",
-    "objectId": "supergrok-plan",
-    "reason": "plan scope anchors not found: Get to know Grok and its capabilities for free within generous limits,Go further with significantly higher usage",
-    "evidence": {
-      "sourceUrl": "https://x.ai/pricing"
-    },
-    "id": "841648960dd6f352b380b87711bd9754c10d7795418f42255c3f19028df7e784",
-    "status": "pending",
-    "createdAt": "2026-10-13T10:43:04Z"
-  },
-  {
     "kind": "github-classification",
     "objectId": "hmjz100/LinkSwift",
     "reason": "AI applicability uncertain",
@@ -697,18 +686,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "ardia-browser/ardia",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A free Chromium browser for the Mac: Arc's sidebar, Dia's polish. Chat on Discord: discord.gg/TdhuXrbcA6",
-      "sourceUrl": "https://github.com/ardia-browser/ardia"
-    },
-    "id": "619e3c1f31e4d60f3c6d3f35afc3c6a2bafb5851288df9f090abf86721fea9af",
-    "status": "pending",
-    "createdAt": "2026-11-23T12:59:28Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "builtbybel/FluentCleaner",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -800,18 +777,6 @@
       "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
     },
     "id": "f8227200f9d529745f9e167a7c1382b886a6475cc85fcb9e1f684213ee608b73",
-    "status": "pending",
-    "createdAt": "2026-11-25T13:04:57Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "jub0t/Concat",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The open-source CapCut alternative.",
-      "sourceUrl": "https://github.com/jub0t/Concat"
-    },
-    "id": "071f2418adacd29d66c82ebfd18d8e0c6ef1bb5714c4c2b918c75e92507980a1",
     "status": "pending",
     "createdAt": "2026-11-25T13:04:57Z"
   },
@@ -993,5 +958,118 @@
     "id": "9ee870600bc3f4e12dc0ccae47dae8552194f1cc0aba9ac372010d7785a25bd5",
     "status": "pending",
     "createdAt": "2026-11-30T13:52:34Z"
+  },
+  {
+    "kind": "plans",
+    "objectId": "supergrok-plan",
+    "reason": "official evidence redirected",
+    "evidence": {
+      "sourceUrl": "https://x.ai/pricing"
+    },
+    "id": "4a4498f6059f4a35fe23b0ce7431eea02eedd5aad14c4d65d3ff1f5a0348debc",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ardia-browser/ardia",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "sourceUrl": "https://github.com/ardia-browser/ardia"
+    },
+    "id": "c74c82db4b2776c5f264d320bfb843aa675ce95bfa4e2a9dae1986506c193fc0",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "godotengine/godot",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "sourceUrl": "https://github.com/godotengine/godot"
+    },
+    "id": "ad925791fc2a2953a4205a927ebee5f3cb5abfcf229cacc6356b265ec57d922b",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "jub0t/Concat",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The open-source CapCut & Edits alternative.",
+      "sourceUrl": "https://github.com/jub0t/Concat"
+    },
+    "id": "38e850cd5d59238b02e7601570ccb17bab09143a8e666e019e095161a5633f49",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "xai",
+    "reason": "sitemap contains no matching entries",
+    "evidence": {
+      "url": "https://x.ai/sitemap.xml"
+    },
+    "id": "e4e8e5393cc0208eb986bcf3cfabbfa799c2e166c67c6ba2a07af9f08cbaaa38",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "5aba59bd568bc3316812e4f311ded435cac8fb41cae6095478927c069794232a",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "22ed3741ccfa62030b53d24ccfb05bb039ed4289e2c77293b514862068078bed",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "zhipu-news",
+    "reason": "network error: URLError",
+    "evidence": {
+      "url": "https://www.zhipuai.cn/zh/news"
+    },
+    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "github-changelog",
+    "reason": "news source redirected unexpectedly: github-changelog -> https://blog.github.com/changelog/feed/",
+    "evidence": {
+      "url": "https://github.blog/changelog/feed/"
+    },
+    "id": "3f4f9d29073c029a1270c494701a375a8fd906ddac127f511c2574bad1a43ff9",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "github-copilot",
+    "reason": "news source redirected unexpectedly: github-copilot -> https://blog.github.com/changelog/feed/",
+    "evidence": {
+      "url": "https://github.blog/changelog/label/copilot/feed/"
+    },
+    "id": "9961058dcb56274d33ad93857276c677cd73319696a252c99ad7af42dab92576",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "ddb04a91aabddca5a90491d8c51836f798758e01b16a342e9e51660b2ad86398",
+    "reason": "invalid AIBase article: AIBase article identity/title mismatch",
+    "evidence": {
+      "source": "AIBase"
+    },
+    "id": "580e0ab4c146335a7260fe0da9cfef2328de65c0291443f897fb498c496f14bd",
+    "status": "pending",
+    "createdAt": "2026-12-01T21:20:47Z"
   }
 ]
