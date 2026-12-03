@@ -674,18 +674,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "hefengxian/my-ielts",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.",
-      "sourceUrl": "https://github.com/hefengxian/my-ielts"
-    },
-    "id": "2147472fa9378bcbb313ec3b4c6705564c14cce5c641dbbffa6315fc59216572",
-    "status": "pending",
-    "createdAt": "2026-11-21T11:15:17Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "builtbybel/FluentCleaner",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1030,17 +1018,6 @@
   },
   {
     "kind": "news-source",
-    "objectId": "zhipu-news",
-    "reason": "network error: URLError",
-    "evidence": {
-      "url": "https://www.zhipuai.cn/zh/news"
-    },
-    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
-    "status": "pending",
-    "createdAt": "2026-12-01T21:20:47Z"
-  },
-  {
-    "kind": "news-source",
     "objectId": "github-changelog",
     "reason": "news source redirected unexpectedly: github-changelog -> https://blog.github.com/changelog/feed/",
     "evidence": {
@@ -1062,14 +1039,39 @@
     "createdAt": "2026-12-01T21:20:47Z"
   },
   {
-    "kind": "news-item",
-    "objectId": "ddb04a91aabddca5a90491d8c51836f798758e01b16a342e9e51660b2ad86398",
-    "reason": "invalid AIBase article: AIBase article identity/title mismatch",
+    "kind": "github-classification",
+    "objectId": "anthropics/courses",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "source": "AIBase"
+      "description": "Anthropic's educational courses",
+      "sourceUrl": "https://github.com/anthropics/courses"
     },
-    "id": "580e0ab4c146335a7260fe0da9cfef2328de65c0291443f897fb498c496f14bd",
+    "id": "24f461c5300ba76bd045ebfcf3fc9c47b5e07fb1e893a14fe0ba19741843bbdd",
     "status": "pending",
-    "createdAt": "2026-12-01T21:20:47Z"
+    "createdAt": "2026-12-03T02:31:06Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "SubtitleEdit/subtitleedit",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "the subtitle editor :)",
+      "sourceUrl": "https://github.com/SubtitleEdit/subtitleedit"
+    },
+    "id": "878d8d5606ba4103740e3a799e1a7e1f8b49a2751d8f56a39d6176b2a5fab0a3",
+    "status": "pending",
+    "createdAt": "2026-12-03T02:31:06Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "elixir-lang/elixir",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Simple from zero to scale",
+      "sourceUrl": "https://github.com/elixir-lang/elixir"
+    },
+    "id": "8e79c8f2112342f1bb2ebe30304e84ecfdb1818b0c37465dd899383089b4d8cc",
+    "status": "pending",
+    "createdAt": "2026-12-03T02:31:06Z"
   }
 ]

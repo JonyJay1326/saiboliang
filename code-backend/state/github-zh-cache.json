@@ -24,11 +24,6 @@
     "source": "deepseek-flash",
     "at": "2026-10-17T14:14:10Z"
   },
-  "akitaonrails/ai-memory": {
-    "text": "为 agent 编码 CLI 提供长期记忆，并便于在不同 agent 厂商之间交接",
-    "source": "deepseek-flash",
-    "at": "2026-10-19T17:31:30Z"
-  },
   "citrolabs/ego-lite": {
     "text": "面向 AI 智能体的最快浏览器自动化工具，可与 Codex 或 Claude Code 等 AI 智能体共享已登录的浏览器状态，且不干扰用户。零成本、零配置。",
     "source": "deepseek-flash",
@@ -213,5 +208,10 @@
     "text": "面向 Claude Code 与 Codex 的 AI 视频技能：用 Remotion 制作可编辑的电影级产品宣传片，含 124 张镜头配方卡、150 个动效预览、节拍同步、声音设计、Motion Workbench 及剪映导出。",
     "source": "deepseek-flash",
     "at": "2026-12-01T21:20:47Z"
+  },
+  "infiniflow/ragflow": {
+    "text": "RAGFlow 是面向智能体的数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。",
+    "source": "deepseek-flash",
+    "at": "2026-12-03T02:31:06Z"
   }
 }
