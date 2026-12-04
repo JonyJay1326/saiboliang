@@ -1,14 +1,4 @@
 {
-  "cloudflare/security-audit-skill": {
-    "text": "面向编码代理的技能，用于多阶段安全审计，产出可独立验证、机器可读的结果",
-    "source": "deepseek-flash",
-    "at": "2026-09-23T03:21:32Z"
-  },
-  "heygen-com/hyperframes": {
-    "text": "编写 HTML。渲染视频。为代理而构建。",
-    "source": "deepseek-flash",
-    "at": "2026-09-23T03:21:32Z"
-  },
   "pbakaus/impeccable": {
     "text": "让 AI 工具在设计中表现更佳的设计语言。",
     "source": "deepseek-flash",
@@ -19,45 +9,15 @@
     "source": "deepseek-flash",
     "at": "2026-10-14T15:50:52Z"
   },
-  "xerj-org/xerj": {
-    "text": "XERJ 是 AI 搜索数据的新方式。其自动索引能力让智能体无需 grep 和 sed 的 token 浪费即可了解你的数据。一条命令即可索引代码、文档、日志和 PDF，用于搜索、RAG、安全审计和智能体记忆，token 消耗比 grep 少 40 倍。兼容 Elasticsearch，现有客户端可直接使用。",
-    "source": "deepseek-flash",
-    "at": "2026-10-17T14:14:10Z"
-  },
   "citrolabs/ego-lite": {
     "text": "面向 AI 智能体的最快浏览器自动化工具，可与 Codex 或 Claude Code 等 AI 智能体共享已登录的浏览器状态，且不干扰用户。零成本、零配置。",
     "source": "deepseek-flash",
     "at": "2026-10-25T14:57:55Z"
   },
-  "AgriciDaniel/claude-seo": {
-    "text": "Claude Code 通用 SEO 技能。26 个子技能与 19 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链、本地 SEO、电商、国际 SEO、Google API 及 PDF/Excel 报告。9 个可选扩展用于实时 SEO 数据。",
-    "source": "deepseek-flash",
-    "at": "2026-10-26T17:25:14Z"
-  },
-  "AstrBotDevs/AstrBot": {
-    "text": "AI Agent 助手与开发框架，集成多种 IM 平台、LLM、插件与 AI 功能，可作为 openclaw 替代方案。",
-    "source": "deepseek-flash",
-    "at": "2026-10-26T17:25:14Z"
-  },
-  "gitroomhq/postiz-app": {
-    "text": "终极智能体社交媒体排程工具",
-    "source": "deepseek-flash",
-    "at": "2026-10-27T16:42:38Z"
-  },
   "multica-ai/multica": {
     "text": "让人类与 AI 智能体作为一个团队协作——开源且可自托管。",
     "source": "deepseek-flash",
     "at": "2026-10-27T16:42:38Z"
-  },
-  "NVIDIA/SkillSpector": {
-    "text": "AI 智能体技能安全扫描器。在安装 Claude Code、Codex 和 MCP 技能前，检测漏洞、恶意模式、安全风险、提示注入、数据外泄与供应链风险。",
-    "source": "deepseek-flash",
-    "at": "2026-10-27T16:42:38Z"
-  },
-  "Nutlope/hallmark": {
-    "text": "面向 Claude Code、Cursor 和 Codex 的反 AI 套路设计技能",
-    "source": "deepseek-flash",
-    "at": "2026-10-28T17:11:13Z"
   },
   "anthropics/skills": {
     "text": "Agent Skills 的公开仓库",
@@ -69,20 +29,10 @@
     "source": "deepseek-flash",
     "at": "2026-11-03T10:58:10Z"
   },
-  "max-sixty/worktrunk": {
-    "text": "Worktrunk 是一个用于 Git worktree 管理的 CLI，专为并行 AI agent 工作流设计",
-    "source": "deepseek-flash",
-    "at": "2026-11-04T11:02:40Z"
-  },
   "vercel-labs/agent-browser": {
     "text": "面向 AI 智能体的浏览器自动化 CLI",
     "source": "deepseek-flash",
     "at": "2026-11-04T18:40:18Z"
-  },
-  "ConardLi/garden-skills": {
-    "text": "ConardLi 的开源 Skills 集合，包含网页设计、知识检索、图像生成等。",
-    "source": "deepseek-flash",
-    "at": "2026-11-07T10:21:20Z"
   },
   "Anil-matcha/Open-Generative-AI": {
     "text": "无审查的开源 AI 视频平台替代方案，免费 AI 图像与视频生成工作室，支持 600+ 模型（Flux、Midjourney、Kling、Sora、Veo），无内容过滤，可自托管，MIT 许可。",
@@ -98,11 +48,6 @@
     "text": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前决定、执行后记录。可接入任意 AG-UI 代理。",
     "source": "deepseek-flash",
     "at": "2026-11-12T11:24:53Z"
-  },
-  "GoogleChrome/modern-web-guidance-src": {
-    "text": "让编码智能体及时掌握最新 Web 最佳实践",
-    "source": "deepseek-flash",
-    "at": "2026-11-13T11:08:04Z"
   },
   "QwenLM/qwen-code": {
     "text": "一个运行在终端中的开源 AI 编码代理。",
@@ -129,45 +74,10 @@
     "source": "deepseek-flash",
     "at": "2026-11-16T11:34:02Z"
   },
-  "dream-num/univer": {
-    "text": "使用 Univer Office SDK 构建你自己的 AI 办公套件。将编辑、计算、协作与文件处理能力集成到产品中，面向人与 AI 智能体。基于可扩展的开源核心。",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T01:14:48Z"
-  },
-  "ChromeDevTools/chrome-devtools-mcp": {
-    "text": "面向编码智能体的 Chrome DevTools",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T01:14:48Z"
-  },
   "microsoft/BitNet": {
     "text": "1-bit LLM 官方推理框架",
     "source": "deepseek-flash",
     "at": "2026-11-19T01:14:48Z"
-  },
-  "MoFeng2223/BrimDeck": {
-    "text": "Windows 11 灵动岛，支持 AI 编码工具配额、用量追踪、音乐控制等。",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T01:14:48Z"
-  },
-  "runkids/skillshare": {
-    "text": "📚 一条命令将技能、智能体、MCP、插件同步到所有 AI CLI 工具，简化团队共享。",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T01:14:48Z"
-  },
-  "microsoft/PyRIT": {
-    "text": "微软开源 AI 红队测试工具包。通过自动扫描、自适应多轮攻击和 Web UI 测试生成式 AI 系统。",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T01:14:48Z"
-  },
-  "TauricResearch/TradingAgents": {
-    "text": "TradingAgents：多智能体 LLM 金融交易框架",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T01:14:48Z"
-  },
-  "Tencent/LoopForge": {
-    "text": "自托管编码代理交付工作流。用脚本和人工审批门编排 CodeBuddy、Codex 与 Claude Code。含面向编码助手的本地工作流。",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T11:48:39Z"
   },
   "openvinotoolkit/openvino": {
     "text": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
@@ -178,11 +88,6 @@
     "text": "PostHog 是构建自主运行产品的领先平台。开发者工具涵盖 AI 可观测性、分析、会话回放、功能开关、实验、错误追踪、日志等，捕获代理诊断问题、发现机会和交付修复所需的全部上下文。可通过 Slack、网页、桌面或 MCP 统一操控。",
     "source": "deepseek-flash",
     "at": "2026-11-19T11:48:39Z"
-  },
-  "google-labs-code/design.md": {
-    "text": "一种向编码代理描述视觉标识的格式规范。DESIGN.md 让代理对设计系统形成持久、结构化的理解。",
-    "source": "deepseek-flash",
-    "at": "2026-11-21T11:15:17Z"
   },
   "rasbt/LLMs-from-scratch": {
     "text": "从零开始，用 PyTorch 逐步实现类似 ChatGPT 的大语言模型",
@@ -208,5 +113,110 @@
     "text": "ARTEX 全球版：LLM 多智能体自主渗透测试框架，默认英文，可切换韩文、中文、西班牙文、日文，仅限授权防御与检测用途（上游：Autumn-27/ARTEX，AGPL-3.0）",
     "source": "deepseek-flash",
     "at": "2026-12-04T04:27:21Z"
+  },
+  "WhiteTowerAI/ohmygame": {
+    "text": "用 AI 制作游戏的开源工作室，属于你自己的单人游戏工作室，在一个应用内提供用 AI 做游戏所需的一切，含游戏画布，自带密钥。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "k2-fsa/OmniVoice": {
+    "text": "面向 600 多种语言的高质量语音克隆 TTS",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "magnitudedev/magnitude": {
+    "text": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "zzet/gortex": {
+    "text": "面向 AI 代理和 IDE 的高性能代码智能引擎，支持 257 种语言、多仓库，基于图，可通过 CLI、MCP Server 和 API 访问。作为 AI 编码代理的队友，仅暴露所需信息，令牌用量最多降低 50 倍。100% 本地。Discord：https://discord.gg/39MFHu3J5d",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "majidmanzarpour/threejs-game-skills": {
+    "text": "用于构建可玩且精致的 Three.js 浏览器游戏的代理技能，涵盖玩法、AAA 级图形、UI、QA，以及可选的 AI 生成 3D、图像和音频素材。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "incoai/splash": {
+    "text": "面向 Apple Silicon 的本地推理引擎，围绕模型构建。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "Akshayykadam/PixelBoard": {
+    "text": "在任意 Android 手机上解锁 Google 11 的 Gemini“Rambler”自然语音听写和 AI 写作工具，无需 root。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "sandeco/reversa": {
+    "text": "将遗留系统转换为可供 AI 编码代理执行的可执行规范",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "HandsOnLLM/Hands-On-Large-Language-Models": {
+    "text": "O'Reilly 图书《Hands-On Large Language Models》的官方代码仓库",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "netdata/netdata": {
+    "text": "全栈可观测性 · 指标 · 日志 · 追踪 · 流 · 拓扑 · 基础设施 · APM · NPM · DBM · RUM · 合成监测 · 云 · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ 集成",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "chiphuyen/aie-book": {
+    "text": "[WIP] 面向 AI 工程师的资源，也包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "facebookresearch/segment-anything": {
+    "text": "该仓库提供运行 SegmentAnything Model（SAM）推理的代码、下载训练模型检查点的链接，以及展示如何使用该模型的示例笔记本。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "alibaba/spring-ai-alibaba": {
+    "text": "面向 Java 开发者的代理式 AI 框架",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "microsoft/semantic-kernel": {
+    "text": "快速轻松地将前沿 LLM 技术集成到你的应用中",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "mml-book/mml-book.github.io": {
+    "text": "《Mathematics For Machine Learning》一书的配套网页",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "NVIDIA/auto-ontology": {
+    "text": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层，可实现确定性查询生成、更好的上下文检索，并为 LLM 和代理工作流提供更可解释的 AI。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "nightly-labs/openbot": {
+    "text": "本地优先的桌面工作区，用于持久化 AI 队友。可在专用工作区、任务队列、文件共享、浏览器控制和代理间协作中运行 Codex、Claude 和 Grok。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "getpaseo/paseo": {
+    "text": "从桌面和移动端编排多个编码代理",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "google/skills": {
+    "text": "面向 Google 产品和技术的代理技能",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "zarazhangrui/frontend-slides": {
+    "text": "使用编码代理的前端技能在 Web 上创建精美幻灯片",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
+  },
+  "orailnoor/cross-platform-llm-client": {
+    "text": "统一的跨平台 AI 客户端，支持在标准云 API 与设备端离线运行自定义及无审查语言模型之间无缝切换。",
+    "source": "deepseek-flash",
+    "at": "2026-12-04T16:00:34Z"
   }
 }

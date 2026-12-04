@@ -77,30 +77,6 @@
     "createdAt": "2026-09-25T06:59:08Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "NationalSecurityAgency/ghidra",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Ghidra is a software reverse engineering (SRE) framework",
-      "sourceUrl": "https://github.com/NationalSecurityAgency/ghidra"
-    },
-    "id": "039c4fecb9a0f83ac60d8cb8f382d79bf76ff7089583e93d2246316d038e2cf5",
-    "status": "pending",
-    "createdAt": "2026-10-02T07:52:02Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "anthropics/knowledge-work-plugins",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-      "sourceUrl": "https://github.com/anthropics/knowledge-work-plugins"
-    },
-    "id": "093ff0a729620a78a81e3dad9f4f2c435b2c42cff1c1e1e8384107c785399107",
-    "status": "pending",
-    "createdAt": "2026-10-06T17:15:08Z"
-  },
-  {
     "kind": "plans",
     "objectId": "bigmodel-coding-plan",
     "reason": "official terms changed; retaining prior record",
@@ -112,42 +88,6 @@
     "createdAt": "2026-10-09T10:40:22Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "remotion-dev/remotion",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "🎥 Make videos programmatically with React",
-      "sourceUrl": "https://github.com/remotion-dev/remotion"
-    },
-    "id": "3e8a92672d34bab246721f701b4da2a833df80243a8a0b278d72986318b689b2",
-    "status": "pending",
-    "createdAt": "2026-10-11T07:43:59Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "hmjz100/LinkSwift",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
-      "sourceUrl": "https://github.com/hmjz100/LinkSwift"
-    },
-    "id": "bdd2a7b44270e34120d38c944e2d7dc5088ca6bf2e32988f78e2b97034bbf0b2",
-    "status": "pending",
-    "createdAt": "2026-10-14T15:50:52Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "HKUDS/DeepTutor",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
-      "sourceUrl": "https://github.com/HKUDS/DeepTutor"
-    },
-    "id": "cd79cdde47336d8c843d0e1508a006201d876eddfac4a5a108c2105d7ff75fed",
-    "status": "pending",
-    "createdAt": "2026-10-28T17:11:13Z"
-  },
-  {
     "kind": "plans",
     "objectId": "claude-plans",
     "reason": "plan scope anchors not found: Free for everyone,For everyday work,For people who work with Claude all day",
@@ -157,18 +97,6 @@
     "id": "64e345cc6f10f8b0b864d1e45b4326be13fcb5d817f0c4405d1c510f81e27e52",
     "status": "pending",
     "createdAt": "2026-10-31T07:59:08Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "The-PR-Agent/pr-agent",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
-      "sourceUrl": "https://github.com/The-PR-Agent/pr-agent"
-    },
-    "id": "95df7a63b9cce487e8b2896062659920d0cbd6d6aff8da5297739d772a1ff7ac",
-    "status": "pending",
-    "createdAt": "2026-11-04T18:40:18Z"
   },
   {
     "kind": "github-classification",
@@ -207,18 +135,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "meta/astryx",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open source design system that's fully customizable and agent ready",
-      "sourceUrl": "https://github.com/meta/astryx"
-    },
-    "id": "94e90321eee181fe168b8f705c4b0ff6ffb3f1d0e7d9c14ff6a08d6214ebf307",
-    "status": "pending",
-    "createdAt": "2026-11-09T11:42:52Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "google-deepmind/mujoco",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -242,18 +158,6 @@
     "createdAt": "2026-11-09T11:42:52Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "ruvnet/RuView",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "sourceUrl": "https://github.com/ruvnet/RuView"
-    },
-    "id": "0fadb702a3fe7d042012de26c1ca81c9ee6e15f68a8194797b735c27304da6e6",
-    "status": "pending",
-    "createdAt": "2026-11-10T11:19:31Z"
-  },
-  {
     "kind": "news-item",
     "objectId": "8844055d4f3ec016ca85274412a85f5b11f94389afab5fb16b741e375f9a2a01",
     "reason": "invalid feed item: unexpected news host",
@@ -275,18 +179,6 @@
     "id": "a6d7c00b7543d6a19eba5fbfe86437d94e4f63cf14767c5216ec664f70774c1a",
     "status": "pending",
     "createdAt": "2026-11-12T11:24:53Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "openai/codex-security",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-      "sourceUrl": "https://github.com/openai/codex-security"
-    },
-    "id": "f47826b55849b13c13acc1ffa9f4975c11f5f50ff22e069efc2af7bbaf929367",
-    "status": "pending",
-    "createdAt": "2026-11-13T11:08:04Z"
   },
   {
     "kind": "github-classification",
@@ -314,18 +206,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "ranxianglei/billion-context",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), billion-context is all you need .",
-      "sourceUrl": "https://github.com/ranxianglei/billion-context"
-    },
-    "id": "5e20041fc7558752259fae75e580c962cc21aa6dc624629fd8a066f171491bed",
-    "status": "pending",
-    "createdAt": "2026-11-13T18:33:46Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "tradermonty/claude-trading-skills",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -333,18 +213,6 @@
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills"
     },
     "id": "bc083e2b249f3cc4e076dc6bbde5c1a3dd0b97950800528f4ed3cd919fe93d22",
-    "status": "pending",
-    "createdAt": "2026-11-14T17:11:03Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "block/buzz",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A hive mind communication platform",
-      "sourceUrl": "https://github.com/block/buzz"
-    },
-    "id": "8f6e52f88eb92353ea9384168e1f30d6d2053e0d7bb92ec724e0a96b4c3e8d7a",
     "status": "pending",
     "createdAt": "2026-11-14T17:11:03Z"
   },
@@ -359,18 +227,6 @@
     "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
     "status": "pending",
     "createdAt": "2026-11-14T17:11:03Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "we-promise/sure",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The personal finance app for everyone (by everyone)",
-      "sourceUrl": "https://github.com/we-promise/sure"
-    },
-    "id": "99cded74c99173b79bcd6ab61c6fa3dde4512409e68010d575170c55d7838c94",
-    "status": "pending",
-    "createdAt": "2026-11-15T17:47:02Z"
   },
   {
     "kind": "github-classification",
@@ -410,18 +266,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "andrewyng/openworker",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": null,
-      "sourceUrl": "https://github.com/andrewyng/openworker"
-    },
-    "id": "f1d584dc11355251d881068ef91f21a4444f3c2348a99a34a4ce5b46b35d5279",
-    "status": "pending",
-    "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "getarcaneapp/arcane",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -446,18 +290,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "cli/cli",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "GitHub’s official command line tool",
-      "sourceUrl": "https://github.com/cli/cli"
-    },
-    "id": "bfaa344f796e8d99ab4a269cd53abfaff5511c9b709d1f84ee2ae2b7c6bf1762",
-    "status": "pending",
-    "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "openai/openai-cookbook",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -465,18 +297,6 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook"
     },
     "id": "5b88966468540323efd3417bebf60ea6fc6f9e964eededdef0ab5c090f5f9801",
-    "status": "pending",
-    "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "jquery/jquery",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "jQuery JavaScript Library",
-      "sourceUrl": "https://github.com/jquery/jquery"
-    },
-    "id": "891604bd9a0bfd46d90133faa1d588d95dcf836dc1487f26adc631f57c835730",
     "status": "pending",
     "createdAt": "2026-11-19T01:14:48Z"
   },
@@ -494,18 +314,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "martin-olivier/airgorah",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A WiFi security auditing software",
-      "sourceUrl": "https://github.com/martin-olivier/airgorah"
-    },
-    "id": "0e8468a7b47cd0e4abb2363cb5347b83edc2c60570e543494385ae45dfd6b168",
-    "status": "pending",
-    "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "elastic/elasticsearch",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -515,42 +323,6 @@
     "id": "8e40842a26edf6e558794b2506e4a35a8fd353e5b072ef847c91fddd523431f2",
     "status": "pending",
     "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "LibreSpark/LibreTV",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "一分钟搭建影视站，支持Docker等部署方式",
-      "sourceUrl": "https://github.com/LibreSpark/LibreTV"
-    },
-    "id": "066c5ac41f9656b08d34a5b5b63fa88a72a53008963a22f141c5463232caad9a",
-    "status": "pending",
-    "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "pookjw/HermesEnabler",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "sourceUrl": "https://github.com/pookjw/HermesEnabler"
-    },
-    "id": "7c8eba7fa87d368b897ae9976b0096069b06a4bfed465d9332315bb2563da505",
-    "status": "pending",
-    "createdAt": "2026-11-19T11:48:39Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "tobi/qmd",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
-      "sourceUrl": "https://github.com/tobi/qmd"
-    },
-    "id": "f1480bf401758ee0c81b8346eba5eae3557ee012ec27f2060200cfaf7002bf48",
-    "status": "pending",
-    "createdAt": "2026-11-19T11:48:39Z"
   },
   {
     "kind": "github-classification",
@@ -585,30 +357,6 @@
       "sourceUrl": "https://github.com/qbittorrent/qBittorrent"
     },
     "id": "c99cc9a760ee99bca3a477e2d1fde53b192f2602abd7c641fe10b7dbd03801ff",
-    "status": "pending",
-    "createdAt": "2026-11-19T11:48:39Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ClickHouse/ClickHouse",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "sourceUrl": "https://github.com/ClickHouse/ClickHouse"
-    },
-    "id": "f96c7aec21888dd7261732e4c1e9dc81ce1854f946e3ebfc17b79d1c67876921",
-    "status": "pending",
-    "createdAt": "2026-11-19T11:48:39Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "rustfs/rustfs",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
-      "sourceUrl": "https://github.com/rustfs/rustfs"
-    },
-    "id": "59c0fb8c693b4d55a7dcc85bcf42ae662c1e245aa3766e1f714994e6c9537aac",
     "status": "pending",
     "createdAt": "2026-11-19T11:48:39Z"
   },
@@ -681,42 +429,6 @@
       "sourceUrl": "https://github.com/dulaiduwang003/Pavise-Game"
     },
     "id": "5df67730b230bf55030ab5c709eca9f5c349744307cc86c4b1bcf23b24206853",
-    "status": "pending",
-    "createdAt": "2026-11-25T13:04:57Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "huiyadanli/RevokeMsgPatcher",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）",
-      "sourceUrl": "https://github.com/huiyadanli/RevokeMsgPatcher"
-    },
-    "id": "63f1f83825166e913a5155c31421734f65a93557e03c188fbaa01801817a550e",
-    "status": "pending",
-    "createdAt": "2026-11-25T13:04:57Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "PowerShell/PowerShell",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "PowerShell for every system!",
-      "sourceUrl": "https://github.com/PowerShell/PowerShell"
-    },
-    "id": "99d7787b55b07f96a264524f789582687c0068f8702fc75bb9807d1bdd4a58e8",
-    "status": "pending",
-    "createdAt": "2026-11-25T13:04:57Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "MewX/light-novel-library_Wenku8_Android",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。",
-      "sourceUrl": "https://github.com/MewX/light-novel-library_Wenku8_Android"
-    },
-    "id": "d50e0097a926e2daec758eb65d5e2222883a0931d228869d96b045b9778e40d8",
     "status": "pending",
     "createdAt": "2026-11-25T13:04:57Z"
   },
@@ -805,18 +517,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "obsidianmd/obsidian-skills",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills"
-    },
-    "id": "675dd871ec805de5d1e204912d2a6425f0d371fa7eaccecd78cb35418e5dfbe8",
-    "status": "pending",
-    "createdAt": "2026-11-28T11:55:03Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "docmirror/dev-sidecar",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -875,18 +575,6 @@
     "createdAt": "2026-12-01T21:20:47Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "ardia-browser/ardia",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "sourceUrl": "https://github.com/ardia-browser/ardia"
-    },
-    "id": "c74c82db4b2776c5f264d320bfb843aa675ce95bfa4e2a9dae1986506c193fc0",
-    "status": "pending",
-    "createdAt": "2026-12-01T21:20:47Z"
-  },
-  {
     "kind": "news-source",
     "objectId": "xai",
     "reason": "sitemap contains no matching entries",
@@ -894,17 +582,6 @@
       "url": "https://x.ai/sitemap.xml"
     },
     "id": "e4e8e5393cc0208eb986bcf3cfabbfa799c2e166c67c6ba2a07af9f08cbaaa38",
-    "status": "pending",
-    "createdAt": "2026-12-01T21:20:47Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "5aba59bd568bc3316812e4f311ded435cac8fb41cae6095478927c069794232a",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "22ed3741ccfa62030b53d24ccfb05bb039ed4289e2c77293b514862068078bed",
     "status": "pending",
     "createdAt": "2026-12-01T21:20:47Z"
   },
@@ -944,18 +621,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "Jakeschincariol/replica-skill",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-      "sourceUrl": "https://github.com/Jakeschincariol/replica-skill"
-    },
-    "id": "fb68baedd8f5f7e31977eee550875be2b685564be811f16778f135ca7dc229b6",
-    "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "jub0t/Concat",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -967,1548 +632,1634 @@
     "createdAt": "2026-12-04T04:27:21Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "d12d1eee68241b61531c2b5d26d0379978ff06296354a09ceb1ba468d76aaf01",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "anthropics/formal-math",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "MiniMax M4: 算力约束下的智能前沿",
-      "sourceUrl": "https://www.minimax.cn/blog/m4",
-      "source": "MiniMax",
-      "summary": "我们来介绍下 MiniMax M4，一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型，也是我们迄今训练过的最智能的模型。",
-      "publishedAt": "2026-12-04T12:00:00Z"
+      "description": null,
+      "sourceUrl": "https://github.com/anthropics/formal-math"
     },
-    "id": "3a72b4ae133808447a0faeae28c59aa32fd3b122e117fb9d03bd635daa5f8a97",
+    "id": "30a69758b67637bb0ffa00733cbfeb17cdabed25fc360687de1f09de2ea62e0e",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "04f029c4bda95bfa689792cfe1b72a4eec72ece7ebb2f14188e7c3e8bbbf8e78",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "p-e-w/heretic",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen4-35b-a3b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen4-35b-a3b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen4-35B-A3B 是通义千问最新旗舰系列的开源版本，2026 年 12 月发布。"
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "sourceUrl": "https://github.com/p-e-w/heretic"
     },
-    "id": "5f38bbf8e400996834fdc98ef28746ca8a7c91c4a1aa2c72fc0a04a3c212487c",
+    "id": "9dff1a43c08bdefc2c427ec9d33df9b8774e63d8382674ff97ff36be22a806ae",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "8ae5bb89e8d5e65bbf8b80b2376ebccd1a60d412d461b872198c91dba310e4aa",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "HKUDS/CLI-Anything",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-live",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-live",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "模型支持实时语音对话。应用或后台模型处理任务时，前台模型仍可与用户交谈，并在任务完成后播报结果。 模型详情 | 接入指南"
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything"
     },
-    "id": "23f87dce073204f9450ea0606697626be2b2755fe69b0278be254518f70a07e5",
+    "id": "e0a128b52fde854252bb47dfa6d1bef454c3e7d5c313ccbbb71d8bf5258ecd04",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "ca37b236b6610980ecb52b354ce76a1faf511c036bac62832a7ac1cf41158c77",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "stablyai/orca",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-captioner",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-captioner",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.1-Captioner 是面向音频全信息理解、复杂声学场景分析与大规模数据处理优化的新一代音频全要素转写与分离模型。"
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "sourceUrl": "https://github.com/stablyai/orca"
     },
-    "id": "8e56b6944f4f09cdb0da3294ca1e1846c821239cd892b620844e2c154dcf5cdd",
+    "id": "4825fc19bdd17e60d7d339c0dc7d91f1590798e634bc32ee677fd6cdcc57ec18",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "1fd6c92630bf117f2bf0d5366dcaee3902182edc1bf08c11f6bf023b63a38925",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "yc-software/qm",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen4-max",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen4-max",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen4-Max 是通义千问新一代旗舰多模态模型，融合文本生成、图片与视频理解及深度思考能力，适用于编程开发、办公、前端设计与复杂智能体任务。"
+      "description": "Multiplayer agent harness for teams",
+      "sourceUrl": "https://github.com/yc-software/qm"
     },
-    "id": "8279b0eb08791ce514e48fd47510213778dea2b29384432236c710371510faa4",
+    "id": "16a4a23cff1093be757409cba2ab77fb5eef4a22c408d4d657495c37175e551a",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "ee0f09c5fcdd2456354e785770ef0fd547fb6805c7073382dd7192708c8634b3",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "cursor/plugins",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen4-max-preview",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen4-max-preview",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen4-Max-Preview 是通义千问新一代旗舰多模态模型，融合文本生成、图片与视频理解及深度思考能力，适用于编程开发、办公、前端设计与复杂智能体任务。"
+      "description": "Cursor plugin specification and official plugins",
+      "sourceUrl": "https://github.com/cursor/plugins"
     },
-    "id": "5db86dddab8d2173d65cd5c79e9f6e98b8388e4f293bd5ac5b1a9e3bc6b671f4",
+    "id": "8c0abb014382d3fa049c094e4fd89a8aacc4ccc2e5149be8ee9a20040df0c231",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "53dae216915e0a7d79cf5a9b52ed9d5d42cd67defeebb67bbbf16a23e422a1df",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "thesysdev/openui",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-realtime-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-realtime-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "实时双工语音对话模型，支持文本和音频输入输出、工具调用、联网搜索及声音复刻。上下文长度为 262,144 Token。"
+      "description": "The Open Standard for Generative UI",
+      "sourceUrl": "https://github.com/thesysdev/openui"
     },
-    "id": "bc44807d3066a85b75640af89234e33ce01faea3f312cc3dc5ffc48823ccecf5",
+    "id": "b8ad17c0dac9b3237958281fa60adcb2d02ce3f1f300e42030da345eefe2135e",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "7464dac03a7e46e331802dfde1bd9d2e95306d0b4ac473d92843843d79849771",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "Marker-Inc-Korea/AutoRAG",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-tts-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-tts-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.1-TTS-Plus 是面向精品音色和内容创作的高质量、专业级语音合成大模型，支持多种语言和方言及流式语音合成。"
+      "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+      "sourceUrl": "https://github.com/Marker-Inc-Korea/AutoRAG"
     },
-    "id": "8dcd4365837d36fc493f3c3b96fc9f4e1987aacacdc5ef0a7fb915efaec381d7",
+    "id": "7af343e17b5241d933a94567bb8eac92afc4f1c8e2f91da4867a8b069ad74803",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "63842e1fa026f5e5de39df5109f8164922dacfdec5df26c33263dc9a0f423ade",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "firecrawl/firecrawl",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.1-turbo",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.1-turbo",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Image-2.1-Turbo 是 Qwen-Image 系列中综合表现与性价比出色的开源图像生成模型，具备四大核心优势：模型轻量，性能强劲，"
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "sourceUrl": "https://github.com/firecrawl/firecrawl"
     },
-    "id": "47d87f9f7098779a75b81d6aa8f94bad4504df5df82a01612ec4f1add1d26dcf",
+    "id": "07c720a1ea86f440c1cbbf3340d4674a251f39979f1c1a9c126adc7fd4dc2481",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "54950bc4666930a62085ef2748e5e97d326fe544eda1065a0cb17ddd9703a51a",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "motiondivision/motion",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.1-pro",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.1-pro",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Image-2.1-Pro 是通义千问（Qwen）系列中一个统一的文本到图像生成与图像编辑模型。"
+      "description": "A modern animation library for React and JavaScript",
+      "sourceUrl": "https://github.com/motiondivision/motion"
     },
-    "id": "19a5b300cdb86598156bf54594dfa39eac161375d3b5f859c91d69ea1de51ad2",
+    "id": "dcb2893d8e59c6c2e7b4898b3d249191c5c21bac8f1dc49417d4a05928589684",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c99046b86a207876e79fa2a07162a641879e9eea3d4c3e0910107f008136e32b",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "TriliumNext/Trilium",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-omni-flash-realtime",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-omni-flash-realtime",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "支持实时音视频交互及文本、音频输出，新增多通道音频、视频聚合和远程 MCP 工具调用，支持 WebSocket、WebRTC 和 AOQ 接入。"
+      "description": "Build your personal knowledge base with Trilium Notes",
+      "sourceUrl": "https://github.com/TriliumNext/Trilium"
     },
-    "id": "ed687b31e50f3fbb00e8b2700f83e951a3fde0e475dd388dc8b8da00f2de480b",
+    "id": "c01e5778c8f56725fe3145afabae74d372fef124ddadb8eefa438137dd6abdf0",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "6a595eb9fb1143687856f58becb5c2c1e91b682f8b5c1c8c425f3e268c35bcf7",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "cypress-io/cypress",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-tts-next",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-tts-next",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "qwen-audio-3.1-tts-next 是一款面向统一音频生成的 Audiogen 模型，不再局限于传统 TTS 的单一语音合成，"
+      "description": "Fast, easy and reliable testing for anything that runs in a browser.",
+      "sourceUrl": "https://github.com/cypress-io/cypress"
     },
-    "id": "0bae5b10c70c71bfe887b23bf6cdc371ee5841a1e18ac75fd583a296e178463a",
+    "id": "e701f4d1146ce187a25df66443f71146a4f6f7150e428aaba584802ae62e89e1",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "f110acf5b04c4dd9bc02fd5a6e96e8b8a12b84639002e9b6613ac91bc3b01ea7",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "CloakHQ/CloakBrowser",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-asr-flash-message",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash-message",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.1-ASR-Flash-Message 是面向语音消息、输入法和企业业务场景优化的生成式语音识别模型，支持中文、英文及多语言识别，"
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "sourceUrl": "https://github.com/CloakHQ/CloakBrowser"
     },
-    "id": "9476b74bbe2b00b0d3fda1b7a7eca0e070df4a57c1b4e6bf39b1120030b63413",
+    "id": "fd2944ee4a9570f5a872937f7f9c4505a9559f1bdae8b628ea9ba128c383a141",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "faadb55daf3356a85c42df2f2505f0512068655d9d8a4620ddafd7e2fddf61ef",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "XiaoYouChR/Ghost-Downloader-3",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-asr-flash-streaming",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash-streaming",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.1-ASR-Flash-Streaming 端到端实时语音识别大模型，面向实时会议、直播字幕与智能交互等场景，"
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "sourceUrl": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
     },
-    "id": "cfa67024ea4adf0ec3b819071079867c7624e63d7136e440003c935296111bba",
+    "id": "b404c7b85b140e5262cee23effedc6484e9c8af0f53fafa02e5a305fa429dcca",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c2460a1a10f2a171c097b95f32f220e733d382278b61094c5d4896cb7eb925cd",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "anthropics/claude-plugins-official",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-asr-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.1-ASR-Flash 是一款支持短语音高效识别的大模型，面向高质量、多语种及文化内容转写场景。"
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "sourceUrl": "https://github.com/anthropics/claude-plugins-official"
     },
-    "id": "41363ae48ebfe3867784903bfc1bbae20ec52598e0e86d8b6d07fde92985fd34",
+    "id": "b360d2d14684cf88bb2ed54a7cddc65d513c416ae683ffdb97ba56d5ee84ab1e",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "f246822d40ff79a0b30391c52ffa4b615bcbd51443a2b69b79c70a6e2dab24a9",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "google-gemini/gemini-skills",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-asr-flash-filetrans",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash-filetrans",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.1-ASR-Flash-Filetrans 端到端离线语音识别大模型，面向会议转写、内容生产与通话分析等场景，"
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills"
     },
-    "id": "2e288ccdf33b4b693c5b8f859c352eb5a55e358e8a5c451652920a13ad13c639",
+    "id": "a7f1cb040f041bedec22292becb3c27c24273c9db37d02de0795a3f85e267dd2",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "fff823abfba4aa11d8266189cb4f6452c8b90ecf5cfa1c00ac3b4972141f26bc",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "ManimCommunity/manim",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-realtime-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-realtime-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "支持实时双工语音对话，沿用 3.0 Plus 的接入协议，保留原有音色并新增 8 个系统音色。"
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "sourceUrl": "https://github.com/ManimCommunity/manim"
     },
-    "id": "a466dcd0eb7002ac35a317b8051e64a77434a12be5ec917f445500205f0091e2",
+    "id": "ef5582a54aa6ab318d3ed4e0c084e03c0bd01facecfaf781898b99898fa2b061",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "880a1c53795099f8e54ac9b39ff7534b83395b5d6b46dd2c86e1e8e0f4c086e1",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "google/agentmesh",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.1-tts-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-tts-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.1-TTS-Flash 是面向实时交互场景的高性能语音合成大模型，支持多种语言和方言，支持流式语音合成。"
+      "description": "Agent Mesh",
+      "sourceUrl": "https://github.com/google/agentmesh"
     },
-    "id": "94797f612562b9446e5a347b45772e73201918f19533178094adf255657a1018",
+    "id": "dc7fdd2f9ff879d630d8f57952b22680a9b432779f946dcd2731a36d850cfa98",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "a5474e0b0d24355ae363eb81ac9439ff5e860c8905950f2ebf397089d407d6a3",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "tailscale/tailcat",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-omni-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-omni-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.8-Omni-Flash 支持文本、图片、音频和视频输入及文本输出，支持思考与非思考模式、Function Calling、联网搜索和上下文缓存，"
+      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "sourceUrl": "https://github.com/tailscale/tailcat"
     },
-    "id": "0ed56944bae5f9d199be248c7d3e5dd4e1406a12440f378930ac10f31a460dc5",
+    "id": "e7d412f54cc23340ebf88b6a7e127b7945a69d19a4225cc8fe7b071e3bf3dcec",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "fc25e61ce6f1ca85ef88a8455cfbb22ba36c6107bc764c263d3d794a25e3f228",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "grafana/grafana",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-mt-uni",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-mt-uni",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-MT-Uni 一次调用即可完成文本、文档（PDF/Word/PPT/Excel/HTML/Markdown/TXT）、图片、音频的翻译；"
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "sourceUrl": "https://github.com/grafana/grafana"
     },
-    "id": "4f7df5f06d48f9e3332c3eb09d1df92517a760baeecc7562527c635c2f3c94b4",
+    "id": "f06e1bcb447ea2447332c0877fa547b4d095fe6a1458ae1c34cadc11a9148a0b",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "2928a6d41de7dcf9803dd346cd1185ecb0655c14290b49b4f58891ea0d0cd4f5",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "meshery/meshery",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-livetranslate-flash-realtime",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-livetranslate-flash-realtime",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.8-LiveTranslate-Flash 的实时版本，提供多语言实时音视频同传能力。"
+      "description": "Meshery, the cloud native manager",
+      "sourceUrl": "https://github.com/meshery/meshery"
     },
-    "id": "c92dfa4d1b9014006ad5c01e75f3994918813aae440822d24259458f559f1ebd",
+    "id": "ed4f83a88f7b8583a17e17e959ed34333f524ee5b2cc7531f723a10c1691db12",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "faed801b86686836c6fe16cb0857d13c052e1e4e24727eb97557e97ff2fe6fd1",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "go-chi/chi",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-max-0902",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-max-0902",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.8-Max-0902（别名 qwen3.8-max-2026-09-02）是 qwen3.8-max 的快照版本。"
+      "description": "lightweight, idiomatic and composable router for building Go HTTP services",
+      "sourceUrl": "https://github.com/go-chi/chi"
     },
-    "id": "225bbbabc29df72776ca18e1efc4b526fea292dee9f233ff6bcb2d8e1bbdf66d",
+    "id": "9b031e2612c0a72ca97276c911810c0959008f6d3adf200783fae9017d547d7a",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c45d8245333820b3fbc90a78a7f41d2b2cee4225fd287123c20dccd14211f587",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "tinygo-org/tinygo",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-text-rerank",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-text-rerank",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "基于 Qwen3.7 底座训练的多语言通用文本重排序模型。相较 qwen3-rerank，"
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "sourceUrl": "https://github.com/tinygo-org/tinygo"
     },
-    "id": "347f4293fdde376ab4e1e5906c2a3d53f547a031e2227fbbbbd154043ba28d32",
+    "id": "df853dca3c8e34bb451d11cee8ebb1f27dfe9307f957a1bcc9987718a5b9447d",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "8c3f020fe1d6b78bc549d8f8662b38a32f808c887cfb50f2964d8db5fb9d5ee5",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "google-gemini/gemini-api-cli",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-text-embedding-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-text-embedding-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "基于 Qwen3.7 训练的轻量级多语言文本向量模型，面向成本和吞吐敏感场景。相较 text-embedding-v4，"
+      "description": "An (experimental) CLI for the Gemini API",
+      "sourceUrl": "https://github.com/google-gemini/gemini-api-cli"
     },
-    "id": "79a2e0b2caaf0333ae2ba0777fc091caef5beccdf19749de8fe6b070e4518290",
+    "id": "27891c0cee84dbe973a5c1b39c80e50df4c9ed4b1c29173bfcaa48db9f2cee92",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "aec36971c21e91b78f035ad1e1c237378cc46e8797b1492371d835f2688df985",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "hashicorp/terraform",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-mt-image-2.0",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-mt-image-2.0",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "专注做图片翻译的模型服务，能将中、英、日等 55 个语言的图片翻译到指定的语言，精准还原图片排版和内容信息，支持术语定义、敏感词过滤、商品主体检测等自定义功能，"
+      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+      "sourceUrl": "https://github.com/hashicorp/terraform"
     },
-    "id": "2226bb71065a0d59792c56a6cd855cc1abaade85d494452a2e3c79410f4bfe3f",
+    "id": "c4c261396e857dc9deb2a2b42882f275e1f935f98e991bca556bd3d71bc6135b",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "7c7f820d98d3d1d98c1020a63c19667b08b55a6c59f371402ae38182d0a1e5e4",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "jaegertracing/jaeger",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.8-Flash 是通义千问多模态大模型，兼具强大的理解与生成能力和出色的响应速度。"
+      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "sourceUrl": "https://github.com/jaegertracing/jaeger"
     },
-    "id": "5dc5d1083e460f4c00a2f6428ec2139fe6aa4edd77d088bc0f108fea0245b75b",
+    "id": "53453c20aafb59ca949a75dbf4de781313611f2572b19fbaf6ae6d94c6a03a9f",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "e4f087b763cdf250023d5ff426c8890741eca8357ff4d057b8b57fa504c02e48",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "d2lang/d2",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-27b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-27b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.8 系列 27B 原生视觉语言 Dense 模型，模型效果相较 3.6-27B 重点提升了文本和视觉模态下的编程和办公场景能力，"
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+      "sourceUrl": "https://github.com/d2lang/d2"
     },
-    "id": "979fac074cae657ac321e6e3ee9be420a35e6b59bba010a874c8833993d65a08",
+    "id": "a6824d23ad37030269278e26c90dcb422c886463a3c09baa9700c0287fb3e4cd",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "f4ae54288f409e9c940656cf86c00419aef5e7e7cb316ce1ac8f72db252b24ff",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "charmbracelet/bubbletea",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-2.4t-a95b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-2.4t-a95b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.8-2.4T-A95B 是通义千问系列的开源版本，2026 年 8 月发布。"
+      "description": "A powerful little TUI framework 🏗",
+      "sourceUrl": "https://github.com/charmbracelet/bubbletea"
     },
-    "id": "e873b9d54a03e9b0b817fe6b88e5691cc9f3eab93cd7b7f51edd2fe9dc0ecfdc",
+    "id": "c508ecf7d123408be11c149ef6511ac0dc73aa6a22326c36d0fc51190e019f67",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "1f703cc2c66252a5721291d514056b9b9c1ca5e8d52669154a40bd73b0d24808",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "GopeedLab/gopeed",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-3.0",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-3.0",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "指令理解清晰：支持最大 4.5k token 输入，复杂图文指令一次生成到位。 文字渲染稳定：10px 小字、12 国语言、20+ 字体清晰可辨，"
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "sourceUrl": "https://github.com/GopeedLab/gopeed"
     },
-    "id": "ee84fbb424870d2139cbce8a665a9c0bb2e64ca4da2d9cf5b70b00227273c309",
+    "id": "821cbd590f909f88fc98eb68358381be5fc7f9df41b217e5d16181af80e2e677",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "03fff5688f9b774ca30d2b26a5b58b78123eada8ce8bec588d45b1ea1925b7e0",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "throneproj/Throne",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.8-max",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-max",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "2.4 万亿参数 MoE 模型，编程与办公能力全面跃升，可自主编程十数天交付完整项目。胜任法律、金融、设计等数百种专业任务，一次对话端到端交付生产级成果。"
+      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
+      "sourceUrl": "https://github.com/throneproj/Throne"
     },
-    "id": "92dde1cd9a204c8a231f10e89a18ab8ef9b6c853c002cfe4f30a26045a5d6c93",
+    "id": "7768d51bf9dd4a63a0e64d1e68b24180e11b79440c7f11e74b5e9c474f0b0e0a",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "02b4769ba7a6766a07340b5f198cf119815f9e2d73eeccf04f52f8225685b954",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "SerenityOS/serenity",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.0-asr-flash-streaming",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-asr-flash-streaming",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "The Serenity Operating System 🐞",
+      "sourceUrl": "https://github.com/SerenityOS/serenity"
     },
-    "id": "f10c6e1278b58a5d738a9d8c31ba067bef7b4319a208c11dfea222f13d9740c3",
+    "id": "e8ca44b4323cffd066c2b0538d1685b8e99263657405ce3c83c320d55eee53ea",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "b99670f14cae4588491e95097f8c1ec7ad59271db68aa84e5935eb6685db43bb",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "SunshineStream/Sunshine",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.0-asr-flash-filetrans",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-asr-flash-filetrans",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Self-hosted game stream host for Moonlight.",
+      "sourceUrl": "https://github.com/SunshineStream/Sunshine"
     },
-    "id": "a6eccb2eb1665619da7ec4e31f7c549b8fa436b0cb4605e6d89a190939fd1785",
+    "id": "b701a3db71139b30ede13db770239d4fd6abcf0dac4f0dc4b391faf313a30fc7",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "236c1b343d16b71752da52f45fd7376bfd297a791c66d946360e11ad2b6e5034",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "Helldez/BigMoeOnEdge",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.0-asr-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-asr-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "新增 Qwen-Audio-3.0-ASR-Flash-Streaming（实时）、"
+      "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
+      "sourceUrl": "https://github.com/Helldez/BigMoeOnEdge"
     },
-    "id": "b9a68e666d347d6f1ddd33b41db2b2e574808832fea74db7495a827e8735c6a6",
+    "id": "aacb02a7f09c2935d3ab65a93ec8837fa7072a6339c62667c6de9ab77d4124e3",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "2c2de4a3772cf898af1e0156caf96b9dcf2b18c5aa23f2fbb697275fd56d3233",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "telegramdesktop/tdesktop",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Telegram Desktop messaging app",
+      "sourceUrl": "https://github.com/telegramdesktop/tdesktop"
     },
-    "id": "e68a8a04c21402d9ed572c4787f92748be8fec11bb6b604d757b816afb65653e",
+    "id": "19412b41ee45830ef1e9d43a184c9f36383ea9a41d78ace74187eaa7e5212352",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "b5995e878ae5cc6c9e072f8d88b3ee52ce89c5b06ad7d0df896f66924c5e82c3",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "zeux/meshoptimizer",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-flash-2026-07-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-flash-2026-07-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.7 原生视觉语言系列 Flash 模型，相较 3.6-Flash 全面提升多模态理解与 Agent 执行能力。"
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "sourceUrl": "https://github.com/zeux/meshoptimizer"
     },
-    "id": "f5e30dc76c42640ac9cac3ef3a91f6c2ca23a5190cc65264302b0b46d16d5a21",
+    "id": "442862b1032d5f575285341439fcec5828e2c3716e98248642805b105345792d",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "fa4f93c36ffc48ebe60c2ec5ea457f7e4ec203ab7bd9a00f05961bae2efd6839",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "mg-chao/snow-shot",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-3.0-pro",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-3.0-pro",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "内容丰实：支持最大 4.5k token 输入，支持图中图密集信息排版，让报纸、分镜、菜单、试卷等复杂版面一次生成。"
+      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
+      "sourceUrl": "https://github.com/mg-chao/snow-shot"
     },
-    "id": "c03f71282e4277ccf1102aa46cbbb8eef781178dd12fc5d53a8aeae1a32db804",
+    "id": "dc709ea2a90844abbeb005b2bf0f2a8cff776b010f41aa360cd97cb6d6207bb6",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c2aab8e4d613a7511f1875560bcc594b8550d78453ec2108fd3ccdd6d6e21055",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "microsoft/terminal",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-text-embedding",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-text-embedding",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "是通义实验室基于 Qwen3.7 训练的多语言文本统一向量模型，相较 text-embedding-v4 版本在文本检索、聚类、分类性能大幅提升；"
+      "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
+      "sourceUrl": "https://github.com/microsoft/terminal"
     },
-    "id": "269ee774b052e54dedaa1ed5bc5eddeaa8ca88a8148655dadd25798c51f7ea5e",
+    "id": "d9936f0213ee2add3d40a66aa93c7fff89a43992289b3765e6d6e7fddbdd9646",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "0227554aa66ea73a054831dcfe649c644857d3918d19b63fc9c6b0c49f6e08a3",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "recastnavigation/recastnavigation",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.0-tts-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-tts-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.0-TTS-Plus 是面向高质量语音生成场景打造的高性能语音合成大模型。"
+      "description": "Industry-standard navigation-mesh toolset for games",
+      "sourceUrl": "https://github.com/recastnavigation/recastnavigation"
     },
-    "id": "794321545ecdafd88b74c3a1445acb947bee32e5be085b0be1a6dca80c6f95b3",
+    "id": "12698468c819561f6950e7deb9c3bc83bb5d32276b483107c69134aa970253e7",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "fad3a3025aa947af411719829c020f288c2df164fcfc9ace72d96a16e0ed0684",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "doitsujin/dxvk",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.0-tts-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-tts-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Audio-3.0-TTS-Flash 是面向实时交互场景优化的高性能语音合成大模型。"
+      "description": "Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine",
+      "sourceUrl": "https://github.com/doitsujin/dxvk"
     },
-    "id": "d3e6b7ace8c355e1f9cd3cacafeecf9168ad59f0ad36e91896770a4f6cca2568",
+    "id": "aae02fb09b3ceec51a03065141c1915fc4d5da10061f0c16430abb7626b1c527",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "65d077322661c8cd292f4120135183cb2d67f280c2a2687e7b8377ef8d81b216",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "dashdogy/MFG-Unlocker",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.0-realtime-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-realtime-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问实时语音大模型 是一款登顶全球权威评测的下一代实时双工语音大模型，它在全球权威第三方评测平台 Artificial Analysis Speech-to-S"
+      "description": "DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs",
+      "sourceUrl": "https://github.com/dashdogy/MFG-Unlocker"
     },
-    "id": "a692b7738492ab188ae1514ecf966396890b10d55190ed95c9432a4552467150",
+    "id": "c0d2b3bfa8df89cb5e155bee2230e0771abc6a989c1d92ea9c5c17edb76905a8",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "46eac3be0d188c2e2268022e2fbc72b23ee4705b15c7c7c7b32d401a037b45a9",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "optiscaler/OptiScaler",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-audio-3.0-realtime-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-realtime-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问实时语音对话大模型 3.0 是一款登顶全球权威评测的下一代实时双工语音大模型，"
+      "description": "OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.",
+      "sourceUrl": "https://github.com/optiscaler/OptiScaler"
     },
-    "id": "d462724500c27db2e901e020c6546c27b9bddb7788c5f7edafd6c2786060e53b",
+    "id": "bc8ecfe130c9e470e73baee0f6d317496e91cc2c3407df1d51267dd61eb6fe0f",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "b4a3a4da5d6fdf1ba587101d172b9be41f593fd03c6980670a3136f52690dbc7",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "google-gemini/cookbook",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.0-pro-2026-06-22",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro-2026-06-22",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Image-2.0 系列满血版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+      "description": "Examples and guides for using the Gemini API",
+      "sourceUrl": "https://github.com/google-gemini/cookbook"
     },
-    "id": "328e050b87a7258cb759ea496e99896e06865a6f44b43dcf8c2972aab151c01a",
+    "id": "82d2bc36be90563588f1cf49ebf3a49b44b839e7ea3a5670bdb9e3baafe09f6b",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "55954fec60cf9e8e3bb6a734b946f73d0b5571fb05551985d5baedaebfb0dc4b",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "ed-donner/undercover",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-ocr",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-ocr",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 系列 OCR 模型，在文档解析、文本定位、关键信息提取等方面全面升级，"
+      "description": null,
+      "sourceUrl": "https://github.com/ed-donner/undercover"
     },
-    "id": "378bcf95b80108b960e76677de2bb302a37b145a6122e9cf4ee9c1e2249a066b",
+    "id": "5a5db3a12d544ea85b0e60dbd04b9aa2c934ebccfc2a8192632ce31cbe089e85",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "29531c91bc4b567084707604f0de2c75d7047e1d799560dd774ca373ad2f9366",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "NVIDIA-NeMo/Nemotron",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-max-2026-06-08",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-2026-06-08",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.7 系列中规模最大的 Max 模型，相较于 5 月 20 日快照增加了视觉模态理解能力，能够感知真实世界场景，具备多模态交互混合智能体能力。"
+      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
+      "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron"
     },
-    "id": "c7513c367d7abc6b065f24d27c680eca602bb4ae86ce96b4cea186272a31ac09",
+    "id": "dc9b95b3f47fd8358ef86e37bfaaf6c4fb9455b9024c3acc954c9021d4dfc7cd",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c6afb2a4fbadd4a413535010fdd827950a2a45045319514f157569633f1858fd",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "GokuMohandas/Made-With-ML",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+      "sourceUrl": "https://github.com/GokuMohandas/Made-With-ML"
     },
-    "id": "398ce6935c6804b61ce189b47df03e96bb97f0da1ed729639aefe7c9d3261904",
+    "id": "f7180ae3e2c03c09999ec52e192ac40fa3e3bfd85b6dbbdee38b24115c27433b",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "267654e99033fd4c88016e3359beb40d876aa234d0d138c0d43c26d583959e49",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "PyPortfolio/PyPortfolioOpt",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-plus-2026-05-26",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-plus-2026-05-26",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.7 系列中高性价比 Plus 模型，在强大文本能力的基础上全面升级了视觉-语言能力，同时保持了在编码、工具使用和生产力工作流方面的完整智能体能力。"
+      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+      "sourceUrl": "https://github.com/PyPortfolio/PyPortfolioOpt"
     },
-    "id": "751fade47f7ba005fd04a0b099bb33b8dc5a51f3a5fa898c326abc3d63116277",
+    "id": "4eee9d86e12e610b93104f9ba738a66e1d2fd7a35749075920e53a279a6b5697",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c38a0bfa106e954999b392a8f35bf408cc953c9024943a15faa10f2874c58942",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "WhiskeySockets/Baileys",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-max",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+      "sourceUrl": "https://github.com/WhiskeySockets/Baileys"
     },
-    "id": "88ae9d18a4e7ec021e62af36e41fb94955fb7bc5d9e1bd17d306f0208ac8133a",
+    "id": "d011b57583b695f5934ce7f4775283370a9dd99a925a16066dc7718eee43b9e9",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "60d73671f497f3fa173ac90c628e782654400754b7726d993eaff8893bac38d5",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "chartjs/Chart.js",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-max-2026-05-20",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-2026-05-20",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.7 系列中规模最大的 Max 模型，当前开放纯文本模型能力供体验。Qwen3.7 是面向智能体时代的新一代模型，"
+      "description": "Simple HTML5 Charts using the <canvas> tag",
+      "sourceUrl": "https://github.com/chartjs/Chart.js"
     },
-    "id": "92fb4ce9ab7d1a9af8d10512aa3f296e303f065d976bcc36fde0231d01d0bc7f",
+    "id": "ec83f32525981a83eff3091706e244eeccf26c05bf3381c32591e7899910c1be",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "b60e9b72c75b82efb790422509c22c862d5c7a9685be8c1a0bd17c1d0b437eab",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "elviscjn-cjn/antigravity-context-viewer",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-max-preview",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-preview",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Antigravity 上下文查看器 · 上下文监控 · 模型额度 · 自动切号 · 速度对比 · 用量热力图 · 费用参考 · 下一句预测 · 原生设置 · 更新自愈 · 免改盘汉化 · 免 TUN · CLI | Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI",
+      "sourceUrl": "https://github.com/elviscjn-cjn/antigravity-context-viewer"
     },
-    "id": "f94e846a52e367e5c9216d2bcb386039498579d9b69bcb2bdeeb15f477ae884a",
+    "id": "ac20a7b6ba8897d1b422969aee2ddc12d1392798cd3601b0cbcb0b387a0b0bf4",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "bf95a072788ecae3f916d05f56cd38ba52057ae408d711b2edf598ad43951e73",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "greensock/GSAP",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.7-max-2026-05-17",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-2026-05-17",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.7 系列中规模最大的 Max 模型预览版，仅支持思考模式，开放纯文本模型能力供体验。"
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "sourceUrl": "https://github.com/greensock/GSAP"
     },
-    "id": "7891ef767010096998ed61a7e67497ee1a59886533538d326a811bc24a60e0af",
+    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "db0ec1a38a603b92b47e4026a20ca15fc6615ee5c0410ed925ae784c41b6e3e1",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "webpack/webpack",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-livetranslate-flash-realtime",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-livetranslate-flash-realtime",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
+      "sourceUrl": "https://github.com/webpack/webpack"
     },
-    "id": "3665e4139086b23c7e1ebedd9b680dee78bd7b4401f22899d94a5d85d0712636",
+    "id": "add49568d353cb0374820e3d62b394706032b7873e832829d62762974796c6d8",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "bce7d650ef3b3ddab2ede2600077828c4ff926cd110bb0c072768fd1050b42c0",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "Smart-Paocai/VioletToolBox",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-livetranslate-flash-realtime-2026-05-19",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-livetranslate-flash-realtime-2026-05-19",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5-LiveTranslate-Flash 的实时版本，一款高精度、高响应、高鲁棒性的多语言实时音视频同传大模型。"
+      "description": "一款面向安卓开发的多功能玩机工具箱",
+      "sourceUrl": "https://github.com/Smart-Paocai/VioletToolBox"
     },
-    "id": "196360a09f3d6769f19fe3a76a2450b3f759feb51c923bc191b9058647b8172f",
+    "id": "b8d18a655ce90f4eb92ed8073202721287990e55eb389a1f1ecc85793b15ef8e",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "cb8967c743a800471e1e8b9104110cc7cd2acc4e2af7511a12b09645e6a86c89",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "hellzerg/optimizer",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-plus-2026-04-20",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-plus-2026-04-20",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 原生视觉语言系列 Plus 模型，相较于 2 月 15 日快照，本模型在 Agentic coding 能力上大幅提升；推理速度显著提升；"
+      "description": "The finest Windows Optimizer",
+      "sourceUrl": "https://github.com/hellzerg/optimizer"
     },
-    "id": "cfd6ff7bcf2690fec67555008b27db8fbb5cd6bfea0936c78761dbd54426fedc",
+    "id": "19d5b125d44b1d431ab37519ee352636b46a59778ad61bc0afe0a80b459f0572",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c6623bc35461fc5fa2513de8bbca84cfd79f6ebc71afedcc874e566a1d7ac7e4",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "luolangaga/tubatools",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.0-pro",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。",
+      "sourceUrl": "https://github.com/luolangaga/tubatools"
     },
-    "id": "24bf37e7c4dfa8f99999ca6ede0e034e092ce7f3f16a746684d3e9416ccfd47a",
+    "id": "993cceef221fdb12b6c96ca5477be03f2af7b2bad9637e7e68d965b31b2e802a",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "216c2544e780140b439afe61bb7f1809d7d07836fca5c039f150245b37f36591",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "OpenRA/OpenRA",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.0-pro-2026-04-22",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro-2026-04-22",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Image-2.0 系列满血版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+      "description": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+      "sourceUrl": "https://github.com/OpenRA/OpenRA"
     },
-    "id": "0edae72d7d94dd409bad132de351627ff3dbc09a464638c5353077d407deeff1",
+    "id": "e4d42b0e4b2b485e38c3431d514c31d019b867fabf682957571f0bc0d85838d9",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "8d80e249d3c09ae95f8d4d752740674397a6f452704acb3ae8fd7bf61a349110",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "tModLoader/tModLoader",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.6-27b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-27b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.6 系列 27B 原生视觉语言 Dense 模型，模型效果相较 3.5-27B 重点提升了 Agentic coding 能力、"
+      "description": "A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations",
+      "sourceUrl": "https://github.com/tModLoader/tModLoader"
     },
-    "id": "394e4e0abacfc718bf8ce71578361e26ceca21c66fa73065a57fff677b6e7578",
+    "id": "a64bbdb0c0414283dbff0dcbbc2fea3628f68e17cc082c3ecf7fde20f223e791",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "94b4ab733bed673cbb7d70feba0aa38eb7a01d0620f4f69f9144e9ae073f9989",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "LibreHardwareMonitor/LibreHardwareMonitor",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.6-max-preview",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-max-preview",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.6 系列中规模最大的 Max 模型 Preview 版本，当前开放纯文本模型能力供体验。"
+      "description": "Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.",
+      "sourceUrl": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor"
     },
-    "id": "df81221ae35a2e332f62ebd868d53b360e767792f26b06b67b5212d707d8cab5",
+    "id": "f2dde2b625b40b0f6a7527d47d00adf60d7a8125dd5841e534ec2638ec52eb1b",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "6a2be26f0079e7a9f958188d82051df579a1f88d0e0590623ef70c07bed586cc",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "dlsandy/Transub-Player",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.6-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Open a video. Subtitles follow. Windows player with live dual-language subtitles.",
+      "sourceUrl": "https://github.com/dlsandy/Transub-Player"
     },
-    "id": "e850bbb7f2f76a8cf120ddd774e256964853f5ac452e5159d1f6ad6e1aa0236e",
+    "id": "5a3517a8def299e10c73a85d20d3b75d57bdcd4d9f5475ba001b0a08e094119d",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "d519b911607f7c75baba41114358c6008b633793d80da89cd4e1cf245e35f6c1",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "Tianyu199509/DeskBox",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.6-flash-2026-04-16",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-flash-2026-04-16",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.6 原生视觉语言系列 Flash 模型，模型效果相较 3.5-Flash 显著提升。"
+      "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
+      "sourceUrl": "https://github.com/Tianyu199509/DeskBox"
     },
-    "id": "bb1fc92bf7358933f9081cad4298cca315d8f3baf7bd100595343fa3a48411da",
+    "id": "8401b834e8d8ae5bba31d0980e591e3be0e1e591ec8d71f460296342bb67ede7",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "a389b8b2cb18bd466fa54ab2369bab4f6acb9df8777ac25c3b0bc733347e1bbb",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "keros68/binglan",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.6-35b-a3b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-35b-a3b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.6 系列 35B-A3B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+      "description": "冰蓝桌面：Windows 11 桌面伴侣，统一桌面信息卡片、待办便签、安全分组盒、Dock 与任务栏外观",
+      "sourceUrl": "https://github.com/keros68/binglan"
     },
-    "id": "cad3d55ba26f986ea9e9025a8bca85882bf5458cc5b704005a262f1a6c3aaf6e",
+    "id": "92859cb7761d3572ae688bfe0013011ec9dfb81cee7657e8ebbf2704eda9137b",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "12a98c9bdaa685db8f6ab558986db11e18223e5f22af8bad4ebab62c6a546413",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "hyperium/hyper",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.6-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "An HTTP library for Rust",
+      "sourceUrl": "https://github.com/hyperium/hyper"
     },
-    "id": "092ac72c04bea06a2690081a8c3dc58c015b7fe7b314f0a0056573ebe54437cb",
+    "id": "24f1084eda020604d3b6a8a01022389d6e492759954fcbd8eec3faa26e0631ba",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "60658fd696571465055c95c03c8412be926936ef8a75da6b6915ffafe423500e",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "LadybirdBrowser/ladybird",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.6-plus-2026-04-02",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-plus-2026-04-02",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.6 原生视觉语言系列 Plus 模型，展现出与当前顶尖前沿模型相媲美的卓越性能，模型效果相较 3.5 系列显著提升。"
+      "description": "Truly independent web browser",
+      "sourceUrl": "https://github.com/LadybirdBrowser/ladybird"
     },
-    "id": "596d2893d0e9fce421aff423acfd9e7494c8b8e7525d42367080e4f347f79dfa",
+    "id": "b33dd6a08d66451735cc69f2c58cc40f24fbc313178773d4114cde9f4b4b054f",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "02f9c35172600307d3044b0fdda75c10b4e2dd84e312f91a7bd8cc3f68e7699f",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "apache/kafka",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-plus-realtime",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus-realtime",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "sourceUrl": "https://github.com/apache/kafka"
     },
-    "id": "c4239a07d319af591c2a201792f309544403ce266eab215222158f5dd60ac3f1",
+    "id": "a87e3b0b983b23c4f57978e65c0387555be803581f942e8d6f80d97bcc306067",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "444f45267aa8dcf5dc840c4a7f2503eb373fa68914db717ac98647aefd46cbef",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "TelegramMessenger/Telegram-Android",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-plus-realtime-2026-03-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus-realtime-2026-03-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+      "description": "Telegram for Android source",
+      "sourceUrl": "https://github.com/TelegramMessenger/Telegram-Android"
     },
-    "id": "1541bd4619fefe9056e3a6a4e9a7e9a09129b73a8aad38a8cb7d372163d0c243",
+    "id": "e43dfdeb80eb13d9cd38b9cd24147a45b15bc766cc9cfa07f021d57e0d80e16c",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "ddaf3f614799ccc39740cdffbb75f7ef8102e858bca6488af0fd755fbfd70f59",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "exteraSquad/exteraGram",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Telegram client based on Android sources with new features",
+      "sourceUrl": "https://github.com/exteraSquad/exteraGram"
     },
-    "id": "3f30c8e6227785edd807648e4c80f710293a5aba3a6b3f4c965dd5744bbbd2ad",
+    "id": "27c11bf071ed531dcc0906d52d656a8a5bed72a2cdff6061cbf6f514b61137c0",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "75c794a7a876474b560772bfa0a225c4a189d6ab4e38c568591b94d14fcabf0c",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "OpenAPITools/openapi-generator",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-plus-2026-03-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus-2026-03-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+      "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
+      "sourceUrl": "https://github.com/OpenAPITools/openapi-generator"
     },
-    "id": "870d680ba447015a4279ddd1bd2136405a5544194bbefd59fd2a0638539c3ec5",
+    "id": "91ceb78e404b076f0c6d107acefa6f4d3bb09ee373d12e2ada2c04a3d2ded843",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "4469a888ba29238f36c89e732477d27121b0b394b71804c83eca919bfcf92580",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "aleixrodriala/newtube",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-flash-realtime",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash-realtime",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
+      "sourceUrl": "https://github.com/aleixrodriala/newtube"
     },
-    "id": "e82f62d55a0a4ba58a3e7ce64fbff833e8ce8f86bd23c57e45814ada9275f88e",
+    "id": "6bfa1445b9abf3c9212f7748d0be8fc661fcfb739b716b15731c4c9276cfa139",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "0a395758054cb18415e389391891e51779f9f4c8a10d9414c4d1f0fcaa9aaf0b",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "apache/cassandra",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-flash-realtime-2026-03-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash-realtime-2026-03-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+      "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
+      "sourceUrl": "https://github.com/apache/cassandra"
     },
-    "id": "62b86ca8d150c2a9a0def2b266f03aedf86731e1b09b40b803ffbbb6b1c0d968",
+    "id": "a7a22f6190d69e17c1b1c282d0c131b8caac36222d884a9f425f090ddcfd5966",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "aa4ac1e03b81096883d126638fcd6484b8b42895ecd29f97b4b6c6f7bb5d4947",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "TGX-Android/Telegram-X",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
+      "sourceUrl": "https://github.com/TGX-Android/Telegram-X"
     },
-    "id": "23a79ea66f601920e990aa5d594295fc4f39fd417008a0ce8352742283cd3a99",
+    "id": "eebf5983fd5e801cd7baeaf96d15be9a5546df987bda85c5b9795c399150b55c",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "880bc9526ea522758b1504326546eed8fd66d7a660a7f19961cc60ba00b3988c",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "apache/shenyu",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-omni-flash-2026-03-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash-2026-03-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+      "description": "Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.",
+      "sourceUrl": "https://github.com/apache/shenyu"
     },
-    "id": "05a0da1cc70d595a15c7f4a443b64743ac90cf335fa478d1bd6c60be671a35e9",
+    "id": "91c896a53b0d90aa03a5f1c85686b7819f09dd204eaf8281ca47820cbfd65d65",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "d8454e6967321ba0edb68960b2fe6a971f90ab4e0c6cd34637ba28d945d1df87",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "AntennaPod/AntennaPod",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-deep-research-2025-12-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-deep-research-2025-12-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问深入研究是一款面向复杂研究任务的高级智能体系统，具备多轮推理与全局规划能力，能够运用互联网搜索等多种工具，对任务进行精细化拆解，开展推理与分析，"
+      "description": "A podcast manager for Android",
+      "sourceUrl": "https://github.com/AntennaPod/AntennaPod"
     },
-    "id": "732fa5f466ca4edf85b8d8862340972683b6d972ca97205bcdaa6816e329f0c7",
+    "id": "d8438bfb7f0ae309d75b2793724fc504653749890e5fc142a8c1061d33b8e3d3",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "3fbb0d1cd163c171aa2b57cf41cc7a87d70349f02f734cd604138054002b6113",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "hxreborn/morphe-patches",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-asr-flash-2026-02-10",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-asr-flash-2026-02-10",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "通义千问 3-ASR-Flash，一款基于大语言模型的高精度、高智能、高鲁棒性的多语种语音识别模型。"
+      "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+      "sourceUrl": "https://github.com/hxreborn/morphe-patches"
     },
-    "id": "f07e3ae1bff315299ed9d487e7a1f26c1af9fb61bdfdedc79e8c84e8238f7735",
+    "id": "569b92d5ef5fdddd22c9c1981619f63a104f3057d9b790f6c4364c61bcf689af",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c06035761d85abe8b2f5d6198a5e4c31c23c7015f6015e098501dca88eb2d887",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "spring-projects/spring-framework",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.0-pro-2026-03-03",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro-2026-03-03",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Image-2.0 系列满血版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+      "description": "Spring Framework",
+      "sourceUrl": "https://github.com/spring-projects/spring-framework"
     },
-    "id": "da375d4aafa620e029e605c4ea03c734e637dd70e19ed2a64640b954398bd44d",
+    "id": "dc4a9b090c5d48a6cc66de8cd590070fe642657d17e054cce9590a285ec18b8d",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "e268d2451b9f24f98296a4d07d97986ae0a60e44bd7ca05db0343abd0d353bff",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "RikkaApps/Shizuku-API",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.0",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "The API and the developer guide for Shizuku and Sui.",
+      "sourceUrl": "https://github.com/RikkaApps/Shizuku-API"
     },
-    "id": "739ec0f7842541693af54c51283da9c8b75cb19b47a53601376145be1daf4795",
+    "id": "3d245323cc6f09947ee509ec0f710fd95b7476df30c1961a0e634b6bd447583e",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "32e43f496e8fa9baa387976c5f0f8b4b2e6f9b70884db2b8a4ef3f39f6e12194",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "apache/tomcat",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-2.0-2026-03-03",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-2026-03-03",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen-Image-2.0 系列加速版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+      "description": "Apache Tomcat",
+      "sourceUrl": "https://github.com/apache/tomcat"
     },
-    "id": "a706e3a06c75fab45ea99a275adbb18b673afac289d5bfccf8544853de7783ec",
+    "id": "2ce86841625acac77ded64d9c1ee44da7653d6c832b001ee92c5c81720cff3fb",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "f891f6be6c2356f10542007e8db5279f13b172c2f0e92546f08e99fbfb7708cf",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "apache/dubbo",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-flash-character-2026-02-26",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-flash-character-2026-02-26",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问系列多语言角色扮演模型，适合拟人化的角色扮演，同时优化了限定人设指令遵循、话题推进、倾听共情等能力，支持个性化角色的深度还原。"
+      "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
+      "sourceUrl": "https://github.com/apache/dubbo"
     },
-    "id": "426f48765fcfe25e45bdd33b10190f81ba0294acea79158973900de6ef8fc4b7",
+    "id": "aa129b196a1b8993b34f05abaf02d2b21428eaeee1226e25dd0d89aa32c31ef7",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "9b7f001074a06aca6455a2f8ec88a8e68868b6c871eb9e1fd6c91fded42a7985",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "OpenLineage/OpenLineage",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "An Open Standard for lineage metadata collection",
+      "sourceUrl": "https://github.com/OpenLineage/OpenLineage"
     },
-    "id": "fedbe6c3e3760775de816597de2b90b90d1a0b455f22f9f8d1d9bf078ec3e74a",
+    "id": "ae5d592b2640ad764a0701716637c2809e65e2ca3c66f598cbe202874dd6868a",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "4de7593ea6464aa984e1ec54cc21a5962beafc5c44caf92fda68fe2b52db0877",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "laravel/framework",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-flash-2026-02-23",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-flash-2026-02-23",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 原生视觉语言系列 Flash 模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+      "description": "Laravel is a web application framework with expressive, elegant syntax.",
+      "sourceUrl": "https://github.com/laravel/framework"
     },
-    "id": "dde3b723629336d47db3271eae9568e6fe93c3aa8e73c9f4161abf216c9ceb61",
+    "id": "45ba27f9ae351825e2bada0251faf8ab4bc70d278d7483c6b58638e59539a325",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "bd093f8c80472de9fd5246cc0d903b1d8a5e65ad13e9530e7e7dd65f1af7332f",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "nextcloud/server",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-35b-a3b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-35b-a3b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 系列 35B-A3B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+      "description": "☁️ Nextcloud server, a safe home for all your data",
+      "sourceUrl": "https://github.com/nextcloud/server"
     },
-    "id": "04d1d94c975915fe02460dfda090a946c8188b52d40ecdec669f2bc7f59b5042",
+    "id": "9d97d35e2bff60b8c5e21ebded9ad79bb58816c8658001e30d8e9908a2f24fdd",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "387367cd816e2c368d745756ce1274ef58c52956b0abe91e70a148532bc43b83",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "filamentphp/filament",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-27b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-27b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 系列 27B 原生视觉语言 Dense 模型，融合了线性注意力机制；响应速度快，兼具推理速度和性能。"
+      "description": "An open-source framework for building polished, maintainable business software with Laravel.",
+      "sourceUrl": "https://github.com/filamentphp/filament"
     },
-    "id": "83935826ee716ff87588dfacfbf6d6e82a5b871c1defd679f05430b499dd555f",
+    "id": "dc678e9d7ac1d18f6665558acdc5a2fcde585efa75dc0070045ecfc460b5575a",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "2f54d98c51f1f6535755a0e7b307d93fedeef9e995c9cbcd32e43c885394b064",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "symfony/symfony",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-122b-a10b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-122b-a10b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 系列 122B-A10B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+      "description": "The Symfony PHP framework",
+      "sourceUrl": "https://github.com/symfony/symfony"
     },
-    "id": "5e0e506266b56525b928e7cfaf5be422a55e1c3070d7d72cd296b4f7d3fcd510",
+    "id": "ae05209f1df07b1dd690b3764a667cdb49686b6113ad5adfb28b2f7df0d1ac09",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "3512dee93358fe43ccac934026cd67d850a1360992df6566f7228415f94c1b04",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "jez500/pricebuddy",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-coder-next",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-coder-next",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3 系列新一代代码生成模型，效果接近 Qwen3-Coder-Plus 兼具更优性能。"
+      "description": "A self hostable app that tracks prices and sends you notifications when prices match your preferences",
+      "sourceUrl": "https://github.com/jez500/pricebuddy"
     },
-    "id": "6fa3db56656f69edb11b63fb96e86da6cb9a4fc7d4709cb19029c7baa006d899",
+    "id": "02b5b379cc2a0c6acc8ffc45e7b3319d111f03449b1bb8d71df649b05b4043e6",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "38b423f7303d89f86e2a2a049370422137f9a8618ad671a70799def71803f8ce",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "phpmyadmin/phpmyadmin",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "A web interface for MySQL and MariaDB",
+      "sourceUrl": "https://github.com/phpmyadmin/phpmyadmin"
     },
-    "id": "6ed904f1aed98a09db15ef797405999a84132b484582cb27cb60e1c788dcb0cf",
+    "id": "8a6a9fb5e6852cc83a6c9236d98394a93302656c66052346b7b61ba9a7314942",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "0669ed97b12f64b4b00692b95ea8fd5f7be871676e16fac2128288edabaf8acd",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "cedar2025/Xboard",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-plus-2026-02-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-plus-2026-02-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 原生视觉语言系列 Plus 模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+      "description": "High-performance panel based on V2board secondary development supporting new protocols and new features",
+      "sourceUrl": "https://github.com/cedar2025/Xboard"
     },
-    "id": "1351aeaf107a62b484b445e0f9c32cd41f843d101212c3f3583adc325acf40c5",
+    "id": "eb29525938a8a657a5820702a90881b97371ac147f845050561b0e2378ec4010",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "90e9ed0b7e8e0e62e4fc4f421897a5c738516183bcce8152780ea2267482460c",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "grokability/snipe-it",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3.5-397b-a17b",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-397b-a17b",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3.5 系列 397B-A17B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+      "description": "A free open source IT asset/license management system",
+      "sourceUrl": "https://github.com/grokability/snipe-it"
     },
-    "id": "9653181ead628552ba261212d809d84d6395af1371ff7f6512a3f17e684ca9fd",
+    "id": "112f1afba99d6cf125a19da6be2d0c7bbc733d5aeb46a998ce26919cba580a7b",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "7f1c3294c541ec1086bef9c956334eaee7749305dd08619f074b8685ca5e6726",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "Automattic/jetpack",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-asr-flash-realtime-2026-02-10",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-asr-flash-realtime-2026-02-10",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3-ASR-Flash 的实时版，一款基于大语言模型的高精度、高智能、高鲁棒性的多语种语音识别模型。"
+      "description": "Security, performance, marketing, and design tools — Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your traffic.",
+      "sourceUrl": "https://github.com/Automattic/jetpack"
     },
-    "id": "6942c38272a6fa597009a666be1abfd21eecabaea2fec91f3d0663ad7aa17061",
+    "id": "c059a20859edf63ef6fc042c40c30d22093109b084e3749cf9c5720c32d26fd2",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "cfc9b2464d7b17f30a6a15c7aab25d5757cb60beb8404587f4a8c2c9e80aeeef",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "librenms/librenms",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-vd-2026-01-26",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vd-2026-01-26",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3-TTS-VD 模型是通义实时语音合成大模型，可对 qwen3-voice-design 服务设计的声音进行高保真实时语音合成，"
+      "description": "Community-based GPL-licensed network monitoring system",
+      "sourceUrl": "https://github.com/librenms/librenms"
     },
-    "id": "b9be68c99463021a4d6cda4f974c1961af12aad671bbc7c9cde264274e5d5ba1",
+    "id": "413c4345269a752d80bb23e0117eb5ddf6fb2840282036b58e5b03d4ea420244",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "a009d416e4826bb67e24ee150685d73dfc01d416c9a1daae7a3dea2936b08cf4",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "matomo-org/matomo",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-vc-2026-01-22",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vc-2026-01-22",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3-TTS-Flash 模型是通义实时语音合成大模型，可对 qwen-voice-enrollment 服务复刻的声音进行高保真实时语音合成，"
+      "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️ – Pull Requests welcome!",
+      "sourceUrl": "https://github.com/matomo-org/matomo"
     },
-    "id": "a24da82a6b9a51a1b270b14375c8c0473f812895b62a04ec204bd127ccafe700",
+    "id": "5b1aaa6ea14540dee17ac9372b2057777006c340ca92befb75fb5254f78cc6bd",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "fb00db93349fe4c03e882570c1b4931714130024220dad5f555b4fe9ed831ba6",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "pimcore/pimcore",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-instruct-flash",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Core Framework for the Open Core Data & Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS & Digital Commerce)",
+      "sourceUrl": "https://github.com/pimcore/pimcore"
     },
-    "id": "28a14b33f518f26db409c43e2f95b861fe7a9ceda9152461bbda18ee1d18db7e",
+    "id": "02a7f9a30e09cdea2fc3dab31fc6fcfd94b894d22efee87b2b58694ac917ed04",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "c1f0a967120275e819b6364dae62f5e714c7f3756783e6e8d90e1e84f02a5e92",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "krayin/laravel-crm",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-instruct-flash-2026-01-26",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash-2026-01-26",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3-TTS-Flash 模型是通义实验室实时语音合成大模型，Instruct 模型可通过自然语言进行合成效果的处理，确保在不同语境下，"
+      "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
+      "sourceUrl": "https://github.com/krayin/laravel-crm"
     },
-    "id": "be2d4f157ae2a124a0df4fb48a17a676db6d064b94e9f9f6f75fb131cf88e1c4",
+    "id": "65c46f14d2431c89003ed80929faaecab325ea978d21714d0ca1c6140bc77b6a",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "a23b9b94df6edec5bf79e8dcffc2c7b99772c08f5aceff13061e82065174daa8",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "glpi-project/glpi",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-vl-rerank",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-rerank",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3-VL-Rerank 重排模型，它能够深入理解文本、图片、视频的丰富多模态信息。"
+      "description": "GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.",
+      "sourceUrl": "https://github.com/glpi-project/glpi"
     },
-    "id": "31ddf39cea7bec22379fa790f6325d46c6b1be9eec8f13c019ed309c28c750ed",
+    "id": "a421c98e770fd4a2ac11f254701d6f9f0caed07442e760cc40c0963d2b90c219",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "bc61ca172f34b32b1a6f94531eb29cce02dc492f21a7517bba40edf117c1e1c7",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "vimeo/psalm",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-vl-plus",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-plus",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3 系列视觉理解模型，实现思考模式和非思考模式的有效融合，视觉智能体能力在 OS World 等公开测试集上达到世界顶尖水平。"
+      "description": "A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications",
+      "sourceUrl": "https://github.com/vimeo/psalm"
     },
-    "id": "81a00c232794037e9184887820285d99426b8578f5c5419acef7b6f16b820438",
+    "id": "ee48faafaa69ef9ff134e0943cba1aa531e496350ee92844cefb86285c822f45",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "5abac0fdb5a007da457a38b1433772ca6bb3f5c21455a591409ccb46e61e0732",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "MISP/MISP",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-max-2026-01-23",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-max-2026-01-23",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问 3 系列 Max 模型，相较 2025 年 9 月 23 日快照，此版本实现思考模式和非思考模式的有效融合，模型整体效果得到全方位的大幅度提升。"
+      "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
+      "sourceUrl": "https://github.com/MISP/MISP"
     },
-    "id": "6c25a3a1d49ac61eca363872c3e54c5761f72fcbdecbb03cba2bacf5ef18d51b",
+    "id": "eb9a99fe8038a69ae643dc5576f3e663246892e991f4c34f87021d0c7d0e5544",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "9a96453e3beff85b8884ffcc41ed14467ebbe5cf6c23947a068d5fb06df4e119",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "RikkaApps/websites",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-vl-flash-2026-01-22",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-flash-2026-01-22",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "Qwen3 系列小尺寸视觉理解模型，实现思考模式和非思考模式的有效融合，相较于 2025 年 10 月 15 日快照，"
+      "description": "Websites for Rikka apps.",
+      "sourceUrl": "https://github.com/RikkaApps/websites"
     },
-    "id": "f4a835a9b77459d727b7d4bba4c3a3cc7f818e1bd21ade1ebbe1620db5edea02",
+    "id": "eb17f6aac2fb04e50c91631d82ec0fd046118650771544c1138870d5098d0709",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "94237768c0c79b14db53ab654051e3d9beddf317340851604ee70266947e5689",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "Jelosus2/BD2-L2D-Viewer",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-vl-embedding",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-embedding",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "基于 Qwen3-VL 底座训练的统一多模态向量模型，支持文本、图片、视频单模态/混合模态输入，输出统一表征向量，"
+      "description": "Web-based interactive Live2D and Spine animation viewer for the Brown Dust 2 game.",
+      "sourceUrl": "https://github.com/Jelosus2/BD2-L2D-Viewer"
     },
-    "id": "c25bbf43337bf14e09d78007d0aaeaef4d4b1c70376307c59ef20525d7f723f9",
+    "id": "3eff9df3336f06d350a6355aae5d67a21c13aa5787e1abc6c549feef6b24f3bf",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "8116b0af6bca377638c8d5a88d2ed726e25e20fb577e4ff26acf608e9dfdd827",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "frappe/helpdesk",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-instruct-flash-realtime",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash-realtime",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Modern, Streamlined, Free and Open Source Customer Service Software",
+      "sourceUrl": "https://github.com/frappe/helpdesk"
     },
-    "id": "127aff10e201e395940abbc8022bddea37d7526c019ed562c177bfaa601795d5",
+    "id": "4335f66ab40a3d05359d9f83bb5417dcdac5b63b7077a3f5339a69a131f6ed71",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "1c8f13eef2fc5dfa0028fab834c13ed484998a7dd012639c48ad72dabb54e6ab",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "frappe/crm",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-instruct-flash-realtime-2026-01-22",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash-realtime-2026-01-22",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问 3-TTS-Flash 模型是通义实验室实时语音合成大模型，Instruct 模型可通过自然语言进行合成效果的处理，确保在不同语境下，"
+      "description": "Fully featured, open source CRM",
+      "sourceUrl": "https://github.com/frappe/crm"
     },
-    "id": "837e4480c2306ab38bc3aa89485b9cc0d33b8b313d5f680af271a32bfab05186",
+    "id": "104005a3a2fbafa2416b80ebe85c1bf2fb7b7574b3f2024d69745167a6ccd095",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "bb22ce6b89faefb25ae9470bb03755b23d94734765d62272501aa0e4cb8ae246",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "kodadot/nft-gallery",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-edit-max",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-edit-max",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": null
+      "description": "Generative Art Marketplace",
+      "sourceUrl": "https://github.com/kodadot/nft-gallery"
     },
-    "id": "f60f641990097375265a11ccb1370bcf2842ca751e99a8ae60e3f7d4c86cceaf",
+    "id": "b74f8e190b3e1ae9819ca5e6c753570c48da6bcdc7d9a83edf032b1381ca1f30",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "cbbb9ee481ba73779891e8f674366e5f43a8faa90ca29ee055eb82f9e225ce41",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "hslr-s/sun-panel",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-edit-max-2026-01-16",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-edit-max-2026-01-16",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问图像编辑模型 Max 系列，提供更稳定、更丰富的编辑能力：提升工业设计与几何推理能力；提升角色一致性；减轻偏移问题；"
+      "description": "A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、NAS导航面板、Homepage、浏览器首页。",
+      "sourceUrl": "https://github.com/hslr-s/sun-panel"
     },
-    "id": "360f23f7f4a568a4e4072a19cfdd1db75ee08ccfe292539e2f977ca3fa53775b",
+    "id": "676df1a24725a0c2b5a9ce4e13b74328b5b447834f679f945a22596f05f56a92",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "44c23fe291bf20fef4e2573172417dbf4d25746dd3bcd2c3ba97e405dd196d65",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "Hunlongyu/ZY-Player",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-vd-realtime-2026-01-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vd-realtime-2026-01-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问 3-TTS-VD 模型是通义实验室实时语音合成大模型，可对 qwen3-voice-design 服务设计的声音进行高保真实时语音合成，"
+      "description": "▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞",
+      "sourceUrl": "https://github.com/Hunlongyu/ZY-Player"
     },
-    "id": "15bfa1a8f69c5364e17a57d58f57d4921350126df39fbda9b305f997130cd102",
+    "id": "c8892bf6d535e6cc9a7fbe7cf703823ef5f355a9c9139ec91ea3fbb70ceae200",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "8e555e799d96f101a449129b7d96f76eac3003e591a30bf3f3b0944e0979bd54",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "cfw-guide/ios.cfw.guide",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen3-tts-vc-realtime-2026-01-15",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vc-realtime-2026-01-15",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问 3-TTS-Flash 模型是通义实时语音合成大模型，可对 qwen-voice-enrollment 服务复刻的声音进行高保真实时语音合成，"
+      "description": "A complete iOS modding guide, from stock to jailbroken.",
+      "sourceUrl": "https://github.com/cfw-guide/ios.cfw.guide"
     },
-    "id": "be03d284f7fe075739fa3dc60f5c1635c4f045b82d461c5bff94947991fb6e05",
+    "id": "a9855ae593602d919ce95636d0ef83f3285be165cbb722ce006a55116815caae",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "968816e2a688a103a4310ff83623178b9247ecd58f651184f91a022e01983cfc",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "ElemeFE/element",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-flash-character",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-flash-character",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问系列多语言角色扮演模型，本模型是动态更新版本，模型更新会提前通知，适合拟人化的角色扮演，同时优化了限定人设指令遵循、话题推进、倾听共情等能力，"
+      "description": "A Vue.js 2.0 UI Toolkit for Web",
+      "sourceUrl": "https://github.com/ElemeFE/element"
     },
-    "id": "b49496bacaba23d806cb55b00cf5f74de8c557a095f6e9ffda0d498c06c243b8",
+    "id": "7092fa757cbc0607bbb201d370373aa653d7f1fd1a17ea98f66148daa04efa5e",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "3490436f52aa9119a692800a425994fd814842cedad9649d05285ac6f1a265d8",
-    "reason": "publication is in the future",
+    "kind": "github-classification",
+    "objectId": "zs1083339604/FaceWinUnlock-Tauri",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "title": "阿里发布 qwen-image-plus-2026-01-09",
-      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-plus-2026-01-09",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "source": "阿里云百炼",
-      "summary": "千问系列图像生成模型，具备卓越的文本渲染能力，在复杂文本渲染、各类生成与编辑任务重表现出色。"
+      "description": "一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。",
+      "sourceUrl": "https://github.com/zs1083339604/FaceWinUnlock-Tauri"
     },
-    "id": "84fc0f0181aea632603ef4b10fe0d9a6159ac92954c695a67fbe2c699463b8f2",
+    "id": "fbb3d10c684318eee375f3f5ecca69bc5dbb1cca5ff6c110fed2dc133d339ff1",
     "status": "pending",
-    "createdAt": "2026-12-04T04:27:21Z"
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "yuhonas/free-exercise-db",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend",
+      "sourceUrl": "https://github.com/yuhonas/free-exercise-db"
+    },
+    "id": "6e037d384e7c497e259b8b883032f755a28048ff31ac0307fe48e98b8b5c39ad",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "wux1an/wxapkg",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具",
+      "sourceUrl": "https://github.com/wux1an/wxapkg"
+    },
+    "id": "6dc13d1e3f845cd202f948d1d4cd9163797d6d641eeb4d51ac5040ab95ea4c36",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "wrapper-offline/wrapper-offline",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A project with the purpose of providing a way to use the Legacy Video Maker from GoAnimate / Vyond.",
+      "sourceUrl": "https://github.com/wrapper-offline/wrapper-offline"
+    },
+    "id": "d7945490c76fba755cd781e3eb0865009ff420f05b63bf56fa6e57783862fa9a",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "PanJiaChen/vue-element-admin",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "🎉 A magical vue admin https://panjiachen.github.io/vue-element-admin",
+      "sourceUrl": "https://github.com/PanJiaChen/vue-element-admin"
+    },
+    "id": "558d4f73b9f2d71d66e25dd451de6bea2c3016d40595c89d3e4d59b440fe94b1",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "elixir-lang/elixir",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Simple from zero to scale",
+      "sourceUrl": "https://github.com/elixir-lang/elixir"
+    },
+    "id": "8e79c8f2112342f1bb2ebe30304e84ecfdb1818b0c37465dd899383089b4d8cc",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "teslamate-org/teslamate",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer= @JakobLichterfeld ]",
+      "sourceUrl": "https://github.com/teslamate-org/teslamate"
+    },
+    "id": "6cfc86cfd0793c1854e226b0342d14d38c75904c1368520112bbc7b89a9cdcb7",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "AFK-surf/Comma",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
+      "sourceUrl": "https://github.com/AFK-surf/Comma"
+    },
+    "id": "1e50bdb267c5ba4e61cde6de6db92de8559c6062803ebe1cbd93f37671f05858",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "operately/operately",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open source company operating system that brings goals, projects, and KPIs together—without chasing every update.",
+      "sourceUrl": "https://github.com/operately/operately"
+    },
+    "id": "5d7274b0fb4bcc4050b512a2d620c3610b320248bd96d66ac174c0733f98b65f",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "phoenixframework/phoenix_live_view",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Rich, real-time user experiences with server-rendered HTML",
+      "sourceUrl": "https://github.com/phoenixframework/phoenix_live_view"
+    },
+    "id": "a3962b9b958fad32454836aafe37ebc2aab07e74d9bf533049d713a45ecbb03b",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "firezone/firezone",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Blazing-fast remote access",
+      "sourceUrl": "https://github.com/firezone/firezone"
+    },
+    "id": "7dbc9aa00d3044ecceb60e4d67244efb7ab1b1e048b3ebeeaaedbbe98b68f475",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "open-telemetry/opentelemetry-erlang-contrib",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "OpenTelemetry instrumentation for Erlang & Elixir",
+      "sourceUrl": "https://github.com/open-telemetry/opentelemetry-erlang-contrib"
+    },
+    "id": "a9d4edcba2b5a299fb026167c6aa799f2570a0f3cee43cba23e72a777bf35ede",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Logflare/logflare",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Never get surprised by a logging bill again. Centralized structured logging for Cloudflare, Vercel, Elixir and Javascript.",
+      "sourceUrl": "https://github.com/Logflare/logflare"
+    },
+    "id": "da46a6d22866db26c3a3f59c478a4b4006004e5f8d6dd8a784dd4aab244ea828",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "kieraneglin/pinchflat",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Your next YouTube media manager",
+      "sourceUrl": "https://github.com/kieraneglin/pinchflat"
+    },
+    "id": "dcc265c569ba011b6f9f537d25e1c50302d84520b8dccd4dc7f42051d3c8c8c0",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "livebook-dev/livebook",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "sourceUrl": "https://github.com/livebook-dev/livebook"
+    },
+    "id": "d940e899101ad0909a9b39672bbcfca7a931b4b8928faf1425679a435b23c315",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "hexpm/hexpm",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "API server and website for Hex",
+      "sourceUrl": "https://github.com/hexpm/hexpm"
+    },
+    "id": "0031784880172ee3c11298bbfefa37e00b3a2dfb83789b2e003c847a62859b14",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "google/elephant-goldfish-model",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model"
+    },
+    "id": "fafe0419e28e730c2054a87286c28929c4ed3b64fe50c9c742b50b9b096ffa41",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "microsoft/playwright",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+      "sourceUrl": "https://github.com/microsoft/playwright"
+    },
+    "id": "2119c5b25ff95142a30faadfb1d020637f10af62190c243b236019db7dcd4850",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "garrytan/gbrain",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+      "sourceUrl": "https://github.com/garrytan/gbrain"
+    },
+    "id": "5676e76a5a136509bcf0228a247ac70d10f5a1a0fba271d2d035caff2013e518",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "bradautomates/claude-video",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+      "sourceUrl": "https://github.com/bradautomates/claude-video"
+    },
+    "id": "a808e4c77350789286cbd7ed6eb28e6a0e779df63b6788eb52060a3f2d94cfb6",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "tailscale/tailscale",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "sourceUrl": "https://github.com/tailscale/tailscale"
+    },
+    "id": "add85ae44027d407285d42e981250e733bbe7f936e432cf5dfd13e77b0c8a35c",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "prometheus/prometheus",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The Prometheus monitoring system and time series database.",
+      "sourceUrl": "https://github.com/prometheus/prometheus"
+    },
+    "id": "d47507789a321616560ff981e8fb84ea9f4cc37ee064fc0f3ee0e43be9989e58",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "gitleaks/gitleaks",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Find secrets with Gitleaks 🔑",
+      "sourceUrl": "https://github.com/gitleaks/gitleaks"
+    },
+    "id": "9ce077a47a6d978fb237d14f48b62047b6b0bc91427b25f06c4190f24fb85371",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "facebookresearch/faiss",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A library for efficient similarity search and clustering of dense vectors.",
+      "sourceUrl": "https://github.com/facebookresearch/faiss"
+    },
+    "id": "8690e580cb282b924766fca5daec8f4707320ed1e11f06eda98e2cf8a0475f3a",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "godotengine/godot",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "sourceUrl": "https://github.com/godotengine/godot"
+    },
+    "id": "ad925791fc2a2953a4205a927ebee5f3cb5abfcf229cacc6356b265ec57d922b",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "openai/plugins",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "OpenAI Plugins",
+      "sourceUrl": "https://github.com/openai/plugins"
+    },
+    "id": "2e53828fcb2898d142667d3ab8654c2ffb2568234e1a1a70dd872da7865ff106",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "cth9191/animate",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
+      "sourceUrl": "https://github.com/cth9191/animate"
+    },
+    "id": "4607ad9ce55b4c7d85947bdeed9342e8fbe64335f9eabc6f263bd7bf0ad1fe0c",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "JiaFeiMiao-K-Cat/DiscImageStudio",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": null,
+      "sourceUrl": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio"
+    },
+    "id": "650975cffed21fbbc2cf5ca7a9da94f7feac3790235817e993e7deefd4cfa816",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ShareX/ShareX",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "sourceUrl": "https://github.com/ShareX/ShareX"
+    },
+    "id": "9cbee9e42167b945e2c4ee970e2fd66a622a75516d23380f1f4e0ffeef78b15b",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "confeden/Antigravity",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Antigravity в России без VPN и смены региона аккаунта Google",
+      "sourceUrl": "https://github.com/confeden/Antigravity"
+    },
+    "id": "62378a587294e638bcc63e9ba27ee946b1e4e9f34f710d4918e4a6f26a2178e0",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "longbridge/gpui-kit",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "sourceUrl": "https://github.com/longbridge/gpui-kit"
+    },
+    "id": "6fd761aca05276d26bc1339ff83f23abb318920f936b5da65c3e21e5600979d9",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
+      "sourceUrl": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation"
+    },
+    "id": "5ee937791df773c07feecfd773e6e0320caceebd80f562900ede7bb03e7da14e",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "TheAlgorithms/Java",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "All Algorithms implemented in Java",
+      "sourceUrl": "https://github.com/TheAlgorithms/Java"
+    },
+    "id": "b1c4379ae2af77a1984dcc09dcb9fd81f8426f2570aab6feb2a90975df1ca6c4",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "ba7e4349625221e71129c8e4be3ffd1736f2b8aa66b37d3050af8c098947a7cc",
+    "reason": "invalid AIBase article: AIBase article identity/title mismatch",
+    "evidence": {
+      "source": "AIBase"
+    },
+    "id": "4e3bc4804a53091b5a7554eaba28dc12877d192d34a8ae5269128d57d19e1a63",
+    "status": "pending",
+    "createdAt": "2026-12-04T16:00:34Z"
   }
 ]
