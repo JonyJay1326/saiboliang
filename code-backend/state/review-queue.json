@@ -195,18 +195,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "fastapi/fastapi",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-      "sourceUrl": "https://github.com/fastapi/fastapi"
-    },
-    "id": "dfc65ae20f33304bd26304c6e7a28cc826d12fa36d96f0685186fe6584986a8d",
-    "status": "pending",
-    "createdAt": "2026-11-07T10:21:20Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "elie222/rakazo",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -333,18 +321,6 @@
       "sourceUrl": "https://github.com/ranxianglei/billion-context"
     },
     "id": "5e20041fc7558752259fae75e580c962cc21aa6dc624629fd8a066f171491bed",
-    "status": "pending",
-    "createdAt": "2026-11-13T18:33:46Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "facebookresearch/faiss",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A library for efficient similarity search and clustering of dense vectors.",
-      "sourceUrl": "https://github.com/facebookresearch/faiss"
-    },
-    "id": "8690e580cb282b924766fca5daec8f4707320ed1e11f06eda98e2cf8a0475f3a",
     "status": "pending",
     "createdAt": "2026-11-13T18:33:46Z"
   },
@@ -686,18 +662,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "BruceDevices/firmware",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Predatory ESP32 Firmware",
-      "sourceUrl": "https://github.com/BruceDevices/firmware"
-    },
-    "id": "c2ea7403c469fede4255b5444f103a4086cd79b92393b9892b6f980bac46e61c",
-    "status": "pending",
-    "createdAt": "2026-11-25T13:04:57Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "DeanChensj/jiangshan-map",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -877,42 +841,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "misakano7545/workbuddy2api-panel",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "sourceUrl": "https://github.com/misakano7545/workbuddy2api-panel"
-    },
-    "id": "bbb218ba2048cf32e86023610abe51451b3751e754e3a4634099057934c5fd2a",
-    "status": "pending",
-    "createdAt": "2026-11-30T13:52:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "dariulone/cyberpunk-vr-port",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": null,
-      "sourceUrl": "https://github.com/dariulone/cyberpunk-vr-port"
-    },
-    "id": "1eb689b0fe3eee469598c1166ac624b6c583be8692b46bfff8d7ac1cd8279693",
-    "status": "pending",
-    "createdAt": "2026-11-30T13:52:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "azahar-emu/azahar",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open-source 3DS emulator project based on Citra.",
-      "sourceUrl": "https://github.com/azahar-emu/azahar"
-    },
-    "id": "25258a98be1de4efc67ab3277b5fc4286156b224a5861fb0d8d584ca666a1aa9",
-    "status": "pending",
-    "createdAt": "2026-11-30T13:52:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "itsfatduck/optimizerDuck",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -920,18 +848,6 @@
       "sourceUrl": "https://github.com/itsfatduck/optimizerDuck"
     },
     "id": "cc0aa06ca0896106c713c4dc758464c710067b940888a18b0b726d12d74b6b76",
-    "status": "pending",
-    "createdAt": "2026-11-30T13:52:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "nextcloud/server",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "☁️ Nextcloud server, a safe home for all your data",
-      "sourceUrl": "https://github.com/nextcloud/server"
-    },
-    "id": "9d97d35e2bff60b8c5e21ebded9ad79bb58816c8658001e30d8e9908a2f24fdd",
     "status": "pending",
     "createdAt": "2026-11-30T13:52:34Z"
   },
@@ -967,30 +883,6 @@
       "sourceUrl": "https://github.com/ardia-browser/ardia"
     },
     "id": "c74c82db4b2776c5f264d320bfb843aa675ce95bfa4e2a9dae1986506c193fc0",
-    "status": "pending",
-    "createdAt": "2026-12-01T21:20:47Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "godotengine/godot",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-      "sourceUrl": "https://github.com/godotengine/godot"
-    },
-    "id": "ad925791fc2a2953a4205a927ebee5f3cb5abfcf229cacc6356b265ec57d922b",
-    "status": "pending",
-    "createdAt": "2026-12-01T21:20:47Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "jub0t/Concat",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The open-source CapCut & Edits alternative.",
-      "sourceUrl": "https://github.com/jub0t/Concat"
-    },
-    "id": "38e850cd5d59238b02e7601570ccb17bab09143a8e666e019e095161a5633f49",
     "status": "pending",
     "createdAt": "2026-12-01T21:20:47Z"
   },
@@ -1052,26 +944,1571 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "SubtitleEdit/subtitleedit",
+    "objectId": "Jakeschincariol/replica-skill",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "the subtitle editor :)",
-      "sourceUrl": "https://github.com/SubtitleEdit/subtitleedit"
+      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "sourceUrl": "https://github.com/Jakeschincariol/replica-skill"
     },
-    "id": "878d8d5606ba4103740e3a799e1a7e1f8b49a2751d8f56a39d6176b2a5fab0a3",
+    "id": "fb68baedd8f5f7e31977eee550875be2b685564be811f16778f135ca7dc229b6",
     "status": "pending",
-    "createdAt": "2026-12-03T02:31:06Z"
+    "createdAt": "2026-12-04T04:27:21Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "elixir-lang/elixir",
+    "objectId": "jub0t/Concat",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Simple from zero to scale",
-      "sourceUrl": "https://github.com/elixir-lang/elixir"
+      "description": "The open-source CapCut alternative.",
+      "sourceUrl": "https://github.com/jub0t/Concat"
     },
-    "id": "8e79c8f2112342f1bb2ebe30304e84ecfdb1818b0c37465dd899383089b4d8cc",
+    "id": "071f2418adacd29d66c82ebfd18d8e0c6ef1bb5714c4c2b918c75e92507980a1",
     "status": "pending",
-    "createdAt": "2026-12-03T02:31:06Z"
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "d12d1eee68241b61531c2b5d26d0379978ff06296354a09ceb1ba468d76aaf01",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "MiniMax M4: 算力约束下的智能前沿",
+      "sourceUrl": "https://www.minimax.cn/blog/m4",
+      "source": "MiniMax",
+      "summary": "我们来介绍下 MiniMax M4，一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型，也是我们迄今训练过的最智能的模型。",
+      "publishedAt": "2026-12-04T12:00:00Z"
+    },
+    "id": "3a72b4ae133808447a0faeae28c59aa32fd3b122e117fb9d03bd635daa5f8a97",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "04f029c4bda95bfa689792cfe1b72a4eec72ece7ebb2f14188e7c3e8bbbf8e78",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen4-35b-a3b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen4-35b-a3b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen4-35B-A3B 是通义千问最新旗舰系列的开源版本，2026 年 12 月发布。"
+    },
+    "id": "5f38bbf8e400996834fdc98ef28746ca8a7c91c4a1aa2c72fc0a04a3c212487c",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "8ae5bb89e8d5e65bbf8b80b2376ebccd1a60d412d461b872198c91dba310e4aa",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-live",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-live",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "模型支持实时语音对话。应用或后台模型处理任务时，前台模型仍可与用户交谈，并在任务完成后播报结果。 模型详情 | 接入指南"
+    },
+    "id": "23f87dce073204f9450ea0606697626be2b2755fe69b0278be254518f70a07e5",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "ca37b236b6610980ecb52b354ce76a1faf511c036bac62832a7ac1cf41158c77",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-captioner",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-captioner",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.1-Captioner 是面向音频全信息理解、复杂声学场景分析与大规模数据处理优化的新一代音频全要素转写与分离模型。"
+    },
+    "id": "8e56b6944f4f09cdb0da3294ca1e1846c821239cd892b620844e2c154dcf5cdd",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "1fd6c92630bf117f2bf0d5366dcaee3902182edc1bf08c11f6bf023b63a38925",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen4-max",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen4-max",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen4-Max 是通义千问新一代旗舰多模态模型，融合文本生成、图片与视频理解及深度思考能力，适用于编程开发、办公、前端设计与复杂智能体任务。"
+    },
+    "id": "8279b0eb08791ce514e48fd47510213778dea2b29384432236c710371510faa4",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "ee0f09c5fcdd2456354e785770ef0fd547fb6805c7073382dd7192708c8634b3",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen4-max-preview",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen4-max-preview",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen4-Max-Preview 是通义千问新一代旗舰多模态模型，融合文本生成、图片与视频理解及深度思考能力，适用于编程开发、办公、前端设计与复杂智能体任务。"
+    },
+    "id": "5db86dddab8d2173d65cd5c79e9f6e98b8388e4f293bd5ac5b1a9e3bc6b671f4",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "53dae216915e0a7d79cf5a9b52ed9d5d42cd67defeebb67bbbf16a23e422a1df",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-realtime-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-realtime-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "实时双工语音对话模型，支持文本和音频输入输出、工具调用、联网搜索及声音复刻。上下文长度为 262,144 Token。"
+    },
+    "id": "bc44807d3066a85b75640af89234e33ce01faea3f312cc3dc5ffc48823ccecf5",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "7464dac03a7e46e331802dfde1bd9d2e95306d0b4ac473d92843843d79849771",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-tts-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-tts-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.1-TTS-Plus 是面向精品音色和内容创作的高质量、专业级语音合成大模型，支持多种语言和方言及流式语音合成。"
+    },
+    "id": "8dcd4365837d36fc493f3c3b96fc9f4e1987aacacdc5ef0a7fb915efaec381d7",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "63842e1fa026f5e5de39df5109f8164922dacfdec5df26c33263dc9a0f423ade",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.1-turbo",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.1-turbo",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Image-2.1-Turbo 是 Qwen-Image 系列中综合表现与性价比出色的开源图像生成模型，具备四大核心优势：模型轻量，性能强劲，"
+    },
+    "id": "47d87f9f7098779a75b81d6aa8f94bad4504df5df82a01612ec4f1add1d26dcf",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "54950bc4666930a62085ef2748e5e97d326fe544eda1065a0cb17ddd9703a51a",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.1-pro",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.1-pro",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Image-2.1-Pro 是通义千问（Qwen）系列中一个统一的文本到图像生成与图像编辑模型。"
+    },
+    "id": "19a5b300cdb86598156bf54594dfa39eac161375d3b5f859c91d69ea1de51ad2",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c99046b86a207876e79fa2a07162a641879e9eea3d4c3e0910107f008136e32b",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-omni-flash-realtime",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-omni-flash-realtime",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "支持实时音视频交互及文本、音频输出，新增多通道音频、视频聚合和远程 MCP 工具调用，支持 WebSocket、WebRTC 和 AOQ 接入。"
+    },
+    "id": "ed687b31e50f3fbb00e8b2700f83e951a3fde0e475dd388dc8b8da00f2de480b",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "6a595eb9fb1143687856f58becb5c2c1e91b682f8b5c1c8c425f3e268c35bcf7",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-tts-next",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-tts-next",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "qwen-audio-3.1-tts-next 是一款面向统一音频生成的 Audiogen 模型，不再局限于传统 TTS 的单一语音合成，"
+    },
+    "id": "0bae5b10c70c71bfe887b23bf6cdc371ee5841a1e18ac75fd583a296e178463a",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "f110acf5b04c4dd9bc02fd5a6e96e8b8a12b84639002e9b6613ac91bc3b01ea7",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-asr-flash-message",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash-message",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.1-ASR-Flash-Message 是面向语音消息、输入法和企业业务场景优化的生成式语音识别模型，支持中文、英文及多语言识别，"
+    },
+    "id": "9476b74bbe2b00b0d3fda1b7a7eca0e070df4a57c1b4e6bf39b1120030b63413",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "faadb55daf3356a85c42df2f2505f0512068655d9d8a4620ddafd7e2fddf61ef",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-asr-flash-streaming",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash-streaming",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.1-ASR-Flash-Streaming 端到端实时语音识别大模型，面向实时会议、直播字幕与智能交互等场景，"
+    },
+    "id": "cfa67024ea4adf0ec3b819071079867c7624e63d7136e440003c935296111bba",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c2460a1a10f2a171c097b95f32f220e733d382278b61094c5d4896cb7eb925cd",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-asr-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.1-ASR-Flash 是一款支持短语音高效识别的大模型，面向高质量、多语种及文化内容转写场景。"
+    },
+    "id": "41363ae48ebfe3867784903bfc1bbae20ec52598e0e86d8b6d07fde92985fd34",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "f246822d40ff79a0b30391c52ffa4b615bcbd51443a2b69b79c70a6e2dab24a9",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-asr-flash-filetrans",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-asr-flash-filetrans",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.1-ASR-Flash-Filetrans 端到端离线语音识别大模型，面向会议转写、内容生产与通话分析等场景，"
+    },
+    "id": "2e288ccdf33b4b693c5b8f859c352eb5a55e358e8a5c451652920a13ad13c639",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "fff823abfba4aa11d8266189cb4f6452c8b90ecf5cfa1c00ac3b4972141f26bc",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-realtime-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-realtime-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "支持实时双工语音对话，沿用 3.0 Plus 的接入协议，保留原有音色并新增 8 个系统音色。"
+    },
+    "id": "a466dcd0eb7002ac35a317b8051e64a77434a12be5ec917f445500205f0091e2",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "880a1c53795099f8e54ac9b39ff7534b83395b5d6b46dd2c86e1e8e0f4c086e1",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.1-tts-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.1-tts-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.1-TTS-Flash 是面向实时交互场景的高性能语音合成大模型，支持多种语言和方言，支持流式语音合成。"
+    },
+    "id": "94797f612562b9446e5a347b45772e73201918f19533178094adf255657a1018",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "a5474e0b0d24355ae363eb81ac9439ff5e860c8905950f2ebf397089d407d6a3",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-omni-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-omni-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.8-Omni-Flash 支持文本、图片、音频和视频输入及文本输出，支持思考与非思考模式、Function Calling、联网搜索和上下文缓存，"
+    },
+    "id": "0ed56944bae5f9d199be248c7d3e5dd4e1406a12440f378930ac10f31a460dc5",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "fc25e61ce6f1ca85ef88a8455cfbb22ba36c6107bc764c263d3d794a25e3f228",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-mt-uni",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-mt-uni",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-MT-Uni 一次调用即可完成文本、文档（PDF/Word/PPT/Excel/HTML/Markdown/TXT）、图片、音频的翻译；"
+    },
+    "id": "4f7df5f06d48f9e3332c3eb09d1df92517a760baeecc7562527c635c2f3c94b4",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "2928a6d41de7dcf9803dd346cd1185ecb0655c14290b49b4f58891ea0d0cd4f5",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-livetranslate-flash-realtime",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-livetranslate-flash-realtime",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.8-LiveTranslate-Flash 的实时版本，提供多语言实时音视频同传能力。"
+    },
+    "id": "c92dfa4d1b9014006ad5c01e75f3994918813aae440822d24259458f559f1ebd",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "faed801b86686836c6fe16cb0857d13c052e1e4e24727eb97557e97ff2fe6fd1",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-max-0902",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-max-0902",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.8-Max-0902（别名 qwen3.8-max-2026-09-02）是 qwen3.8-max 的快照版本。"
+    },
+    "id": "225bbbabc29df72776ca18e1efc4b526fea292dee9f233ff6bcb2d8e1bbdf66d",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c45d8245333820b3fbc90a78a7f41d2b2cee4225fd287123c20dccd14211f587",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-text-rerank",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-text-rerank",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "基于 Qwen3.7 底座训练的多语言通用文本重排序模型。相较 qwen3-rerank，"
+    },
+    "id": "347f4293fdde376ab4e1e5906c2a3d53f547a031e2227fbbbbd154043ba28d32",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "8c3f020fe1d6b78bc549d8f8662b38a32f808c887cfb50f2964d8db5fb9d5ee5",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-text-embedding-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-text-embedding-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "基于 Qwen3.7 训练的轻量级多语言文本向量模型，面向成本和吞吐敏感场景。相较 text-embedding-v4，"
+    },
+    "id": "79a2e0b2caaf0333ae2ba0777fc091caef5beccdf19749de8fe6b070e4518290",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "aec36971c21e91b78f035ad1e1c237378cc46e8797b1492371d835f2688df985",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-mt-image-2.0",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-mt-image-2.0",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "专注做图片翻译的模型服务，能将中、英、日等 55 个语言的图片翻译到指定的语言，精准还原图片排版和内容信息，支持术语定义、敏感词过滤、商品主体检测等自定义功能，"
+    },
+    "id": "2226bb71065a0d59792c56a6cd855cc1abaade85d494452a2e3c79410f4bfe3f",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "7c7f820d98d3d1d98c1020a63c19667b08b55a6c59f371402ae38182d0a1e5e4",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.8-Flash 是通义千问多模态大模型，兼具强大的理解与生成能力和出色的响应速度。"
+    },
+    "id": "5dc5d1083e460f4c00a2f6428ec2139fe6aa4edd77d088bc0f108fea0245b75b",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "e4f087b763cdf250023d5ff426c8890741eca8357ff4d057b8b57fa504c02e48",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-27b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-27b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.8 系列 27B 原生视觉语言 Dense 模型，模型效果相较 3.6-27B 重点提升了文本和视觉模态下的编程和办公场景能力，"
+    },
+    "id": "979fac074cae657ac321e6e3ee9be420a35e6b59bba010a874c8833993d65a08",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "f4ae54288f409e9c940656cf86c00419aef5e7e7cb316ce1ac8f72db252b24ff",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-2.4t-a95b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-2.4t-a95b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.8-2.4T-A95B 是通义千问系列的开源版本，2026 年 8 月发布。"
+    },
+    "id": "e873b9d54a03e9b0b817fe6b88e5691cc9f3eab93cd7b7f51edd2fe9dc0ecfdc",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "1f703cc2c66252a5721291d514056b9b9c1ca5e8d52669154a40bd73b0d24808",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-3.0",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-3.0",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "指令理解清晰：支持最大 4.5k token 输入，复杂图文指令一次生成到位。 文字渲染稳定：10px 小字、12 国语言、20+ 字体清晰可辨，"
+    },
+    "id": "ee84fbb424870d2139cbce8a665a9c0bb2e64ca4da2d9cf5b70b00227273c309",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "03fff5688f9b774ca30d2b26a5b58b78123eada8ce8bec588d45b1ea1925b7e0",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.8-max",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.8-max",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "2.4 万亿参数 MoE 模型，编程与办公能力全面跃升，可自主编程十数天交付完整项目。胜任法律、金融、设计等数百种专业任务，一次对话端到端交付生产级成果。"
+    },
+    "id": "92dde1cd9a204c8a231f10e89a18ab8ef9b6c853c002cfe4f30a26045a5d6c93",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "02b4769ba7a6766a07340b5f198cf119815f9e2d73eeccf04f52f8225685b954",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.0-asr-flash-streaming",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-asr-flash-streaming",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "f10c6e1278b58a5d738a9d8c31ba067bef7b4319a208c11dfea222f13d9740c3",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "b99670f14cae4588491e95097f8c1ec7ad59271db68aa84e5935eb6685db43bb",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.0-asr-flash-filetrans",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-asr-flash-filetrans",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "a6eccb2eb1665619da7ec4e31f7c549b8fa436b0cb4605e6d89a190939fd1785",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "236c1b343d16b71752da52f45fd7376bfd297a791c66d946360e11ad2b6e5034",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.0-asr-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-asr-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "新增 Qwen-Audio-3.0-ASR-Flash-Streaming（实时）、"
+    },
+    "id": "b9a68e666d347d6f1ddd33b41db2b2e574808832fea74db7495a827e8735c6a6",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "2c2de4a3772cf898af1e0156caf96b9dcf2b18c5aa23f2fbb697275fd56d3233",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "e68a8a04c21402d9ed572c4787f92748be8fec11bb6b604d757b816afb65653e",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "b5995e878ae5cc6c9e072f8d88b3ee52ce89c5b06ad7d0df896f66924c5e82c3",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-flash-2026-07-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-flash-2026-07-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.7 原生视觉语言系列 Flash 模型，相较 3.6-Flash 全面提升多模态理解与 Agent 执行能力。"
+    },
+    "id": "f5e30dc76c42640ac9cac3ef3a91f6c2ca23a5190cc65264302b0b46d16d5a21",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "fa4f93c36ffc48ebe60c2ec5ea457f7e4ec203ab7bd9a00f05961bae2efd6839",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-3.0-pro",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-3.0-pro",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "内容丰实：支持最大 4.5k token 输入，支持图中图密集信息排版，让报纸、分镜、菜单、试卷等复杂版面一次生成。"
+    },
+    "id": "c03f71282e4277ccf1102aa46cbbb8eef781178dd12fc5d53a8aeae1a32db804",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c2aab8e4d613a7511f1875560bcc594b8550d78453ec2108fd3ccdd6d6e21055",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-text-embedding",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-text-embedding",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "是通义实验室基于 Qwen3.7 训练的多语言文本统一向量模型，相较 text-embedding-v4 版本在文本检索、聚类、分类性能大幅提升；"
+    },
+    "id": "269ee774b052e54dedaa1ed5bc5eddeaa8ca88a8148655dadd25798c51f7ea5e",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "0227554aa66ea73a054831dcfe649c644857d3918d19b63fc9c6b0c49f6e08a3",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.0-tts-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-tts-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.0-TTS-Plus 是面向高质量语音生成场景打造的高性能语音合成大模型。"
+    },
+    "id": "794321545ecdafd88b74c3a1445acb947bee32e5be085b0be1a6dca80c6f95b3",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "fad3a3025aa947af411719829c020f288c2df164fcfc9ace72d96a16e0ed0684",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.0-tts-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-tts-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Audio-3.0-TTS-Flash 是面向实时交互场景优化的高性能语音合成大模型。"
+    },
+    "id": "d3e6b7ace8c355e1f9cd3cacafeecf9168ad59f0ad36e91896770a4f6cca2568",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "65d077322661c8cd292f4120135183cb2d67f280c2a2687e7b8377ef8d81b216",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.0-realtime-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-realtime-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问实时语音大模型 是一款登顶全球权威评测的下一代实时双工语音大模型，它在全球权威第三方评测平台 Artificial Analysis Speech-to-S"
+    },
+    "id": "a692b7738492ab188ae1514ecf966396890b10d55190ed95c9432a4552467150",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "46eac3be0d188c2e2268022e2fbc72b23ee4705b15c7c7c7b32d401a037b45a9",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-audio-3.0-realtime-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-audio-3.0-realtime-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问实时语音对话大模型 3.0 是一款登顶全球权威评测的下一代实时双工语音大模型，"
+    },
+    "id": "d462724500c27db2e901e020c6546c27b9bddb7788c5f7edafd6c2786060e53b",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "b4a3a4da5d6fdf1ba587101d172b9be41f593fd03c6980670a3136f52690dbc7",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.0-pro-2026-06-22",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro-2026-06-22",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Image-2.0 系列满血版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+    },
+    "id": "328e050b87a7258cb759ea496e99896e06865a6f44b43dcf8c2972aab151c01a",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "55954fec60cf9e8e3bb6a734b946f73d0b5571fb05551985d5baedaebfb0dc4b",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-ocr",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-ocr",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 系列 OCR 模型，在文档解析、文本定位、关键信息提取等方面全面升级，"
+    },
+    "id": "378bcf95b80108b960e76677de2bb302a37b145a6122e9cf4ee9c1e2249a066b",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "29531c91bc4b567084707604f0de2c75d7047e1d799560dd774ca373ad2f9366",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-max-2026-06-08",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-2026-06-08",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.7 系列中规模最大的 Max 模型，相较于 5 月 20 日快照增加了视觉模态理解能力，能够感知真实世界场景，具备多模态交互混合智能体能力。"
+    },
+    "id": "c7513c367d7abc6b065f24d27c680eca602bb4ae86ce96b4cea186272a31ac09",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c6afb2a4fbadd4a413535010fdd827950a2a45045319514f157569633f1858fd",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "398ce6935c6804b61ce189b47df03e96bb97f0da1ed729639aefe7c9d3261904",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "267654e99033fd4c88016e3359beb40d876aa234d0d138c0d43c26d583959e49",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-plus-2026-05-26",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-plus-2026-05-26",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.7 系列中高性价比 Plus 模型，在强大文本能力的基础上全面升级了视觉-语言能力，同时保持了在编码、工具使用和生产力工作流方面的完整智能体能力。"
+    },
+    "id": "751fade47f7ba005fd04a0b099bb33b8dc5a51f3a5fa898c326abc3d63116277",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c38a0bfa106e954999b392a8f35bf408cc953c9024943a15faa10f2874c58942",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-max",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "88ae9d18a4e7ec021e62af36e41fb94955fb7bc5d9e1bd17d306f0208ac8133a",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "60d73671f497f3fa173ac90c628e782654400754b7726d993eaff8893bac38d5",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-max-2026-05-20",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-2026-05-20",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.7 系列中规模最大的 Max 模型，当前开放纯文本模型能力供体验。Qwen3.7 是面向智能体时代的新一代模型，"
+    },
+    "id": "92fb4ce9ab7d1a9af8d10512aa3f296e303f065d976bcc36fde0231d01d0bc7f",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "b60e9b72c75b82efb790422509c22c862d5c7a9685be8c1a0bd17c1d0b437eab",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-max-preview",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-preview",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "f94e846a52e367e5c9216d2bcb386039498579d9b69bcb2bdeeb15f477ae884a",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "bf95a072788ecae3f916d05f56cd38ba52057ae408d711b2edf598ad43951e73",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.7-max-2026-05-17",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.7-max-2026-05-17",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.7 系列中规模最大的 Max 模型预览版，仅支持思考模式，开放纯文本模型能力供体验。"
+    },
+    "id": "7891ef767010096998ed61a7e67497ee1a59886533538d326a811bc24a60e0af",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "db0ec1a38a603b92b47e4026a20ca15fc6615ee5c0410ed925ae784c41b6e3e1",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-livetranslate-flash-realtime",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-livetranslate-flash-realtime",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "3665e4139086b23c7e1ebedd9b680dee78bd7b4401f22899d94a5d85d0712636",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "bce7d650ef3b3ddab2ede2600077828c4ff926cd110bb0c072768fd1050b42c0",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-livetranslate-flash-realtime-2026-05-19",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-livetranslate-flash-realtime-2026-05-19",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5-LiveTranslate-Flash 的实时版本，一款高精度、高响应、高鲁棒性的多语言实时音视频同传大模型。"
+    },
+    "id": "196360a09f3d6769f19fe3a76a2450b3f759feb51c923bc191b9058647b8172f",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "cb8967c743a800471e1e8b9104110cc7cd2acc4e2af7511a12b09645e6a86c89",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-plus-2026-04-20",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-plus-2026-04-20",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 原生视觉语言系列 Plus 模型，相较于 2 月 15 日快照，本模型在 Agentic coding 能力上大幅提升；推理速度显著提升；"
+    },
+    "id": "cfd6ff7bcf2690fec67555008b27db8fbb5cd6bfea0936c78761dbd54426fedc",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c6623bc35461fc5fa2513de8bbca84cfd79f6ebc71afedcc874e566a1d7ac7e4",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.0-pro",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "24bf37e7c4dfa8f99999ca6ede0e034e092ce7f3f16a746684d3e9416ccfd47a",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "216c2544e780140b439afe61bb7f1809d7d07836fca5c039f150245b37f36591",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.0-pro-2026-04-22",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro-2026-04-22",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Image-2.0 系列满血版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+    },
+    "id": "0edae72d7d94dd409bad132de351627ff3dbc09a464638c5353077d407deeff1",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "8d80e249d3c09ae95f8d4d752740674397a6f452704acb3ae8fd7bf61a349110",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.6-27b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-27b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.6 系列 27B 原生视觉语言 Dense 模型，模型效果相较 3.5-27B 重点提升了 Agentic coding 能力、"
+    },
+    "id": "394e4e0abacfc718bf8ce71578361e26ceca21c66fa73065a57fff677b6e7578",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "94b4ab733bed673cbb7d70feba0aa38eb7a01d0620f4f69f9144e9ae073f9989",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.6-max-preview",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-max-preview",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.6 系列中规模最大的 Max 模型 Preview 版本，当前开放纯文本模型能力供体验。"
+    },
+    "id": "df81221ae35a2e332f62ebd868d53b360e767792f26b06b67b5212d707d8cab5",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "6a2be26f0079e7a9f958188d82051df579a1f88d0e0590623ef70c07bed586cc",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.6-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "e850bbb7f2f76a8cf120ddd774e256964853f5ac452e5159d1f6ad6e1aa0236e",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "d519b911607f7c75baba41114358c6008b633793d80da89cd4e1cf245e35f6c1",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.6-flash-2026-04-16",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-flash-2026-04-16",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.6 原生视觉语言系列 Flash 模型，模型效果相较 3.5-Flash 显著提升。"
+    },
+    "id": "bb1fc92bf7358933f9081cad4298cca315d8f3baf7bd100595343fa3a48411da",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "a389b8b2cb18bd466fa54ab2369bab4f6acb9df8777ac25c3b0bc733347e1bbb",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.6-35b-a3b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-35b-a3b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.6 系列 35B-A3B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+    },
+    "id": "cad3d55ba26f986ea9e9025a8bca85882bf5458cc5b704005a262f1a6c3aaf6e",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "12a98c9bdaa685db8f6ab558986db11e18223e5f22af8bad4ebab62c6a546413",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.6-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "092ac72c04bea06a2690081a8c3dc58c015b7fe7b314f0a0056573ebe54437cb",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "60658fd696571465055c95c03c8412be926936ef8a75da6b6915ffafe423500e",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.6-plus-2026-04-02",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.6-plus-2026-04-02",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.6 原生视觉语言系列 Plus 模型，展现出与当前顶尖前沿模型相媲美的卓越性能，模型效果相较 3.5 系列显著提升。"
+    },
+    "id": "596d2893d0e9fce421aff423acfd9e7494c8b8e7525d42367080e4f347f79dfa",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "02f9c35172600307d3044b0fdda75c10b4e2dd84e312f91a7bd8cc3f68e7699f",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-plus-realtime",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus-realtime",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "c4239a07d319af591c2a201792f309544403ce266eab215222158f5dd60ac3f1",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "444f45267aa8dcf5dc840c4a7f2503eb373fa68914db717ac98647aefd46cbef",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-plus-realtime-2026-03-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus-realtime-2026-03-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+    },
+    "id": "1541bd4619fefe9056e3a6a4e9a7e9a09129b73a8aad38a8cb7d372163d0c243",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "ddaf3f614799ccc39740cdffbb75f7ef8102e858bca6488af0fd755fbfd70f59",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "3f30c8e6227785edd807648e4c80f710293a5aba3a6b3f4c965dd5744bbbd2ad",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "75c794a7a876474b560772bfa0a225c4a189d6ab4e38c568591b94d14fcabf0c",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-plus-2026-03-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-plus-2026-03-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+    },
+    "id": "870d680ba447015a4279ddd1bd2136405a5544194bbefd59fd2a0638539c3ec5",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "4469a888ba29238f36c89e732477d27121b0b394b71804c83eca919bfcf92580",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-flash-realtime",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash-realtime",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "e82f62d55a0a4ba58a3e7ce64fbff833e8ce8f86bd23c57e45814ada9275f88e",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "0a395758054cb18415e389391891e51779f9f4c8a10d9414c4d1f0fcaa9aaf0b",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-flash-realtime-2026-03-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash-realtime-2026-03-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+    },
+    "id": "62b86ca8d150c2a9a0def2b266f03aedf86731e1b09b40b803ffbbb6b1c0d968",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "aa4ac1e03b81096883d126638fcd6484b8b42895ecd29f97b4b6c6f7bb5d4947",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "23a79ea66f601920e990aa5d594295fc4f39fd417008a0ce8352742283cd3a99",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "880bc9526ea522758b1504326546eed8fd66d7a660a7f19961cc60ba00b3988c",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-omni-flash-2026-03-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-omni-flash-2026-03-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5-Omni 是 Qwen 全模态大模型，支持文本，图片，音频，音视频理解与交互。"
+    },
+    "id": "05a0da1cc70d595a15c7f4a443b64743ac90cf335fa478d1bd6c60be671a35e9",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "d8454e6967321ba0edb68960b2fe6a971f90ab4e0c6cd34637ba28d945d1df87",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-deep-research-2025-12-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-deep-research-2025-12-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问深入研究是一款面向复杂研究任务的高级智能体系统，具备多轮推理与全局规划能力，能够运用互联网搜索等多种工具，对任务进行精细化拆解，开展推理与分析，"
+    },
+    "id": "732fa5f466ca4edf85b8d8862340972683b6d972ca97205bcdaa6816e329f0c7",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "3fbb0d1cd163c171aa2b57cf41cc7a87d70349f02f734cd604138054002b6113",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-asr-flash-2026-02-10",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-asr-flash-2026-02-10",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "通义千问 3-ASR-Flash，一款基于大语言模型的高精度、高智能、高鲁棒性的多语种语音识别模型。"
+    },
+    "id": "f07e3ae1bff315299ed9d487e7a1f26c1af9fb61bdfdedc79e8c84e8238f7735",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c06035761d85abe8b2f5d6198a5e4c31c23c7015f6015e098501dca88eb2d887",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.0-pro-2026-03-03",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-pro-2026-03-03",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Image-2.0 系列满血版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+    },
+    "id": "da375d4aafa620e029e605c4ea03c734e637dd70e19ed2a64640b954398bd44d",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "e268d2451b9f24f98296a4d07d97986ae0a60e44bd7ca05db0343abd0d353bff",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.0",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "739ec0f7842541693af54c51283da9c8b75cb19b47a53601376145be1daf4795",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "32e43f496e8fa9baa387976c5f0f8b4b2e6f9b70884db2b8a4ef3f39f6e12194",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-2.0-2026-03-03",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-2.0-2026-03-03",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen-Image-2.0 系列加速版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染 1k token 指令支持能力、更细腻的真实质感，"
+    },
+    "id": "a706e3a06c75fab45ea99a275adbb18b673afac289d5bfccf8544853de7783ec",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "f891f6be6c2356f10542007e8db5279f13b172c2f0e92546f08e99fbfb7708cf",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-flash-character-2026-02-26",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-flash-character-2026-02-26",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问系列多语言角色扮演模型，适合拟人化的角色扮演，同时优化了限定人设指令遵循、话题推进、倾听共情等能力，支持个性化角色的深度还原。"
+    },
+    "id": "426f48765fcfe25e45bdd33b10190f81ba0294acea79158973900de6ef8fc4b7",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "9b7f001074a06aca6455a2f8ec88a8e68868b6c871eb9e1fd6c91fded42a7985",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "fedbe6c3e3760775de816597de2b90b90d1a0b455f22f9f8d1d9bf078ec3e74a",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "4de7593ea6464aa984e1ec54cc21a5962beafc5c44caf92fda68fe2b52db0877",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-flash-2026-02-23",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-flash-2026-02-23",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 原生视觉语言系列 Flash 模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+    },
+    "id": "dde3b723629336d47db3271eae9568e6fe93c3aa8e73c9f4161abf216c9ceb61",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "bd093f8c80472de9fd5246cc0d903b1d8a5e65ad13e9530e7e7dd65f1af7332f",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-35b-a3b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-35b-a3b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 系列 35B-A3B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+    },
+    "id": "04d1d94c975915fe02460dfda090a946c8188b52d40ecdec669f2bc7f59b5042",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "387367cd816e2c368d745756ce1274ef58c52956b0abe91e70a148532bc43b83",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-27b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-27b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 系列 27B 原生视觉语言 Dense 模型，融合了线性注意力机制；响应速度快，兼具推理速度和性能。"
+    },
+    "id": "83935826ee716ff87588dfacfbf6d6e82a5b871c1defd679f05430b499dd555f",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "2f54d98c51f1f6535755a0e7b307d93fedeef9e995c9cbcd32e43c885394b064",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-122b-a10b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-122b-a10b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 系列 122B-A10B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+    },
+    "id": "5e0e506266b56525b928e7cfaf5be422a55e1c3070d7d72cd296b4f7d3fcd510",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "3512dee93358fe43ccac934026cd67d850a1360992df6566f7228415f94c1b04",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-coder-next",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-coder-next",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3 系列新一代代码生成模型，效果接近 Qwen3-Coder-Plus 兼具更优性能。"
+    },
+    "id": "6fa3db56656f69edb11b63fb96e86da6cb9a4fc7d4709cb19029c7baa006d899",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "38b423f7303d89f86e2a2a049370422137f9a8618ad671a70799def71803f8ce",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "6ed904f1aed98a09db15ef797405999a84132b484582cb27cb60e1c788dcb0cf",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "0669ed97b12f64b4b00692b95ea8fd5f7be871676e16fac2128288edabaf8acd",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-plus-2026-02-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-plus-2026-02-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 原生视觉语言系列 Plus 模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+    },
+    "id": "1351aeaf107a62b484b445e0f9c32cd41f843d101212c3f3583adc325acf40c5",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "90e9ed0b7e8e0e62e4fc4f421897a5c738516183bcce8152780ea2267482460c",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3.5-397b-a17b",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3.5-397b-a17b",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3.5 系列 397B-A17B 原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。"
+    },
+    "id": "9653181ead628552ba261212d809d84d6395af1371ff7f6512a3f17e684ca9fd",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "7f1c3294c541ec1086bef9c956334eaee7749305dd08619f074b8685ca5e6726",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-asr-flash-realtime-2026-02-10",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-asr-flash-realtime-2026-02-10",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3-ASR-Flash 的实时版，一款基于大语言模型的高精度、高智能、高鲁棒性的多语种语音识别模型。"
+    },
+    "id": "6942c38272a6fa597009a666be1abfd21eecabaea2fec91f3d0663ad7aa17061",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "cfc9b2464d7b17f30a6a15c7aab25d5757cb60beb8404587f4a8c2c9e80aeeef",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-vd-2026-01-26",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vd-2026-01-26",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3-TTS-VD 模型是通义实时语音合成大模型，可对 qwen3-voice-design 服务设计的声音进行高保真实时语音合成，"
+    },
+    "id": "b9be68c99463021a4d6cda4f974c1961af12aad671bbc7c9cde264274e5d5ba1",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "a009d416e4826bb67e24ee150685d73dfc01d416c9a1daae7a3dea2936b08cf4",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-vc-2026-01-22",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vc-2026-01-22",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3-TTS-Flash 模型是通义实时语音合成大模型，可对 qwen-voice-enrollment 服务复刻的声音进行高保真实时语音合成，"
+    },
+    "id": "a24da82a6b9a51a1b270b14375c8c0473f812895b62a04ec204bd127ccafe700",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "fb00db93349fe4c03e882570c1b4931714130024220dad5f555b4fe9ed831ba6",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-instruct-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "28a14b33f518f26db409c43e2f95b861fe7a9ceda9152461bbda18ee1d18db7e",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "c1f0a967120275e819b6364dae62f5e714c7f3756783e6e8d90e1e84f02a5e92",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-instruct-flash-2026-01-26",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash-2026-01-26",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3-TTS-Flash 模型是通义实验室实时语音合成大模型，Instruct 模型可通过自然语言进行合成效果的处理，确保在不同语境下，"
+    },
+    "id": "be2d4f157ae2a124a0df4fb48a17a676db6d064b94e9f9f6f75fb131cf88e1c4",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "a23b9b94df6edec5bf79e8dcffc2c7b99772c08f5aceff13061e82065174daa8",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-vl-rerank",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-rerank",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3-VL-Rerank 重排模型，它能够深入理解文本、图片、视频的丰富多模态信息。"
+    },
+    "id": "31ddf39cea7bec22379fa790f6325d46c6b1be9eec8f13c019ed309c28c750ed",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "bc61ca172f34b32b1a6f94531eb29cce02dc492f21a7517bba40edf117c1e1c7",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-vl-plus",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-plus",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3 系列视觉理解模型，实现思考模式和非思考模式的有效融合，视觉智能体能力在 OS World 等公开测试集上达到世界顶尖水平。"
+    },
+    "id": "81a00c232794037e9184887820285d99426b8578f5c5419acef7b6f16b820438",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "5abac0fdb5a007da457a38b1433772ca6bb3f5c21455a591409ccb46e61e0732",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-max-2026-01-23",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-max-2026-01-23",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问 3 系列 Max 模型，相较 2025 年 9 月 23 日快照，此版本实现思考模式和非思考模式的有效融合，模型整体效果得到全方位的大幅度提升。"
+    },
+    "id": "6c25a3a1d49ac61eca363872c3e54c5761f72fcbdecbb03cba2bacf5ef18d51b",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "9a96453e3beff85b8884ffcc41ed14467ebbe5cf6c23947a068d5fb06df4e119",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-vl-flash-2026-01-22",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-flash-2026-01-22",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "Qwen3 系列小尺寸视觉理解模型，实现思考模式和非思考模式的有效融合，相较于 2025 年 10 月 15 日快照，"
+    },
+    "id": "f4a835a9b77459d727b7d4bba4c3a3cc7f818e1bd21ade1ebbe1620db5edea02",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "94237768c0c79b14db53ab654051e3d9beddf317340851604ee70266947e5689",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-vl-embedding",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-vl-embedding",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "基于 Qwen3-VL 底座训练的统一多模态向量模型，支持文本、图片、视频单模态/混合模态输入，输出统一表征向量，"
+    },
+    "id": "c25bbf43337bf14e09d78007d0aaeaef4d4b1c70376307c59ef20525d7f723f9",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "8116b0af6bca377638c8d5a88d2ed726e25e20fb577e4ff26acf608e9dfdd827",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-instruct-flash-realtime",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash-realtime",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "127aff10e201e395940abbc8022bddea37d7526c019ed562c177bfaa601795d5",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "1c8f13eef2fc5dfa0028fab834c13ed484998a7dd012639c48ad72dabb54e6ab",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-instruct-flash-realtime-2026-01-22",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-instruct-flash-realtime-2026-01-22",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问 3-TTS-Flash 模型是通义实验室实时语音合成大模型，Instruct 模型可通过自然语言进行合成效果的处理，确保在不同语境下，"
+    },
+    "id": "837e4480c2306ab38bc3aa89485b9cc0d33b8b313d5f680af271a32bfab05186",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "bb22ce6b89faefb25ae9470bb03755b23d94734765d62272501aa0e4cb8ae246",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-edit-max",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-edit-max",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null
+    },
+    "id": "f60f641990097375265a11ccb1370bcf2842ca751e99a8ae60e3f7d4c86cceaf",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "cbbb9ee481ba73779891e8f674366e5f43a8faa90ca29ee055eb82f9e225ce41",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-edit-max-2026-01-16",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-edit-max-2026-01-16",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问图像编辑模型 Max 系列，提供更稳定、更丰富的编辑能力：提升工业设计与几何推理能力；提升角色一致性；减轻偏移问题；"
+    },
+    "id": "360f23f7f4a568a4e4072a19cfdd1db75ee08ccfe292539e2f977ca3fa53775b",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "44c23fe291bf20fef4e2573172417dbf4d25746dd3bcd2c3ba97e405dd196d65",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-vd-realtime-2026-01-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vd-realtime-2026-01-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问 3-TTS-VD 模型是通义实验室实时语音合成大模型，可对 qwen3-voice-design 服务设计的声音进行高保真实时语音合成，"
+    },
+    "id": "15bfa1a8f69c5364e17a57d58f57d4921350126df39fbda9b305f997130cd102",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "8e555e799d96f101a449129b7d96f76eac3003e591a30bf3f3b0944e0979bd54",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen3-tts-vc-realtime-2026-01-15",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen3-tts-vc-realtime-2026-01-15",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问 3-TTS-Flash 模型是通义实时语音合成大模型，可对 qwen-voice-enrollment 服务复刻的声音进行高保真实时语音合成，"
+    },
+    "id": "be03d284f7fe075739fa3dc60f5c1635c4f045b82d461c5bff94947991fb6e05",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "968816e2a688a103a4310ff83623178b9247ecd58f651184f91a022e01983cfc",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-flash-character",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-flash-character",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问系列多语言角色扮演模型，本模型是动态更新版本，模型更新会提前通知，适合拟人化的角色扮演，同时优化了限定人设指令遵循、话题推进、倾听共情等能力，"
+    },
+    "id": "b49496bacaba23d806cb55b00cf5f74de8c557a095f6e9ffda0d498c06c243b8",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
+  },
+  {
+    "kind": "news-future",
+    "objectId": "3490436f52aa9119a692800a425994fd814842cedad9649d05285ac6f1a265d8",
+    "reason": "publication is in the future",
+    "evidence": {
+      "title": "阿里发布 qwen-image-plus-2026-01-09",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-05&model=qwen-image-plus-2026-01-09",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "千问系列图像生成模型，具备卓越的文本渲染能力，在复杂文本渲染、各类生成与编辑任务重表现出色。"
+    },
+    "id": "84fc0f0181aea632603ef4b10fe0d9a6159ac92954c695a67fbe2c699463b8f2",
+    "status": "pending",
+    "createdAt": "2026-12-04T04:27:21Z"
   }
 ]
