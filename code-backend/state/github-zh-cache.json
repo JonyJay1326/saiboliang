@@ -119,11 +119,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "k2-fsa/OmniVoice": {
-    "text": "面向 600 多种语言的高质量语音克隆 TTS",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "magnitudedev/magnitude": {
     "text": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
     "source": "deepseek-flash",
@@ -139,18 +134,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "incoai/splash": {
-    "text": "面向 Apple Silicon 的本地推理引擎，围绕模型构建。",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "Akshayykadam/PixelBoard": {
     "text": "在任意 Android 手机上解锁 Google 11 的 Gemini“Rambler”自然语音听写和 AI 写作工具，无需 root。",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
-  "sandeco/reversa": {
-    "text": "将遗留系统转换为可供 AI 编码代理执行的可执行规范",
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
@@ -184,11 +169,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "mml-book/mml-book.github.io": {
-    "text": "《Mathematics For Machine Learning》一书的配套网页",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "NVIDIA/auto-ontology": {
     "text": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层，可实现确定性查询生成、更好的上下文检索，并为 LLM 和代理工作流提供更可解释的 AI。",
     "source": "deepseek-flash",
@@ -204,11 +184,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "google/skills": {
-    "text": "面向 Google 产品和技术的代理技能",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "zarazhangrui/frontend-slides": {
     "text": "使用编码代理的前端技能在 Web 上创建精美幻灯片",
     "source": "deepseek-flash",
@@ -218,5 +193,20 @@
     "text": "统一的跨平台 AI 客户端，支持在标准云 API 与设备端离线运行自定义及无审查语言模型之间无缝切换。",
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
+  },
+  "googleapis/mcp-toolbox": {
+    "text": "MCP Toolbox for Databases 是面向数据库的开源 MCP 服务器。",
+    "source": "deepseek-flash",
+    "at": "2026-12-05T12:07:33Z"
+  },
+  "deepseek-ai/FlashMLA": {
+    "text": "FlashMLA：高效的多头潜在注意力内核",
+    "source": "deepseek-flash",
+    "at": "2026-12-05T12:07:33Z"
+  },
+  "dsx-ai-factory/nvke": {
+    "text": "NVIDIA Kubernetes Engine（NVKE），裸金属上 GPU Kubernetes 的管理平面。",
+    "source": "deepseek-flash",
+    "at": "2026-12-05T12:07:33Z"
   }
 }
