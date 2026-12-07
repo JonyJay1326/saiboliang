@@ -84,21 +84,6 @@
     "source": "deepseek-flash",
     "at": "2026-11-19T11:48:39Z"
   },
-  "PostHog/posthog": {
-    "text": "PostHog 是构建自主运行产品的领先平台。开发者工具涵盖 AI 可观测性、分析、会话回放、功能开关、实验、错误追踪、日志等，捕获代理诊断问题、发现机会和交付修复所需的全部上下文。可通过 Slack、网页、桌面或 MCP 统一操控。",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T11:48:39Z"
-  },
-  "rasbt/LLMs-from-scratch": {
-    "text": "从零开始，用 PyTorch 逐步实现类似 ChatGPT 的大语言模型",
-    "source": "deepseek-flash",
-    "at": "2026-11-26T12:45:04Z"
-  },
-  "ggml-org/ggml": {
-    "text": "面向机器学习的张量库",
-    "source": "deepseek-flash",
-    "at": "2026-11-28T11:55:03Z"
-  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "text": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。",
     "source": "deepseek-flash",
@@ -194,29 +179,54 @@
     "source": "deepseek-flash",
     "at": "2026-12-06T12:04:18Z"
   },
-  "skyhook-io/radar": {
-    "text": "缺失的开源 Kubernetes UI，内置面向 AI agent 的 MCP 服务器。查看故障、原因与变更。问题、拓扑、事件时间线、Helm、GitOps、实时服务流量与集群审计，全部集成于单个 Go 二进制文件。",
-    "source": "deepseek-flash",
-    "at": "2026-12-06T12:04:18Z"
-  },
-  "deepseek-ai/DeepEP-Ascend": {
-    "text": "面向华为昇腾 NPU 的机器学习训练与推理高性能通信库。",
-    "source": "deepseek-flash",
-    "at": "2026-12-06T12:04:18Z"
-  },
-  "kubeflow/trainer": {
-    "text": "在 Kubernetes 上进行分布式 AI 模型训练与 LLM 微调",
-    "source": "deepseek-flash",
-    "at": "2026-12-06T12:04:18Z"
-  },
-  "github/codespaces-jupyter": {
-    "text": "使用 Codespaces 探索机器学习与数据科学",
-    "source": "deepseek-flash",
-    "at": "2026-12-06T12:04:18Z"
-  },
   "Nutlope/hallmark": {
     "text": "面向 Claude Code、Cursor 和 Codex 的反 AI 套路化设计技能。",
     "source": "deepseek-flash",
     "at": "2026-12-06T12:04:18Z"
+  },
+  "tt-a1i/archify": {
+    "text": "将任意想法、计划或代码库转为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频与 PR 走查。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "google-labs-code/design.md": {
+    "text": "用于向编码 Agent 描述视觉标识的格式规范。DESIGN.md 让 Agent 对设计系统获得持久、结构化的理解。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "incoai/splash": {
+    "text": "面向 Apple silicon 的本地推理引擎，围绕模型构建。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "macro-inc/macro": {
+    "text": "Macro 是团队统一工作空间：邮件、聊天、文档、任务、Agent、通话与 CRM，通过 @ 关联并共享 AI 记忆。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "GTAI-1/flow-mcp": {
+    "text": "在 Mac 或 Windows 上通过 Claude、Codex 或本地控制面板驱动 Google Flow，使用 Google AI 订阅额度而非按次付费的视频 API。无需浏览器扩展。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "The-Art-of-Hacking/h4cker": {
+    "text": "本仓库由 Omar Santos（@santosomar）维护，收录数千项资源，涉及道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。另见：https://hackertraining.org",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "Armur-Ai/Pentest-Swarm-AI": {
+    "text": "开源自主 AI 渗透测试工具（开源版 XBOW 替代）。由侦察、利用与报告 Agent 组成的集群测试 Web 应用及 REST/GraphQL API，用非 LLM 验证预言机核查发现，支持 Claude、Gemini、OpenAI 兼容或本地 Ollama 模型。Go 编写，AGPL-3.0，alpha 阶段。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "kestra-io/kestra": {
+    "text": "随处编排一切。面向数据、基础设施、业务流程与 AI Agent 工作流的开源控制平面。声明式 YAML、事件驱动、支持任意语言、Git 版本化，可扩展至数百万次执行。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
+  },
+  "homeassistant-ai/ha-mcp": {
+    "text": "使用 Claude、ChatGPT 及其他 AI 助手配置和自动化 Home Assistant。",
+    "source": "deepseek-flash",
+    "at": "2026-12-07T13:41:14Z"
   }
 }
