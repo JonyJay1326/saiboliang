@@ -134,18 +134,6 @@
     "createdAt": "2026-11-09T11:42:52Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "sherlock-project/sherlock",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Hunt down social media accounts by username across social networks",
-      "sourceUrl": "https://github.com/sherlock-project/sherlock"
-    },
-    "id": "4f789a0b14ad128e07c00505d03e8a7af86d6f5adc0457e864d800d7c223876b",
-    "status": "pending",
-    "createdAt": "2026-11-09T11:42:52Z"
-  },
-  {
     "kind": "news-item",
     "objectId": "8844055d4f3ec016ca85274412a85f5b11f94389afab5fb16b741e375f9a2a01",
     "reason": "invalid feed item: unexpected news host",
@@ -373,18 +361,6 @@
     "createdAt": "2026-11-26T12:45:04Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "yetone/magpie",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "sourceUrl": "https://github.com/yetone/magpie"
-    },
-    "id": "6e020ff1f6191ab51e4cab34c2e25775a4de3a31d98e997d2690a5cbb2878f23",
-    "status": "pending",
-    "createdAt": "2026-11-26T12:45:04Z"
-  },
-  {
     "kind": "news-source",
     "objectId": "ernie",
     "reason": "ERNIE blog list missing or restructured",
@@ -585,30 +561,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "CloakHQ/CloakBrowser",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-      "sourceUrl": "https://github.com/CloakHQ/CloakBrowser"
-    },
-    "id": "fd2944ee4a9570f5a872937f7f9c4505a9559f1bdae8b628ea9ba128c383a141",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "XiaoYouChR/Ghost-Downloader-3",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "sourceUrl": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
-    },
-    "id": "b404c7b85b140e5262cee23effedc6484e9c8af0f53fafa02e5a305fa429dcca",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "tailscale/tailcat",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -616,18 +568,6 @@
       "sourceUrl": "https://github.com/tailscale/tailcat"
     },
     "id": "e7d412f54cc23340ebf88b6a7e127b7945a69d19a4225cc8fe7b071e3bf3dcec",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "meshery/meshery",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Meshery, the cloud native manager",
-      "sourceUrl": "https://github.com/meshery/meshery"
-    },
-    "id": "ed4f83a88f7b8583a17e17e959ed34333f524ee5b2cc7531f723a10c1691db12",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -676,18 +616,6 @@
       "sourceUrl": "https://github.com/throneproj/Throne"
     },
     "id": "7768d51bf9dd4a63a0e64d1e68b24180e11b79440c7f11e74b5e9c474f0b0e0a",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "SunshineStream/Sunshine",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Self-hosted game stream host for Moonlight.",
-      "sourceUrl": "https://github.com/SunshineStream/Sunshine"
-    },
-    "id": "b701a3db71139b30ede13db770239d4fd6abcf0dac4f0dc4b391faf313a30fc7",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -789,18 +717,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "keros68/binglan",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "冰蓝桌面：Windows 11 桌面伴侣，统一桌面信息卡片、待办便签、安全分组盒、Dock 与任务栏外观",
-      "sourceUrl": "https://github.com/keros68/binglan"
-    },
-    "id": "92859cb7761d3572ae688bfe0013011ec9dfb81cee7657e8ebbf2704eda9137b",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "LadybirdBrowser/ladybird",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -832,18 +748,6 @@
       "sourceUrl": "https://github.com/TelegramMessenger/Telegram-Android"
     },
     "id": "e43dfdeb80eb13d9cd38b9cd24147a45b15bc766cc9cfa07f021d57e0d80e16c",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "aleixrodriala/newtube",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
-      "sourceUrl": "https://github.com/aleixrodriala/newtube"
-    },
-    "id": "6bfa1445b9abf3c9212f7748d0be8fc661fcfb739b716b15731c4c9276cfa139",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -897,18 +801,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "cedar2025/Xboard",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "High-performance panel based on V2board secondary development supporting new protocols and new features",
-      "sourceUrl": "https://github.com/cedar2025/Xboard"
-    },
-    "id": "eb29525938a8a657a5820702a90881b97371ac147f845050561b0e2378ec4010",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "grokability/snipe-it",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -916,18 +808,6 @@
       "sourceUrl": "https://github.com/grokability/snipe-it"
     },
     "id": "112f1afba99d6cf125a19da6be2d0c7bbc733d5aeb46a998ce26919cba580a7b",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "krayin/laravel-crm",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
-      "sourceUrl": "https://github.com/krayin/laravel-crm"
-    },
-    "id": "65c46f14d2431c89003ed80929faaecab325ea978d21714d0ca1c6140bc77b6a",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -964,18 +844,6 @@
       "sourceUrl": "https://github.com/elixir-lang/elixir"
     },
     "id": "8e79c8f2112342f1bb2ebe30304e84ecfdb1818b0c37465dd899383089b4d8cc",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "teslamate-org/teslamate",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer= @JakobLichterfeld ]",
-      "sourceUrl": "https://github.com/teslamate-org/teslamate"
-    },
-    "id": "6cfc86cfd0793c1854e226b0342d14d38c75904c1368520112bbc7b89a9cdcb7",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -1173,18 +1041,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "official-stockfish/Stockfish",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A free and strong UCI chess engine",
-      "sourceUrl": "https://github.com/official-stockfish/Stockfish"
-    },
-    "id": "18a56f0522e749741e8a67609ed9a5c6dc7406065c6a6351ca45a0ecbf088805",
-    "status": "pending",
-    "createdAt": "2026-12-06T12:04:18Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "cloudflare/workerd",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1221,18 +1077,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "harmont-dev/hyper",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Distributed Firecracker VM Orchestrator written in Elixir",
-      "sourceUrl": "https://github.com/harmont-dev/hyper"
-    },
-    "id": "60b750dd220c6e643d08195c988190d742eeff959509869f711482454240498e",
-    "status": "pending",
-    "createdAt": "2026-12-06T12:04:18Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "BitterSecurity/Decepticon",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1240,18 +1084,6 @@
       "sourceUrl": "https://github.com/BitterSecurity/Decepticon"
     },
     "id": "af5044c305aead3e7fd7d37b6a44f7c0d66ae2dae9a8d1747eb203df77ee681d",
-    "status": "pending",
-    "createdAt": "2026-12-07T13:41:14Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "astral-sh/ty",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An extremely fast Python type checker and language server, written in Rust.",
-      "sourceUrl": "https://github.com/astral-sh/ty"
-    },
-    "id": "58587652c5612f5085d2fd91e6353a0978cf48a31b424b4ac909150535699a6e",
     "status": "pending",
     "createdAt": "2026-12-07T13:41:14Z"
   },
@@ -1305,30 +1137,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "yashoncode/meetube",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
-      "sourceUrl": "https://github.com/yashoncode/meetube"
-    },
-    "id": "c092495a1c214f9f8692c10d72e3da8ce7975c10eb06692feb946e0581295db2",
-    "status": "pending",
-    "createdAt": "2026-12-07T13:41:14Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "FCL-Team/FoldCraftLauncher",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
-      "sourceUrl": "https://github.com/FCL-Team/FoldCraftLauncher"
-    },
-    "id": "920690bcba7baa1ea3ce18a1554dfdf3050460884cbc0ee792506ba60c7242de",
-    "status": "pending",
-    "createdAt": "2026-12-07T13:41:14Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "symfony/symfony",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1364,14 +1172,386 @@
     "createdAt": "2026-12-07T13:41:14Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "zhipu-news",
-    "reason": "network error: URLError",
+    "kind": "github-classification",
+    "objectId": "udaysharmadev/Gravitas",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "url": "https://www.zhipuai.cn/zh/news"
+      "description": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
+      "sourceUrl": "https://github.com/udaysharmadev/Gravitas"
     },
-    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
+    "id": "2951984de14d97dcd81706cd0b5bfda13c9ede9f62144b2c6ed31aade1688593",
     "status": "pending",
-    "createdAt": "2026-12-07T13:41:14Z"
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ManimCommunity/manim",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "sourceUrl": "https://github.com/ManimCommunity/manim"
+    },
+    "id": "ef5582a54aa6ab318d3ed4e0c084e03c0bd01facecfaf781898b99898fa2b061",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "k3s-io/k3s",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Lightweight Kubernetes",
+      "sourceUrl": "https://github.com/k3s-io/k3s"
+    },
+    "id": "dcb97ddd461a02151ffe525d54ed78866d3439446eadfc22a4e007695be885e2",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "charmbracelet/glow",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Render markdown on the CLI, with pizzazz! 💅🏻",
+      "sourceUrl": "https://github.com/charmbracelet/glow"
+    },
+    "id": "5e0df5ab8bec5b507d1e1902e04c0b8ff09ce8d33ff45ee4624965257756ae04",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "SethRobinson/Patchy",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.",
+      "sourceUrl": "https://github.com/SethRobinson/Patchy"
+    },
+    "id": "68b2254682c02d95448c4634af0fbc3f2f63e58e2f813879f995a6d0811d6a4f",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ggml-org/whisper.cpp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Port of OpenAI's Whisper model in C/C++",
+      "sourceUrl": "https://github.com/ggml-org/whisper.cpp"
+    },
+    "id": "c30be1d1c46e73ea8a39d73f02387778a19eaca25e3dbe81eaff141e5d5719ee",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "duckdb/duckdb",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "DuckDB is a high-performance analytical database system",
+      "sourceUrl": "https://github.com/duckdb/duckdb"
+    },
+    "id": "975993f39e7e521e0c61b90b44948d9147c77f36886f18644ee45e8cf4b8ef2d",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "greensock/GSAP",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "sourceUrl": "https://github.com/greensock/GSAP"
+    },
+    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "yuaotian/antigravity-proxy",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
+      "sourceUrl": "https://github.com/yuaotian/antigravity-proxy"
+    },
+    "id": "edde20a55aebd41a52d310da1f411e874c5405a10bd7c3db2842cd9ed74faa0f",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "michael-denyer/pstack-claude",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+      "sourceUrl": "https://github.com/michael-denyer/pstack-claude"
+    },
+    "id": "eb4820c174c44fcd05e1d08acc2e3e127918bdfb5223683113f1e725f981ef3d",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "jellyfin/jellyfin",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The Free Software Media System - Server Backend & API",
+      "sourceUrl": "https://github.com/jellyfin/jellyfin"
+    },
+    "id": "1463911a487eb1a1f3d5e5a63297f0fe24419e11b49b7474822fc5afb32a6c66",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Orbmu2k/nvidiaProfileInspector",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": null,
+      "sourceUrl": "https://github.com/Orbmu2k/nvidiaProfileInspector"
+    },
+    "id": "373c31743d4c919bbe81a9c0b82514e585cd3132b0572657249b3ad7d831dd6d",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "dlsandy/Transub-Player",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open a video. Subtitles follow. Windows player with live dual-language subtitles.",
+      "sourceUrl": "https://github.com/dlsandy/Transub-Player"
+    },
+    "id": "5a3517a8def299e10c73a85d20d3b75d57bdcd4d9f5475ba001b0a08e094119d",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "GeorgeXie2333/usque-app",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "sourceUrl": "https://github.com/GeorgeXie2333/usque-app"
+    },
+    "id": "194b2dc1a27ce932110b9d81cb78bbb1eede0e045818048b54b3884b6bc6187c",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "microg/GmsCore",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free implementation of Play Services",
+      "sourceUrl": "https://github.com/microg/GmsCore"
+    },
+    "id": "0e98f7cd54dae523939db9076d083310121613e2b9e69045bf7a3edb02b87670",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "exteraSquad/exteraGram",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Telegram client based on Android sources with new features",
+      "sourceUrl": "https://github.com/exteraSquad/exteraGram"
+    },
+    "id": "27c11bf071ed531dcc0906d52d656a8a5bed72a2cdff6061cbf6f514b61137c0",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "TeamNewPipe/NewPipe",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A libre lightweight streaming front-end for Android.",
+      "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
+    },
+    "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "aureuserp/aureuserp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free and Open Source ERP software",
+      "sourceUrl": "https://github.com/aureuserp/aureuserp"
+    },
+    "id": "99a1ce430a8165db3267fd1c271dbfb27ac3f219b8ddd3072b08795a2ccc4638",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "meta/astryx",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "An open source design system that's fully customizable and agent ready",
+      "sourceUrl": "https://github.com/meta/astryx"
+    },
+    "id": "94e90321eee181fe168b8f705c4b0ff6ffb3f1d0e7d9c14ff6a08d6214ebf307",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "yt-dlp/yt-dlp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A feature-rich command-line audio/video downloader",
+      "sourceUrl": "https://github.com/yt-dlp/yt-dlp"
+    },
+    "id": "36b56a8f95945009f0e161f63cd31b33e5feb5f1f3ddc6a511fab2e4721992d1",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "grafana/grafana",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "sourceUrl": "https://github.com/grafana/grafana"
+    },
+    "id": "f06e1bcb447ea2447332c0877fa547b4d095fe6a1458ae1c34cadc11a9148a0b",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "gitleaks/gitleaks",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Find secrets with Gitleaks 🔑",
+      "sourceUrl": "https://github.com/gitleaks/gitleaks"
+    },
+    "id": "9ce077a47a6d978fb237d14f48b62047b6b0bc91427b25f06c4190f24fb85371",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "juanfont/headscale",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "sourceUrl": "https://github.com/juanfont/headscale"
+    },
+    "id": "1f500a9726c5bdb479d45153206a11a7adf0ce7765f7e4ab8d201485c103ac9d",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "aquasecurity/trivy",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "sourceUrl": "https://github.com/aquasecurity/trivy"
+    },
+    "id": "231407f5cce3e5ca553637d249e476d08eb90effed916b24e599666add7c5dde",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "mg-chao/snow-shot",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
+      "sourceUrl": "https://github.com/mg-chao/snow-shot"
+    },
+    "id": "dc709ea2a90844abbeb005b2bf0f2a8cff776b010f41aa360cd97cb6d6207bb6",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "facebookresearch/faiss",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A library for efficient similarity search and clustering of dense vectors.",
+      "sourceUrl": "https://github.com/facebookresearch/faiss"
+    },
+    "id": "8690e580cb282b924766fca5daec8f4707320ed1e11f06eda98e2cf8a0475f3a",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "dashdogy/MFG-Unlocker",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs",
+      "sourceUrl": "https://github.com/dashdogy/MFG-Unlocker"
+    },
+    "id": "c0d2b3bfa8df89cb5e155bee2230e0771abc6a989c1d92ea9c5c17edb76905a8",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "cth9191/animate",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
+      "sourceUrl": "https://github.com/cth9191/animate"
+    },
+    "id": "4607ad9ce55b4c7d85947bdeed9342e8fbe64335f9eabc6f263bd7bf0ad1fe0c",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ShareX/ShareX",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "sourceUrl": "https://github.com/ShareX/ShareX"
+    },
+    "id": "9cbee9e42167b945e2c4ee970e2fd66a622a75516d23380f1f4e0ffeef78b15b",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "elastic/elasticsearch",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "sourceUrl": "https://github.com/elastic/elasticsearch"
+    },
+    "id": "8e40842a26edf6e558794b2506e4a35a8fd353e5b072ef847c91fddd523431f2",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "zyronon/TypeWords",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Practice English, one strike, one step forward",
+      "sourceUrl": "https://github.com/zyronon/TypeWords"
+    },
+    "id": "d12a3068d7a66958c8818ae7f2aa1784887b1869a8b6b3fe0925a81c6fa50886",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "b4e88d49a1ca2371fcff42d0e82ffbab6a7673c9cc55f874e26bef0786a922c6",
+    "reason": "invalid AIBase article: AIBase article identity/title mismatch",
+    "evidence": {
+      "source": "AIBase"
+    },
+    "id": "f892401d17e49efa0ec7e51c57805593db97e6f83ab0f98ce3052cec38593117",
+    "status": "pending",
+    "createdAt": "2026-12-08T14:35:01Z"
   }
 ]

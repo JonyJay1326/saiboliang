@@ -1,9 +1,4 @@
 {
-  "pbakaus/impeccable": {
-    "text": "让 AI 工具在设计中表现更佳的设计语言。",
-    "source": "deepseek-flash",
-    "at": "2026-09-25T15:50:41Z"
-  },
   "vercel-labs/skills": {
     "text": "开放的智能体技能工具 - npx skills",
     "source": "deepseek-flash",
@@ -23,11 +18,6 @@
     "text": "Agent Skills 的公开仓库",
     "source": "deepseek-flash",
     "at": "2026-10-30T17:02:06Z"
-  },
-  "vercel-labs/agent-desktop": {
-    "text": "面向 AI 智能体的计算机使用 CLI",
-    "source": "deepseek-flash",
-    "at": "2026-11-03T10:58:10Z"
   },
   "vercel-labs/agent-browser": {
     "text": "面向 AI 智能体的浏览器自动化 CLI",
@@ -164,11 +154,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-05T12:07:33Z"
   },
-  "deepseek-ai/FlashMLA": {
-    "text": "FlashMLA：高效的多头潜在注意力内核",
-    "source": "deepseek-flash",
-    "at": "2026-12-05T12:07:33Z"
-  },
   "RinDig/icm-architect": {
     "text": "Agent 技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 agent 架构），或将现有文件夹重构为 ICM 工作区",
     "source": "deepseek-flash",
@@ -179,18 +164,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-06T12:04:18Z"
   },
-  "Nutlope/hallmark": {
-    "text": "面向 Claude Code、Cursor 和 Codex 的反 AI 套路化设计技能。",
-    "source": "deepseek-flash",
-    "at": "2026-12-06T12:04:18Z"
-  },
   "tt-a1i/archify": {
     "text": "将任意想法、计划或代码库转为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频与 PR 走查。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
-    "source": "deepseek-flash",
-    "at": "2026-12-07T13:41:14Z"
-  },
-  "google-labs-code/design.md": {
-    "text": "用于向编码 Agent 描述视觉标识的格式规范。DESIGN.md 让 Agent 对设计系统获得持久、结构化的理解。",
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
@@ -201,11 +176,6 @@
   },
   "macro-inc/macro": {
     "text": "Macro 是团队统一工作空间：邮件、聊天、文档、任务、Agent、通话与 CRM，通过 @ 关联并共享 AI 记忆。",
-    "source": "deepseek-flash",
-    "at": "2026-12-07T13:41:14Z"
-  },
-  "GTAI-1/flow-mcp": {
-    "text": "在 Mac 或 Windows 上通过 Claude、Codex 或本地控制面板驱动 Google Flow，使用 Google AI 订阅额度而非按次付费的视频 API。无需浏览器扩展。",
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
@@ -224,9 +194,44 @@
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
-  "homeassistant-ai/ha-mcp": {
-    "text": "使用 Claude、ChatGPT 及其他 AI 助手配置和自动化 Home Assistant。",
+  "ChromeDevTools/chrome-devtools-mcp": {
+    "text": "面向编码代理的 Chrome DevTools",
     "source": "deepseek-flash",
-    "at": "2026-12-07T13:41:14Z"
+    "at": "2026-12-08T14:35:01Z"
+  },
+  "croffasia/itsaplan": {
+    "text": "开源、自托管的 Linear 与 Plane 替代方案，支持团队与 AI 代理协作进行项目管理和问题跟踪，共同规划并交付产品。",
+    "source": "deepseek-flash",
+    "at": "2026-12-08T14:35:01Z"
+  },
+  "trymirai/uzu": {
+    "text": "高性能 AI 模型推理引擎",
+    "source": "deepseek-flash",
+    "at": "2026-12-08T14:35:01Z"
+  },
+  "mml-book/mml-book.github.io": {
+    "text": "《Mathematics For Machine Learning》一书的配套网页",
+    "source": "deepseek-flash",
+    "at": "2026-12-08T14:35:01Z"
+  },
+  "facebookresearch/segment-anything": {
+    "text": "该仓库提供运行 SegmentAnything 模型（SAM）推理的代码、预训练模型检查点下载链接，以及展示如何使用该模型的示例 notebook。",
+    "source": "deepseek-flash",
+    "at": "2026-12-08T14:35:01Z"
+  },
+  "AgriciDaniel/claude-seo": {
+    "text": "Claude Code 的通用 SEO 技能，含 29 个子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告。",
+    "source": "deepseek-flash",
+    "at": "2026-12-08T14:35:01Z"
+  },
+  "ConardLi/garden-skills": {
+    "text": "ConardLi 的开源技能合集，涵盖网页设计、知识检索、图像生成等。",
+    "source": "deepseek-flash",
+    "at": "2026-12-08T14:35:01Z"
+  },
+  "ggml-org/ggml": {
+    "text": "面向机器学习的张量库",
+    "source": "deepseek-flash",
+    "at": "2026-12-08T14:35:01Z"
   }
 }
