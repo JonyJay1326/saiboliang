@@ -2536,16 +2536,16 @@
   },
   "github": {
     "source": "github-trending",
-    "dataUpdatedAt": "2026-12-11T03:47:32Z",
+    "dataUpdatedAt": "2026-12-11T03:53:09Z",
     "week": {
       "period": "weekly",
       "sourceUrl": "https://github.com/trending?since=weekly",
-      "fetchedAt": "2026-12-11T03:47:32Z",
+      "fetchedAt": "2026-12-11T03:53:09Z",
       "items": [
         {
           "repo": "RinDig/icm-architect",
           "sourceRank": 12,
-          "stars": 11039,
+          "stars": 11041,
           "periodStars": 8477,
           "language": "Python",
           "description": "Agent 技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 agent 架构），或将现有文件夹重构为 ICM 工作区",
@@ -2554,7 +2554,7 @@
         {
           "repo": "magnitudedev/magnitude",
           "sourceRank": 1,
-          "stars": 16674,
+          "stars": 16682,
           "periodStars": 6347,
           "language": "Rust",
           "description": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
@@ -2563,7 +2563,7 @@
         {
           "repo": "tt-a1i/archify",
           "sourceRank": 1,
-          "stars": 107530,
+          "stars": 107533,
           "periodStars": 4584,
           "language": "JavaScript",
           "description": "将任意想法、计划或代码库转为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频与 PR 走查。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
@@ -2581,7 +2581,7 @@
         {
           "repo": "lemomo-ai/lemo-opuscar",
           "sourceRank": 6,
-          "stars": 28021,
+          "stars": 28022,
           "periodStars": 3088,
           "language": "JavaScript",
           "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
@@ -2590,7 +2590,7 @@
         {
           "repo": "langbot-app/LangBot",
           "sourceRank": 6,
-          "stars": 22044,
+          "stars": 22050,
           "periodStars": 1916,
           "language": "Python",
           "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
@@ -2599,7 +2599,7 @@
         {
           "repo": "ggml-org/llama.cpp",
           "sourceRank": 8,
-          "stars": 138669,
+          "stars": 138670,
           "periodStars": 1714,
           "language": "C++",
           "description": "用 C/C++ 实现的大模型推理引擎。",
@@ -2617,7 +2617,7 @@
         {
           "repo": "jundot/omlx",
           "sourceRank": 2,
-          "stars": 25398,
+          "stars": 25397,
           "periodStars": 1179,
           "language": "Python",
           "description": "为 Apple Silicon 打造的 LLM 推理服务：连续批处理 + SSD 缓存，可从 macOS 菜单栏管理。",
@@ -2626,7 +2626,7 @@
         {
           "repo": "koala73/worldmonitor",
           "sourceRank": 9,
-          "stars": 92387,
+          "stars": 92388,
           "periodStars": 772,
           "language": "TypeScript",
           "description": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——实时地缘政治、冲突、航运咽喉点、市场与国家风险。",
@@ -2635,7 +2635,7 @@
         {
           "repo": "incoai/splash",
           "sourceRank": 6,
-          "stars": 3875,
+          "stars": 3876,
           "periodStars": 686,
           "language": "C++",
           "description": "面向 Apple silicon 的本地推理引擎，围绕模型构建。",
@@ -2644,7 +2644,7 @@
         {
           "repo": "MiniMax-AI/minimax-code",
           "sourceRank": 14,
-          "stars": 3063,
+          "stars": 3066,
           "periodStars": 569,
           "language": "TypeScript",
           "description": "MiniMax Code：在成本与注意力约束下交付智能",
@@ -2680,7 +2680,7 @@
         {
           "repo": "BytePioneer-AI/codex-host",
           "sourceRank": 8,
-          "stars": 3986,
+          "stars": 3987,
           "periodStars": 252,
           "language": "TypeScript",
           "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
@@ -2716,7 +2716,7 @@
         {
           "repo": "Armur-Ai/Pentest-Swarm-AI",
           "sourceRank": 9,
-          "stars": 3501,
+          "stars": 3502,
           "periodStars": 122,
           "language": "Go",
           "description": "开源自主 AI 渗透测试工具（开源版 XBOW 替代）。由侦察、利用与报告 Agent 组成的集群测试 Web 应用及 REST/GraphQL API，用非 LLM 验证预言机核查发现，支持 Claude、Gemini、OpenAI 兼容或本地 Ollama 模型。Go 编写，AGPL-3.0，alpha 阶段。",
@@ -2799,12 +2799,12 @@
     "month": {
       "period": "monthly",
       "sourceUrl": "https://github.com/trending?since=monthly",
-      "fetchedAt": "2026-12-11T03:47:32Z",
+      "fetchedAt": "2026-12-11T03:53:09Z",
       "items": [
         {
           "repo": "BaaRai/ARTEX",
           "sourceRank": 1,
-          "stars": 36828,
+          "stars": 36840,
           "periodStars": 34521,
           "language": "Go",
           "description": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
@@ -2831,7 +2831,7 @@
         {
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "sourceRank": 10,
-          "stars": 162253,
+          "stars": 162254,
           "periodStars": 15005,
           "language": "Python",
           "description": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。",
@@ -2840,7 +2840,7 @@
         {
           "repo": "tashfeenahmed/freellmapi",
           "sourceRank": 16,
-          "stars": 64330,
+          "stars": 64329,
           "periodStars": 14547,
           "language": "TypeScript",
           "description": "每月 74 亿 token 的免费通道：聚合 34 家免费 LLM 供应商、635 个免费模型端点，统一到单个 /v1 接口，支持智能路由与自动故障转移，仅供个人试验。",
@@ -2849,7 +2849,7 @@
         {
           "repo": "lemomo-ai/lemo-opuscar",
           "sourceRank": 1,
-          "stars": 28021,
+          "stars": 28022,
           "periodStars": 13554,
           "language": "JavaScript",
           "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
@@ -2894,7 +2894,7 @@
         {
           "repo": "NVIDIA/auto-ontology",
           "sourceRank": 14,
-          "stars": 19891,
+          "stars": 19892,
           "periodStars": 8599,
           "language": "Python",
           "description": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层，可实现确定性查询生成、更好的上下文检索，并为 LLM 和代理工作流提供更可解释的 AI。",
@@ -2903,7 +2903,7 @@
         {
           "repo": "magnitudedev/magnitude",
           "sourceRank": 5,
-          "stars": 16675,
+          "stars": 16683,
           "periodStars": 8209,
           "language": "Rust",
           "description": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
@@ -2912,7 +2912,7 @@
         {
           "repo": "Vincentwei1021/video-shotcraft",
           "sourceRank": 19,
-          "stars": 26365,
+          "stars": 26366,
           "periodStars": 7991,
           "language": "TypeScript",
           "description": "面向 Claude Code 与 Codex 的 AI 视频技能：用 Remotion 制作可编辑的电影级产品宣传片，含 124 张镜头配方卡、150 个动效预览、节拍同步、声音设计、Motion Workbench 及剪映导出。",
@@ -2921,7 +2921,7 @@
         {
           "repo": "AgriciDaniel/claude-seo",
           "sourceRank": 19,
-          "stars": 35392,
+          "stars": 35393,
           "periodStars": 7660,
           "language": "Python",
           "description": "Claude Code 的通用 SEO 技能，含 29 个子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告。",
@@ -2948,7 +2948,7 @@
         {
           "repo": "ggml-org/llama.cpp",
           "sourceRank": 1,
-          "stars": 138669,
+          "stars": 138670,
           "periodStars": 6088,
           "language": "C++",
           "description": "用 C/C++ 实现的大模型推理引擎。",
@@ -2957,7 +2957,7 @@
         {
           "repo": "citrolabs/ego-lite",
           "sourceRank": 7,
-          "stars": 27327,
+          "stars": 27328,
           "periodStars": 4961,
           "language": "JavaScript",
           "description": "面向 AI 智能体的最快浏览器自动化工具，可与 Codex 或 Claude Code 等 AI 智能体共享已登录的浏览器状态，且不干扰用户。零成本、零配置。",
@@ -2975,7 +2975,7 @@
         {
           "repo": "multica-ai/multica",
           "sourceRank": 6,
-          "stars": 60063,
+          "stars": 60064,
           "periodStars": 4699,
           "language": "Go",
           "description": "让人类与 AI 智能体作为一个团队协作——开源且可自托管。",
@@ -2993,7 +2993,7 @@
         {
           "repo": "vercel-labs/skills",
           "sourceRank": 15,
-          "stars": 43154,
+          "stars": 43156,
           "periodStars": 4394,
           "language": "TypeScript",
           "description": "开放的智能体技能工具 - npx skills",
@@ -3002,7 +3002,7 @@
         {
           "repo": "arjun988/blender-skills",
           "sourceRank": 4,
-          "stars": 6706,
+          "stars": 6708,
           "periodStars": 4221,
           "language": "TypeScript",
           "description": "面向 Cursor、Claude Code、Kiro 与 Codex 的 94 项专业 Blender 技能 -> MCP 驱动的从 blockout 到引擎导出的生产管线。",
@@ -3020,7 +3020,7 @@
         {
           "repo": "QwenLM/qwen-code",
           "sourceRank": 17,
-          "stars": 31280,
+          "stars": 31281,
           "periodStars": 2243,
           "language": "TypeScript",
           "description": "一个运行在终端中的开源 AI 编码代理。",
@@ -3038,7 +3038,7 @@
         {
           "repo": "jundot/omlx",
           "sourceRank": 17,
-          "stars": 25398,
+          "stars": 25397,
           "periodStars": 1928,
           "language": "Python",
           "description": "为 Apple Silicon 打造的 LLM 推理服务：连续批处理 + SSD 缓存，可从 macOS 菜单栏管理。",
@@ -3075,7 +3075,7 @@
     }
   },
   "news": {
-    "dataUpdatedAt": "2026-12-11T03:47:32Z",
+    "dataUpdatedAt": "2026-12-11T03:53:09Z",
     "items": [
       {
         "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
