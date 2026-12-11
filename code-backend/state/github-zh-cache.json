@@ -4,11 +4,6 @@
     "source": "deepseek-flash",
     "at": "2026-10-14T15:50:52Z"
   },
-  "citrolabs/ego-lite": {
-    "text": "面向 AI 智能体的最快浏览器自动化工具，可与 Codex 或 Claude Code 等 AI 智能体共享已登录的浏览器状态，且不干扰用户。零成本、零配置。",
-    "source": "deepseek-flash",
-    "at": "2026-10-25T14:57:55Z"
-  },
   "multica-ai/multica": {
     "text": "让人类与 AI 智能体作为一个团队协作——开源且可自托管。",
     "source": "deepseek-flash",
@@ -31,11 +26,6 @@
   },
   "opensandbox-group/OpenSandbox": {
     "text": "面向 AI 代理的安全、快速、可扩展沙箱运行时。",
-    "source": "deepseek-flash",
-    "at": "2026-11-12T11:24:53Z"
-  },
-  "CopilotKit/OpenBot": {
-    "text": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前决定、执行后记录。可接入任意 AG-UI 代理。",
     "source": "deepseek-flash",
     "at": "2026-11-12T11:24:53Z"
   },
@@ -144,11 +134,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
-  "kestra-io/kestra": {
-    "text": "随处编排一切。面向数据、基础设施、业务流程与 AI Agent 工作流的开源控制平面。声明式 YAML、事件驱动、支持任意语言、Git 版本化，可扩展至数百万次执行。",
-    "source": "deepseek-flash",
-    "at": "2026-12-07T13:41:14Z"
-  },
   "croffasia/itsaplan": {
     "text": "开源、自托管的 Linear 与 Plane 替代方案，支持团队与 AI 代理协作进行项目管理和问题跟踪，共同规划并交付产品。",
     "source": "deepseek-flash",
@@ -171,11 +156,6 @@
   },
   "koala73/worldmonitor": {
     "text": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——实时地缘政治、冲突、航运咽喉点、市场与国家风险。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
-  },
-  "MiniMax-AI/minimax-code": {
-    "text": "MiniMax Code：在成本与注意力约束下交付智能",
     "source": "deepseek-flash",
     "at": "2026-12-11T03:47:32Z"
   },
@@ -218,5 +198,35 @@
     "text": "面向 Cursor、Claude Code、Kiro 与 Codex 的 94 项专业 Blender 技能 -> MCP 驱动的从 blockout 到引擎导出的生产管线。",
     "source": "deepseek-flash",
     "at": "2026-12-11T03:47:32Z"
+  },
+  "THU-MAIC/OpenMAIC": {
+    "text": "Open Multi-Agent Interactive Classroom — 一键获得沉浸式多智能体学习体验",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T19:44:33Z"
+  },
+  "karpathy/autoresearch": {
+    "text": "AI 智能体在单 GPU nanochat 训练上自动开展研究",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T19:44:33Z"
+  },
+  "tianma-if/edgeever": {
+    "text": "AI 原生笔记应用，Evernote/Obsidian 替代品。全平台即时同步，富笔记（表格、思维导图、图表、海报），网页剪藏与 MCP。在 Cloudflare 或 Docker 上完全免费。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T19:44:33Z"
+  },
+  "Osmantic/ODS": {
+    "text": "在自有硬件上运行本地 AI：面向 Linux、Apple Silicon macOS 和 Windows 的模型、聊天、智能体与工作流",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T19:44:33Z"
+  },
+  "lemonade-sdk/lemonade": {
+    "text": "Lemonade 通过直接在用户自己的 GPU 和 NPU 上提供优化后的 LLM，帮助用户发现并运行本地 AI 应用。加入我们的 Discord：https://discord.gg/5xXzkMu8Zk",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T19:44:33Z"
+  },
+  "microsoft/semantic-kernel": {
+    "text": "快速轻松地将前沿 LLM 技术集成到你的应用中",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T19:44:33Z"
   }
 }
