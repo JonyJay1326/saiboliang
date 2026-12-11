@@ -16,13 +16,13 @@ const modelById = new Map(file.models.map((m) => [m.id, m]));
 const DEFAULT = 'intelligence';
 const boards = [
   { key: 'intelligence', label: '综合校场', rows: r.intelligence },
-  { key: 'coding', label: '编程校场', rows: r.coding },
+  { key: 'coding', label: '工程校场', rows: r.coding },
 ];
 const withModel = (row) => ({ ...row, model: modelById.get(row.modelId) ?? null });
 ---
 <Base
   title="点将台"
-  description="Artificial Analysis 综合与编程两榜，附公开市场参考价。"
+  description="Artificial Analysis 综合与工程两榜，附公开市场参考价。"
   dataUpdatedAt={file.dataUpdatedAt}
 >
   <TigerTally>
@@ -32,10 +32,10 @@ const withModel = (row) => ({ ...row, model: modelById.get(row.modelId) ?? null 
       image="/font-images/sec-jiang.png"
       width={226}
       height={80}
-      lede="AI 模型榜：把各家模型拉上点将台，综合与编程两榜依次点卯——战力看指数，俸禄看报价，谁堪大用一榜见分晓。"
+      lede="AI 模型榜：把各家模型拉上点将台，综合与工程两榜依次点卯——战力看指数，俸禄看报价，谁堪大用一榜见分晓。"
     >
       <p class="page-intro__note">
-        俸禄单位为 USD / 百万 Token；报价为 Artificial Analysis 公开市场参考价，不代表原厂或全网最低价。
+        工程校场取 Artificial Analysis Engineering Index（含 Agentic Coding 等工程能力评测）；俸禄单位为 USD / 百万 Token，报价为公开市场参考价。
       </p>
     </PageIntro>
   </TigerTally>

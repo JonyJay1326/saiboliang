@@ -33,7 +33,7 @@
         "group": "domestic",
         "tagline": "5 小时与每周双周期积分，支持 6 款编程工具",
         "highlights": [
-          "GLM-5.3 与 GLM-5.3-Flash 全档可用",
+          "GLM-5.4 / GLM-5.3 与 Flash 全档可用",
           "5 小时与每周双周期积分",
           "非高峰时段积分 5 折",
           "支持 ZCode / Claude Code 等 20+ 编程工具"
@@ -92,6 +92,7 @@
           }
         ],
         "models": [
+          "GLM-5.4",
           "GLM-5.3",
           "GLM-5.3-Flash"
         ],

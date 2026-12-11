@@ -69,11 +69,6 @@
     "source": "deepseek-flash",
     "at": "2026-11-19T01:14:48Z"
   },
-  "openvinotoolkit/openvino": {
-    "text": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T11:48:39Z"
-  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "text": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。",
     "source": "deepseek-flash",
@@ -89,43 +84,13 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T04:27:21Z"
   },
-  "WhiteTowerAI/ohmygame": {
-    "text": "用 AI 制作游戏的开源工作室，属于你自己的单人游戏工作室，在一个应用内提供用 AI 做游戏所需的一切，含游戏画布，自带密钥。",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "magnitudedev/magnitude": {
     "text": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "zzet/gortex": {
-    "text": "面向 AI 代理和 IDE 的高性能代码智能引擎，支持 257 种语言、多仓库，基于图，可通过 CLI、MCP Server 和 API 访问。作为 AI 编码代理的队友，仅暴露所需信息，令牌用量最多降低 50 倍。100% 本地。Discord：https://discord.gg/39MFHu3J5d",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
-  "HandsOnLLM/Hands-On-Large-Language-Models": {
-    "text": "O'Reilly 图书《Hands-On Large Language Models》的官方代码仓库",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
-  "netdata/netdata": {
-    "text": "全栈可观测性 · 指标 · 日志 · 追踪 · 流 · 拓扑 · 基础设施 · APM · NPM · DBM · RUM · 合成监测 · 云 · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ 集成",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "chiphuyen/aie-book": {
     "text": "[WIP] 面向 AI 工程师的资源，也包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
-  "alibaba/spring-ai-alibaba": {
-    "text": "面向 Java 开发者的代理式 AI 框架",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
-  "microsoft/semantic-kernel": {
-    "text": "快速轻松地将前沿 LLM 技术集成到你的应用中",
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
@@ -141,11 +106,6 @@
   },
   "zarazhangrui/frontend-slides": {
     "text": "使用编码代理的前端技能在 Web 上创建精美幻灯片",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
-  "orailnoor/cross-platform-llm-client": {
-    "text": "统一的跨平台 AI 客户端，支持在标准云 API 与设备端离线运行自定义及无审查语言模型之间无缝切换。",
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
@@ -179,11 +139,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
-  "The-Art-of-Hacking/h4cker": {
-    "text": "本仓库由 Omar Santos（@santosomar）维护，收录数千项资源，涉及道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。另见：https://hackertraining.org",
-    "source": "deepseek-flash",
-    "at": "2026-12-07T13:41:14Z"
-  },
   "Armur-Ai/Pentest-Swarm-AI": {
     "text": "开源自主 AI 渗透测试工具（开源版 XBOW 替代）。由侦察、利用与报告 Agent 组成的集群测试 Web 应用及 REST/GraphQL API，用非 LLM 验证预言机核查发现，支持 Claude、Gemini、OpenAI 兼容或本地 Ollama 模型。Go 编写，AGPL-3.0，alpha 阶段。",
     "source": "deepseek-flash",
@@ -194,23 +149,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
-  "ChromeDevTools/chrome-devtools-mcp": {
-    "text": "面向编码代理的 Chrome DevTools",
-    "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
-  },
   "croffasia/itsaplan": {
     "text": "开源、自托管的 Linear 与 Plane 替代方案，支持团队与 AI 代理协作进行项目管理和问题跟踪，共同规划并交付产品。",
-    "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
-  },
-  "trymirai/uzu": {
-    "text": "高性能 AI 模型推理引擎",
-    "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
-  },
-  "mml-book/mml-book.github.io": {
-    "text": "《Mathematics For Machine Learning》一书的配套网页",
     "source": "deepseek-flash",
     "at": "2026-12-08T14:35:01Z"
   },
@@ -224,14 +164,59 @@
     "source": "deepseek-flash",
     "at": "2026-12-08T14:35:01Z"
   },
-  "ConardLi/garden-skills": {
-    "text": "ConardLi 的开源技能合集，涵盖网页设计、知识检索、图像生成等。",
+  "ruvnet/ruflo": {
+    "text": "🌊 原始智能体框架。部署智能多玩家集群，协调自主工作流，构建对话式 AI 系统。具备自适应记忆、自学习智能、联邦、向量 RAG 集成，原生支持 Claude Code / Codex / Hermes 等",
     "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
+    "at": "2026-12-11T03:47:32Z"
   },
-  "ggml-org/ggml": {
-    "text": "面向机器学习的张量库",
+  "koala73/worldmonitor": {
+    "text": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——实时地缘政治、冲突、航运咽喉点、市场与国家风险。",
     "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "MiniMax-AI/minimax-code": {
+    "text": "MiniMax Code：在成本与注意力约束下交付智能",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "microsoft/agent-framework": {
+    "text": "用于构建、编排和部署 AI 智能体及多智能体工作流的框架，支持 Python 和 .NET。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "turboderp-org/exllamav3": {
+    "text": "优化的量化与推理库，用于在现代消费级 GPU 上本地运行 LLM",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "conductor-oss/conductor": {
+    "text": "持久化工作流与智能体编排。面向工作流、微服务和 AI 智能体的开源持久执行。创建于 Netflix。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "ghorbelhamdi/buddy-android": {
+    "text": "悬浮气泡中的 Android AI 助手：Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 替你操作手机——读屏、点击、输入。使用自己的套餐，开源，无需 root、adb 或电脑。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "facebookresearch/sam2": {
+    "text": "该仓库提供运行 Meta Segment Anything Model 2（SAM 2）推理的代码、预训练模型检查点下载链接及使用示例笔记本。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "evidentlyai/evidently": {
+    "text": "Evidently 是开源 ML 与 LLM 可观测性框架。评估、测试并监控任何 AI 系统或数据管道。从表格数据到生成式 AI。100+ 指标。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "BaaRai/ARTEX": {
+    "text": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
+  },
+  "arjun988/blender-skills": {
+    "text": "面向 Cursor、Claude Code、Kiro 与 Codex 的 94 项专业 Blender 技能 -> MCP 驱动的从 blockout 到引擎导出的生产管线。",
+    "source": "deepseek-flash",
+    "at": "2026-12-11T03:47:32Z"
   }
 }

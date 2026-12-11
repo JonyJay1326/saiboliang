@@ -1,10 +1,10 @@
 {
-  "dataUpdatedAt": "2026-12-08T14:35:01Z",
+  "dataUpdatedAt": "2026-12-11T03:51:45Z",
   "rankings": {
     "source": "artificial-analysis",
     "sourceUrl": "https://artificialanalysis.ai/",
     "indexVersion": "5",
-    "updatedAt": "2026-12-08T14:35:01Z",
+    "updatedAt": "2026-12-11T03:51:45Z",
     "intelligence": [
       {
         "modelId": "claude-fable-5-2",
@@ -17,7 +17,7 @@
         "rank": 2
       },
       {
-        "modelId": "gpt-6-2-astra-xhigh",
+        "modelId": "gpt-6-2-astra",
         "score": 62,
         "rank": 3
       },
@@ -112,52 +112,203 @@
         "rank": 21
       },
       {
+        "modelId": "muse-ember-1-1",
+        "score": 41,
+        "rank": 22
+      },
+      {
         "modelId": "step-5",
         "score": 40,
-        "rank": 22
+        "rank": 23
       },
       {
         "modelId": "amazon-ergo",
         "score": 38,
-        "rank": 23
+        "rank": 24
       },
       {
         "modelId": "claude-haiku-5-5",
         "score": 37,
-        "rank": 24
+        "rank": 25
       },
       {
         "modelId": "muse-spark-1-3",
         "score": 37,
-        "rank": 25
+        "rank": 26
       },
       {
         "modelId": "muse-ember",
         "score": 36,
-        "rank": 26
+        "rank": 27
       },
       {
         "modelId": "grok-4-7-high",
         "score": 35,
-        "rank": 27
+        "rank": 28
       },
       {
         "modelId": "tencent-hy4",
         "score": 35,
-        "rank": 28
+        "rank": 29
       },
       {
         "modelId": "qwen3-8-max",
         "score": 34,
-        "rank": 29
-      },
-      {
-        "modelId": "ling-3-2-flash",
-        "score": 33,
         "rank": 30
       }
     ],
-    "coding": []
+    "coding": [
+      {
+        "modelId": "claude-fable-5-2",
+        "score": 73,
+        "rank": 1
+      },
+      {
+        "modelId": "gemini-4-neon",
+        "score": 67,
+        "rank": 2
+      },
+      {
+        "modelId": "gpt-6-2-astra",
+        "score": 67,
+        "rank": 3
+      },
+      {
+        "modelId": "claude-opus-5-5",
+        "score": 65,
+        "rank": 4
+      },
+      {
+        "modelId": "gemini-4-carbon",
+        "score": 65,
+        "rank": 5
+      },
+      {
+        "modelId": "gpt-6-astra",
+        "score": 62,
+        "rank": 6
+      },
+      {
+        "modelId": "gpt-6-2-sol",
+        "score": 61,
+        "rank": 7
+      },
+      {
+        "modelId": "gemini-4-hydrogen",
+        "score": 60,
+        "rank": 8
+      },
+      {
+        "modelId": "claude-sonnet-5-5",
+        "score": 59,
+        "rank": 9
+      },
+      {
+        "modelId": "gpt-6-1-sol",
+        "score": 59,
+        "rank": 10
+      },
+      {
+        "modelId": "claude-fable-5-1-xhigh",
+        "score": 57,
+        "rank": 11
+      },
+      {
+        "modelId": "gemini-4-argon",
+        "score": 57,
+        "rank": 12
+      },
+      {
+        "modelId": "gpt-6-1-terra",
+        "score": 55,
+        "rank": 13
+      },
+      {
+        "modelId": "muse-wonder-full",
+        "score": 55,
+        "rank": 14
+      },
+      {
+        "modelId": "claude-opus-5",
+        "score": 51,
+        "rank": 15
+      },
+      {
+        "modelId": "kimi-k3-1-pro",
+        "score": 51,
+        "rank": 16
+      },
+      {
+        "modelId": "minimax-m4",
+        "score": 51,
+        "rank": 17
+      },
+      {
+        "modelId": "muse-wonder",
+        "score": 50,
+        "rank": 18
+      },
+      {
+        "modelId": "qwen4-max",
+        "score": 50,
+        "rank": 19
+      },
+      {
+        "modelId": "gpt-6-sol",
+        "score": 49,
+        "rank": 20
+      },
+      {
+        "modelId": "glm-5-4",
+        "score": 48,
+        "rank": 21
+      },
+      {
+        "modelId": "step-5",
+        "score": 48,
+        "rank": 22
+      },
+      {
+        "modelId": "muse-ember-1-1",
+        "score": 46,
+        "rank": 23
+      },
+      {
+        "modelId": "muse-spark-1-3",
+        "score": 44,
+        "rank": 24
+      },
+      {
+        "modelId": "amazon-ergo",
+        "score": 43,
+        "rank": 25
+      },
+      {
+        "modelId": "claude-haiku-5-5",
+        "score": 43,
+        "rank": 26
+      },
+      {
+        "modelId": "grok-4-7-high",
+        "score": 42,
+        "rank": 27
+      },
+      {
+        "modelId": "muse-ember",
+        "score": 42,
+        "rank": 28
+      },
+      {
+        "modelId": "tencent-hy4",
+        "score": 41,
+        "rank": 29
+      },
+      {
+        "modelId": "gemini-3-8-flash",
+        "score": 39,
+        "rank": 30
+      }
+    ]
   },
   "models": [
     {
@@ -170,7 +321,7 @@
       "outputCost": 3.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/amazon-ergo",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "claude-fable-5-1-xhigh",
@@ -182,7 +333,7 @@
       "outputCost": 50.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1-xhigh",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "claude-fable-5-2",
@@ -194,7 +345,7 @@
       "outputCost": 40.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "claude-haiku-5-5",
@@ -206,7 +357,7 @@
       "outputCost": 0.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "claude-opus-5",
@@ -218,7 +369,7 @@
       "outputCost": 25.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "claude-opus-5-5",
@@ -230,7 +381,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "claude-sonnet-5-5",
@@ -242,7 +393,19 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "vendor": "Google",
+      "aaId": "8a999846-4c1d-4ce7-a8b7-1310a7166fd7",
+      "releasedAt": "2026-09-02",
+      "inputCost": 0.75,
+      "outputCost": 3.75,
+      "priceSource": "artificial-analysis",
+      "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash",
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gemini-4-argon",
@@ -254,7 +417,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gemini-4-carbon",
@@ -266,7 +429,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gemini-4-hydrogen",
@@ -278,7 +441,7 @@
       "outputCost": 7.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gemini-4-neon",
@@ -290,7 +453,7 @@
       "outputCost": 15.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "glm-5-4",
@@ -302,7 +465,7 @@
       "outputCost": 4.4,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gpt-6-1-sol",
@@ -314,7 +477,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gpt-6-1-terra",
@@ -326,19 +489,19 @@
       "outputCost": 5.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
-      "id": "gpt-6-2-astra-xhigh",
+      "id": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
       "vendor": "OpenAI",
-      "aaId": "592572d5-f789-4106-abbc-fadf2206d10b",
+      "aaId": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
       "releasedAt": "2026-11-17",
       "inputCost": 8.0,
       "outputCost": 40.0,
       "priceSource": "artificial-analysis",
-      "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gpt-6-2-sol",
@@ -350,7 +513,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gpt-6-astra",
@@ -362,7 +525,7 @@
       "outputCost": 50.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "gpt-6-sol",
@@ -374,7 +537,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "grok-4-7-high",
@@ -386,7 +549,7 @@
       "outputCost": 6.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/grok-4-7-high",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "kimi-k3-1-pro",
@@ -398,19 +561,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
-    },
-    {
-      "id": "ling-3-2-flash",
-      "name": "Ling 3.2 Flash",
-      "vendor": "InclusionAI",
-      "aaId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-      "releasedAt": "2026-12-05",
-      "inputCost": 0.075,
-      "outputCost": 0.22,
-      "priceSource": "artificial-analysis",
-      "priceSourceUrl": "https://artificialanalysis.ai/models/ling-3-2-flash",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "minimax-m4",
@@ -422,7 +573,7 @@
       "outputCost": 3.1,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "muse-ember",
@@ -434,7 +585,19 @@
       "outputCost": 0.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/muse-ember",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+    },
+    {
+      "id": "muse-ember-1-1",
+      "name": "Muse Ember 1.1",
+      "vendor": "Meta",
+      "aaId": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+      "releasedAt": "2026-12-08",
+      "inputCost": 0.07,
+      "outputCost": 0.35,
+      "priceSource": "artificial-analysis",
+      "priceSourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "muse-spark-1-3",
@@ -446,7 +609,7 @@
       "outputCost": 4.25,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "muse-wonder",
@@ -458,7 +621,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "muse-wonder-full",
@@ -482,7 +645,7 @@
       "outputCost": 6.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "qwen4-max",
@@ -494,7 +657,7 @@
       "outputCost": 4.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "step-5",
@@ -506,7 +669,7 @@
       "outputCost": 2.7,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/step-5",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     },
     {
       "id": "tencent-hy4",
@@ -518,7 +681,7 @@
       "outputCost": 2.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/tencent-hy4",
-      "priceUpdatedAt": "2026-12-08T14:35:01Z"
+      "priceUpdatedAt": "2026-12-11T03:51:45Z"
     }
   ],
   "plans": [
@@ -798,7 +961,7 @@
       "group": "domestic",
       "tagline": "5 小时与每周双周期积分，支持 6 款编程工具",
       "highlights": [
-        "GLM-5.3 与 GLM-5.3-Flash 全档可用",
+        "GLM-5.4 / GLM-5.3 与 Flash 全档可用",
         "5 小时与每周双周期积分",
         "非高峰时段积分 5 折",
         "支持 ZCode / Claude Code 等 20+ 编程工具"
@@ -857,6 +1020,7 @@
         }
       ],
       "models": [
+        "GLM-5.4",
         "GLM-5.3",
         "GLM-5.3-Flash"
       ],
@@ -1000,14 +1164,14 @@
       "vendor": "Anthropic",
       "product": "Claude 会员",
       "group": "overseas",
-      "tagline": "Claude Code 与 Claude Science 自 Pro 起包含",
+      "tagline": "Claude Code 与 Claude Science 自 Pro 起包含，新增 Ultra 档",
       "highlights": [
         "Pro 起含 Claude Code",
-        "Max 提供 5× 或 20× 用量",
+        "Max $100（5× + $100 API）/ Ultra $200（10× + $200 API）",
         "含 Claude in Chrome / M365",
-        "含 Claude Science 与 Claude Design"
+        "含 Claude Science 与 Claude Duet"
       ],
-      "quotaBasis": "Free 基础额度；Max 为 Pro 的 5× 或 20×",
+      "quotaBasis": "Free 基础额度；Max 5× / Ultra 10× Pro 用量",
       "supportedTools": [
         "Claude Code",
         "Claude in Chrome",
@@ -1022,9 +1186,9 @@
           "offerType": "standard",
           "note": null,
           "features": [
-            "网页、桌面与移动端基础额度",
+            "网页、桌面与移动端基础额度（5 小时与每周限额）",
             "可联网搜索、创建文件与运行代码",
-            "跨对话记忆与连接应用"
+            "跨对话记忆与连接应用 · Claude Design / Slides / Docs"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
         },
@@ -1036,9 +1200,9 @@
           "offerType": "standard",
           "note": "年付 $17/月（$200 一次付清）",
           "features": [
-            "含 Claude Code 与 Claude Science",
-            "Claude Design / Slides / Docs",
-            "更多用量与更多模型",
+            "含 Claude Code、Claude Duet 与 Claude Science",
+            "含 Claude Data（Sheets / Whiteboards beta）与 Projects",
+            "更多用量与更多模型（含按额度使用的 Fable）",
             "含 Claude in Chrome 与 Microsoft 365"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
@@ -1049,27 +1213,42 @@
           "currency": "USD",
           "period": "month",
           "offerType": "standard",
-          "note": "5× 与 20× 两档，起步 $100/月",
+          "note": null,
           "features": [
             "Pro 全部能力",
-            "5× 或 20× Pro 用量",
-            "更高输出上限",
-            "新功能抢先体验与高峰优先"
+            "5× Pro 用量（每 5 小时与每周）",
+            "含 Fable（最高占周限额一半）",
+            "每月附赠 $100 Claude Platform API 额度"
+          ],
+          "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+        },
+        {
+          "name": "Ultra",
+          "price": 200.0,
+          "currency": "USD",
+          "period": "month",
+          "offerType": "standard",
+          "note": null,
+          "features": [
+            "Max 全部能力",
+            "已验证账号取消 5 小时窗口限制",
+            "10× Pro 每周用量",
+            "每月附赠 $200 Claude Platform API 额度"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
         }
       ],
       "models": [
-        "Fable 5.1",
-        "Fable 5",
-        "Opus 5",
-        "Sonnet 5",
+        "Fable 5.2",
+        "Opus 5.5",
+        "Sonnet 5.5",
+        "Haiku 5.5",
         "Haiku 4.5"
       ],
       "status": "available",
       "source": "official",
       "sourceUrl": "https://claude.com/pricing",
-      "updatedAt": "2026-10-08",
+      "updatedAt": "2026-12-11",
       "checkMethod": "auto"
     },
     {
@@ -1273,38 +1452,43 @@
       ],
       "models": [
         "Claude Haiku 4.5",
-        "Claude Opus 4.7",
+        "Claude Haiku 5.5",
         "Claude Opus 4.8",
-        "Claude Opus 4.8 (fast mode) (preview)",
-        "Claude Opus 5",
+        "Claude Opus 5.5",
         "Claude Fable 5",
         "Claude Fable 5.1",
+        "Claude Fable 5.2",
         "Claude Sonnet 4.6",
-        "Claude Sonnet 5",
-        "Gemini 3.5 Flash",
-        "Gemini 3.6 Flash",
-        "Gemini 3.7 Flash",
+        "Claude Sonnet",
+        "Claude Sonnet 5.5",
         "Gemini 3.8 Flash",
-        "GPT-5 mini",
+        "Gemini 4 Argon",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Neon",
         "GPT-5.3-Codex",
-        "GPT-5.4",
-        "GPT-5.4 mini",
         "GPT-5.4 nano",
-        "GPT-5.5",
         "GPT-5.6 Luna",
         "GPT-5.6 Sol",
-        "GPT-5.6 Terra",
         "GPT-6 Astra",
+        "GPT-6 Luna",
+        "GPT-6 Sol",
+        "GPT-6.1 Sol",
+        "GPT-6.1 Terra",
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
         "Grok 4.5",
         "Grok 4.6",
-        "Kimi K2.7 Code",
+        "Grok 4.7",
         "Kimi K3",
-        "MAI-Code-1.1-Flash"
+        "MAI-Code-1.1-Flash",
+        "MAI Code",
+        "MAI Code 2 Flash"
       ],
       "status": "available",
       "source": "official",
       "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans",
-      "updatedAt": "2026-09-29",
+      "updatedAt": "2026-12-11",
       "checkMethod": "auto"
     },
     {
@@ -1862,19 +2046,24 @@
     },
     {
       "id": "opencode-go-plan",
+      "rank": 1,
+      "rankBasis": "$10 换 $60 等值额度、18 款开源模型可自带 key",
       "vendor": "OpenCode",
       "product": "OpenCode Go",
       "group": "overseas",
-      "tagline": "每月 $10，可搭配任意编程 Agent 使用",
+      "tagline": "每月 $10 起，提供 Go 与 Go Plus 两档开放权重模型订阅",
       "highlights": [
-        "单档 $10/月",
-        "官方页列出 28 个模型",
-        "额度按模型分配",
-        "可充值、随时取消"
+        "Go $10/月、Go Plus $40/月",
+        "官方页列出 30 个模型",
+        "支持 OpenCode / Claude Code / Codex / Pi",
+        "可充值额度、随时取消"
       ],
-      "quotaBasis": "按模型分配：每 5 小时 110–45,300 次请求",
+      "quotaBasis": "Go 每 5h 98–60,700 次 · Go Plus 为 2–4 倍",
       "supportedTools": [
-        "OpenCode"
+        "OpenCode",
+        "Claude Code",
+        "Codex",
+        "Pi"
       ],
       "tiers": [
         {
@@ -1885,33 +2074,48 @@
           "offerType": "standard",
           "note": null,
           "features": [
-            "按模型分配额度：每 5 小时 110–45,300 次请求",
-            "官方页列出 28 个模型",
-            "DeepSeek V4.1 Flash 限时 4 倍用量",
-            "可充值、随时取消"
+            "按模型分配额度：每 5 小时约 98–60,700 次请求",
+            "官方页列出 30 个开放权重模型",
+            "支持 OpenCode、Claude Code、Codex 和 Pi",
+            "可充值额度、随时取消"
+          ],
+          "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+        },
+        {
+          "name": "Go Plus",
+          "price": 40.0,
+          "currency": "USD",
+          "period": "month",
+          "offerType": "standard",
+          "note": null,
+          "features": [
+            "包含 Go 全部内容",
+            "更高额度（Go 的 2–4 倍），更少中断",
+            "每 5 小时约 392–121,000 次请求",
+            "为规模更大、要求更高的项目打造"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
         }
       ],
       "models": [
         "Kimi K3",
-        "Kimi K2.7 Code",
-        "GPT 5.6 Luna",
-        "MiniMax M3",
-        "Qwen3.7 Plus",
-        "GLM-5.3-Flash",
-        "DeepSeek V4 Flash",
-        "DeepSeek V4.1 Flash",
-        "MiMo-V2.5",
-        "Muse Spark 1.3 Contributor"
+        "Gemini 4 Argon",
+        "Qwen3.8 Max",
+        "Grok 4.7",
+        "GLM-5.4",
+        "Qwen4 Max",
+        "Kimi K3.1 Pro",
+        "MiniMax M4",
+        "DeepSeek V4 Pro",
+        "Step 5",
+        "GPT-5.6 Luna",
+        "GLM-5.3"
       ],
       "status": "available",
       "source": "official",
-      "sourceUrl": "https://opencode.ai/zh/go",
-      "updatedAt": "2026-09-18",
-      "checkMethod": "auto",
-      "rank": 1,
-      "rankBasis": "$10 换 $60 等值额度、18 款开源模型可自带 key"
+      "sourceUrl": "https://opencode.ai/zh/console/go?ref=ZN5F79V4GE",
+      "updatedAt": "2026-12-11",
+      "checkMethod": "auto"
     },
     {
       "id": "qoder-coding-plan",
@@ -2562,7 +2766,7 @@
       "status": "available",
       "source": "official",
       "sourceUrl": "https://www.xfyun.cn/doc/spark/CodingPlan.html",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-11",
       "checkMethod": "auto"
     },
     {
@@ -2657,6 +2861,6 @@
       "checkMethod": "manual"
     }
   ],
-  "version": "2026-12-08T14:35:01Z",
-  "generatedAt": "2026-12-08T14:35:01Z"
+  "version": "2026-12-11T03:51:45Z",
+  "generatedAt": "2026-12-11T03:51:45Z"
 }

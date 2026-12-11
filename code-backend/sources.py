@@ -510,7 +510,7 @@ def collect_aa(client,key):
             text(row.get('name')); text(row.get('slug')); text(row.get('model_creator',{}).get('name'))
             if row.get('release_date') is not None:
                 day(row['release_date'])
-            for board in ('intelligence','coding'):
+            for board in ('intelligence','engineering'):
                 field='artificial_analysis_'+board+'_index'
                 require(field in row['evaluations'] and (row['evaluations'][field] is None or finite(row['evaluations'][field])),'AA missing/invalid index')
         rows.extend(part)
@@ -519,9 +519,10 @@ def collect_aa(client,key):
         page+=1
 
 
-INTERNAL_EVALUATIONS=('intelligence','coding')
+INTERNAL_EVALUATIONS=('intelligence','engineering')
 INTELLIGENCE_INDEX='artificial_analysis_intelligence_index'
-CODING_INDEX='artificial_analysis_coding_index'
+# AA v5 官方下线了 artificial_analysis_coding_index，副榜改取 Engineering Index（2026-12-11 用户拍板）。
+CODING_INDEX='artificial_analysis_engineering_index'
 REASONING_PARTS={'reasoning','non-reasoning','adaptive reasoning','reasoning effort',
                  'max effort','high effort','medium effort','low effort','xhigh effort',
                  'default fallback','high','medium','low','xhigh','max','minimal',
@@ -1556,7 +1557,7 @@ def parse_ernie_blog(raw,source):
     result=[]; seen=set()
     for card in tree.find(lambda n:n.tag=='a' and 'article-link' in (n.attrs.get('class') or '')):
         href=card.attrs.get('href') or ''
-        if not (href.startswith('/release/') or href.startswith('/research/posts/')):
+        if not re.match(r'^/(?:zh/)?(?:release|research/posts)/',href):
             continue
         titles=card.find(lambda n:n.tag in ('h2','h3','h4'))
         dates=card.find(lambda n:n.tag=='time')
@@ -1728,8 +1729,9 @@ def collect_xai(client,raw,source,now,window_seconds=72*3600):
     """x.ai sitemap for discovery; article page supplies h1 title and datePublished."""
     now_dt=datetime.fromisoformat(now)
     rows=[]; deadline=time.monotonic()+120
-    for loc,last in sitemap_entries(raw,'https://x.ai/news/'):
-        if not re.fullmatch(r'https://x\.ai/news/[\w.-]+',loc) or not recent_entry(last,now_dt,window_seconds):
+    entries=sitemap_entries(raw,('https://x.ai/news/','https://spacexsi.com/news/'))
+    for loc,last in entries:
+        if not re.fullmatch(r'https://(?:x\.ai|spacexsi\.com)/news/[\w.-]+',loc) or not recent_entry(last,now_dt,window_seconds):
             continue
         page,final=client.get(loc,deadline=deadline)
         require(normalize_url(final)==loc,'xAI article redirected unexpectedly')

@@ -264,11 +264,12 @@
     {
       "id": "github-changelog",
       "name": "GitHub",
-      "url": "https://github.blog/changelog/feed/",
+      "url": "https://blog.github.com/changelog/feed/",
       "adapter": "rss",
       "official": true,
       "lang": "en",
       "articleHosts": [
+        "blog.github.com",
         "github.blog"
       ],
       "enabled": true
@@ -283,7 +284,7 @@
       "articleHosts": [
         "github.blog"
       ],
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "nvidia",
@@ -410,7 +411,8 @@
       "articleHosts": [
         "github.com"
       ],
-      "enabled": true
+      "enabled": true,
+      "guard": false
     },
     {
       "id": "commandcode",
@@ -493,9 +495,9 @@
           "id": "main-content"
         }
       },
-      "evidenceHash": "9164798243db85eab1c9597f5fc6072cb18730a01e16e5e05262cf7c7ea15888",
+      "evidenceHash": "edbbfef5856864715190dd8be1e253265adef881f501432c8bc1dc7295effd4a",
       "evidenceText": [
-        "All plans include Copilot CLI and Copilot app.",
+        "All plans include Copilot CLI and the Copilot app.",
         "GitHub AI Credits allowance by plan"
       ],
       "record": {
@@ -562,33 +564,38 @@
         ],
         "models": [
           "Claude Haiku 4.5",
-          "Claude Opus 4.7",
+          "Claude Haiku 5.5",
           "Claude Opus 4.8",
-          "Claude Opus 4.8 (fast mode) (preview)",
-          "Claude Opus 5",
+          "Claude Opus 5.5",
           "Claude Fable 5",
           "Claude Fable 5.1",
+          "Claude Fable 5.2",
           "Claude Sonnet 4.6",
-          "Claude Sonnet 5",
-          "Gemini 3.5 Flash",
-          "Gemini 3.6 Flash",
-          "Gemini 3.7 Flash",
+          "Claude Sonnet",
+          "Claude Sonnet 5.5",
           "Gemini 3.8 Flash",
-          "GPT-5 mini",
+          "Gemini 4 Argon",
+          "Gemini 4 Carbon",
+          "Gemini 4 Hydrogen",
+          "Gemini 4 Neon",
           "GPT-5.3-Codex",
-          "GPT-5.4",
-          "GPT-5.4 mini",
           "GPT-5.4 nano",
-          "GPT-5.5",
           "GPT-5.6 Luna",
           "GPT-5.6 Sol",
-          "GPT-5.6 Terra",
           "GPT-6 Astra",
+          "GPT-6 Luna",
+          "GPT-6 Sol",
+          "GPT-6.1 Sol",
+          "GPT-6.1 Terra",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
           "Grok 4.5",
           "Grok 4.6",
-          "Kimi K2.7 Code",
+          "Grok 4.7",
           "Kimi K3",
-          "MAI-Code-1.1-Flash"
+          "MAI-Code-1.1-Flash",
+          "MAI Code",
+          "MAI Code 2 Flash"
         ],
         "status": "available",
         "source": "official",
@@ -607,10 +614,10 @@
           "id": "content-area"
         }
       },
-      "evidenceHash": "a230804dd381cefca14bb9e625eca99a0e2badc6d4f6d313107bac2aa5574f57",
+      "evidenceHash": "8ad4a3b8c0f444e460a1c5f46540203e14a201188074b0598ce10f566e2e4626",
       "evidenceText": [
         "套餐同时设有每 5 小时和每周额度上限",
-        "Claude Code、Kilo Code、OpenClaw、OpenCode、TRAE、CodeBuddy"
+        "GLM-5.4"
       ],
       "record": {
         "id": "bigmodel-coding-plan",
@@ -621,7 +628,7 @@
         "group": "domestic",
         "tagline": "5 小时与每周双周期积分，支持 6 款编程工具",
         "highlights": [
-          "GLM-5.3 与 GLM-5.3-Flash 全档可用",
+          "GLM-5.4 / GLM-5.3 与 Flash 全档可用",
           "5 小时与每周双周期积分",
           "非高峰时段积分 5 折",
           "支持 ZCode / Claude Code 等 20+ 编程工具"
@@ -680,6 +687,7 @@
           }
         ],
         "models": [
+          "GLM-5.4",
           "GLM-5.3",
           "GLM-5.3-Flash"
         ],
@@ -833,27 +841,43 @@
       "scope": {
         "contains": [
           "订阅 Go",
+          "Go Plus",
           "预估请求数"
         ]
       },
-      "evidenceHash": "5223c7d26e3e31a067f5004db28a028badb07139b973fd92e645e96baf953389",
+      "evidenceHash": "8533e7bfc7d1b74229cc06f3697bf4873fe8bf861603abc8d6ee1eb9f2fcc89f",
       "evidenceText": [
         "预估请求数",
-        "每月使用额度"
+        "Go Plus"
       ],
       "tierRules": [
         {
           "name": "Go",
-          "price": "订阅 Go \\$(\\d+)/月",
+          "price": "Go \\$(\\d+) 每月",
           "currency": "USD",
           "period": "month",
           "offerType": "standard",
           "note": null,
           "features": [
-            "按模型分配额度：每 5 小时 110–45,300 次请求",
-            "官方页列出 28 个模型",
-            "DeepSeek V4.1 Flash 限时 4 倍用量",
-            "可充值、随时取消"
+            "按模型分配额度：每 5 小时约 98–60,700 次请求",
+            "官方页列出 30 个开放权重模型",
+            "支持 OpenCode、Claude Code、Codex 和 Pi",
+            "可充值额度、随时取消"
+          ],
+          "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+        },
+        {
+          "name": "Go Plus",
+          "price": "Go Plus \\$(\\d+) 每月",
+          "currency": "USD",
+          "period": "month",
+          "offerType": "standard",
+          "note": null,
+          "features": [
+            "包含 Go 全部内容",
+            "更高额度（Go 的 2–4 倍），更少中断",
+            "每 5 小时约 392–121,000 次请求",
+            "为规模更大、要求更高的项目打造"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
         }
@@ -865,16 +889,19 @@
         "vendor": "OpenCode",
         "product": "OpenCode Go",
         "group": "overseas",
-        "tagline": "每月 $10，可搭配任意编程 Agent 使用",
+        "tagline": "每月 $10 起，提供 Go 与 Go Plus 两档开放权重模型订阅",
         "highlights": [
-          "单档 $10/月",
-          "官方页列出 28 个模型",
-          "额度按模型分配",
-          "可充值、随时取消"
+          "Go $10/月、Go Plus $40/月",
+          "官方页列出 30 个模型",
+          "支持 OpenCode / Claude Code / Codex / Pi",
+          "可充值额度、随时取消"
         ],
-        "quotaBasis": "按模型分配：每 5 小时 110–45,300 次请求",
+        "quotaBasis": "Go 每 5h 98–60,700 次 · Go Plus 为 2–4 倍",
         "supportedTools": [
-          "OpenCode"
+          "OpenCode",
+          "Claude Code",
+          "Codex",
+          "Pi"
         ],
         "tiers": [
           {
@@ -885,29 +912,46 @@
             "offerType": "standard",
             "note": null,
             "features": [
-              "按模型分配额度：每 5 小时 110–45,300 次请求",
-              "官方页列出 28 个模型",
-              "DeepSeek V4.1 Flash 限时 4 倍用量",
-              "可充值、随时取消"
+              "按模型分配额度：每 5 小时约 98–60,700 次请求",
+              "官方页列出 30 个开放权重模型",
+              "支持 OpenCode、Claude Code、Codex 和 Pi",
+              "可充值额度、随时取消"
+            ],
+            "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+          },
+          {
+            "name": "Go Plus",
+            "price": 40.0,
+            "currency": "USD",
+            "period": "month",
+            "offerType": "standard",
+            "note": null,
+            "features": [
+              "包含 Go 全部内容",
+              "更高额度（Go 的 2–4 倍），更少中断",
+              "每 5 小时约 392–121,000 次请求",
+              "为规模更大、要求更高的项目打造"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
           }
         ],
         "models": [
           "Kimi K3",
-          "Kimi K2.7 Code",
-          "GPT 5.6 Luna",
-          "MiniMax M3",
-          "Qwen3.7 Plus",
-          "GLM-5.3-Flash",
-          "DeepSeek V4 Flash",
-          "DeepSeek V4.1 Flash",
-          "MiMo-V2.5",
-          "Muse Spark 1.3 Contributor"
+          "Gemini 4 Argon",
+          "Qwen3.8 Max",
+          "Grok 4.7",
+          "GLM-5.4",
+          "Qwen4 Max",
+          "Kimi K3.1 Pro",
+          "MiniMax M4",
+          "DeepSeek V4 Pro",
+          "Step 5",
+          "GPT-5.6 Luna",
+          "GLM-5.3"
         ],
         "status": "available",
         "source": "official",
-        "sourceUrl": "https://opencode.ai/zh/go?ref=ZN5F79V4GE",
+        "sourceUrl": "https://opencode.ai/zh/console/go?ref=ZN5F79V4GE",
         "updatedAt": "2026-09-17",
         "checkMethod": "auto"
       }
@@ -920,12 +964,14 @@
         "contains": [
           "Free for everyone",
           "For everyday work",
-          "For people who work with Claude all day"
+          "For all-day work",
+          "For your longest tasks"
         ]
       },
-      "evidenceHash": "259b2ff6a6a8945af79e4dc13fd59532c616cc14794eaf1ac20bfa7b241ba06f",
+      "evidenceHash": "af0d8d7d3a324637a80cce30659ee25d460192276597007d59e023b707b719db",
       "evidenceText": [
-        "Claude Code"
+        "Claude Code",
+        "Ultra"
       ],
       "tierRules": [
         {
@@ -936,9 +982,9 @@
           "offerType": "standard",
           "note": null,
           "features": [
-            "网页、桌面与移动端基础额度",
+            "网页、桌面与移动端基础额度（5 小时与每周限额）",
             "可联网搜索、创建文件与运行代码",
-            "跨对话记忆与连接应用"
+            "跨对话记忆与连接应用 · Claude Design / Slides / Docs"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
         },
@@ -950,25 +996,40 @@
           "offerType": "standard",
           "note": "年付 $17/月（$200 一次付清）",
           "features": [
-            "含 Claude Code 与 Claude Science",
-            "Claude Design / Slides / Docs",
-            "更多用量与更多模型",
+            "含 Claude Code、Claude Duet 与 Claude Science",
+            "含 Claude Data（Sheets / Whiteboards beta）与 Projects",
+            "更多用量与更多模型（含按额度使用的 Fable）",
             "含 Claude in Chrome 与 Microsoft 365"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
         },
         {
           "name": "Max",
-          "price": "For people who work with Claude all day From \\$(\\d+)",
+          "price": "For all-day work \\$(\\d+) Per month",
           "currency": "USD",
           "period": "month",
           "offerType": "standard",
-          "note": "5× 与 20× 两档，起步 $100/月",
+          "note": null,
           "features": [
             "Pro 全部能力",
-            "5× 或 20× Pro 用量",
-            "更高输出上限",
-            "新功能抢先体验与高峰优先"
+            "5× Pro 用量（每 5 小时与每周）",
+            "含 Fable（最高占周限额一半）",
+            "每月附赠 $100 Claude Platform API 额度"
+          ],
+          "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+        },
+        {
+          "name": "Ultra",
+          "price": "For your longest tasks \\$(\\d+) Per month",
+          "currency": "USD",
+          "period": "month",
+          "offerType": "standard",
+          "note": null,
+          "features": [
+            "Max 全部能力",
+            "已验证账号取消 5 小时窗口限制",
+            "10× Pro 每周用量",
+            "每月附赠 $200 Claude Platform API 额度"
           ],
           "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
         }
@@ -980,14 +1041,14 @@
         "vendor": "Anthropic",
         "product": "Claude 会员",
         "group": "overseas",
-        "tagline": "Claude Code 与 Claude Science 自 Pro 起包含",
+        "tagline": "Claude Code 与 Claude Science 自 Pro 起包含，新增 Ultra 档",
         "highlights": [
           "Pro 起含 Claude Code",
-          "Max 提供 5× 或 20× 用量",
+          "Max $100（5× + $100 API）/ Ultra $200（10× + $200 API）",
           "含 Claude in Chrome / M365",
-          "含 Claude Science 与 Claude Design"
+          "含 Claude Science 与 Claude Duet"
         ],
-        "quotaBasis": "Free 基础额度；Max 为 Pro 的 5× 或 20×",
+        "quotaBasis": "Free 基础额度；Max 5× / Ultra 10× Pro 用量",
         "supportedTools": [
           "Claude Code",
           "Claude in Chrome",
@@ -1002,9 +1063,9 @@
             "offerType": "standard",
             "note": null,
             "features": [
-              "网页、桌面与移动端基础额度",
+              "网页、桌面与移动端基础额度（5 小时与每周限额）",
               "可联网搜索、创建文件与运行代码",
-              "跨对话记忆与连接应用"
+              "跨对话记忆与连接应用 · Claude Design / Slides / Docs"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
           },
@@ -1016,9 +1077,9 @@
             "offerType": "standard",
             "note": "年付 $17/月（$200 一次付清）",
             "features": [
-              "含 Claude Code 与 Claude Science",
-              "Claude Design / Slides / Docs",
-              "更多用量与更多模型",
+              "含 Claude Code、Claude Duet 与 Claude Science",
+              "含 Claude Data（Sheets / Whiteboards beta）与 Projects",
+              "更多用量与更多模型（含按额度使用的 Fable）",
               "含 Claude in Chrome 与 Microsoft 365"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
@@ -1029,21 +1090,36 @@
             "currency": "USD",
             "period": "month",
             "offerType": "standard",
-            "note": "5× 与 20× 两档，起步 $100/月",
+            "note": null,
             "features": [
               "Pro 全部能力",
-              "5× 或 20× Pro 用量",
-              "更高输出上限",
-              "新功能抢先体验与高峰优先"
+              "5× Pro 用量（每 5 小时与每周）",
+              "含 Fable（最高占周限额一半）",
+              "每月附赠 $100 Claude Platform API 额度"
+            ],
+            "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+          },
+          {
+            "name": "Ultra",
+            "price": 200.0,
+            "currency": "USD",
+            "period": "month",
+            "offerType": "standard",
+            "note": null,
+            "features": [
+              "Max 全部能力",
+              "已验证账号取消 5 小时窗口限制",
+              "10× Pro 每周用量",
+              "每月附赠 $200 Claude Platform API 额度"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
           }
         ],
         "models": [
-          "Fable 5.1",
-          "Fable 5",
-          "Opus 5",
-          "Sonnet 5",
+          "Fable 5.2",
+          "Opus 5.5",
+          "Sonnet 5.5",
+          "Haiku 5.5",
           "Haiku 4.5"
         ],
         "status": "available",

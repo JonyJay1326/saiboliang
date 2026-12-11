@@ -1,7 +1,254 @@
 {
   "tickets": {
-    "dataUpdatedAt": "2026-11-10T04:11:04Z",
+    "dataUpdatedAt": "2026-12-11T03:36:26Z",
     "tickets": [
+      {
+        "id": "cmcc-moma-25m-free-202611",
+        "title": "移动云 MoMA 新用户 2500 万 Tokens",
+        "vendor": "移动云",
+        "category": "token",
+        "score": 69,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": "2026-12-31T23:59:59+08:00",
+        "summary": "2500 万 Tokens 免费体验，30 天有效",
+        "content": "移动云 MoMA 模型服务平台给新用户发 2500 万 tokens 免费额度，覆盖部分自营模型，接 API 也能用。\n\n- 额度：**2500 万 tokens**，确认后 **30 天**有效\n- 范围：**部分自营模型**，合作/机密模型不可用\n- 限流：**3000 tokens/min**，约每分钟 4500 汉字\n- 门槛：未领过的新老用户，同一身份信息限领一次\n- 截止：**12 月 31 日**\n\n领取步骤：\n\n1. 登录移动云，进「人工智能」-「MoMA 模型服务平台」\n2. 进「模型广场」，点右上角「新用户 2500wTokens 免费体验」\n3. 在线体验，或点「API 调用」拿 Key 接进自己工具\n\n**注意**：免费额度**优先消耗**，用完后未订购模型会**自动暂停**，不会扣现金；用量到 70%/80%/90% 有短信提醒。细则见[官方文档](https://ecloud.10086.cn/op-help-center/doc/article/92837)。",
+        "link": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+        "publishedAt": "2026-12-09",
+        "updatedAt": "2026-12-09",
+        "affiliate": false
+      },
+      {
+        "id": "workbuddy-intl-deepseek-v41-flash-202612",
+        "title": "WorkBuddy 国际版 DeepSeek V4.1 Flash 限免",
+        "vendor": "WorkBuddy",
+        "category": "credits",
+        "score": 65,
+        "tags": {
+          "duration": "limited",
+          "region": "global"
+        },
+        "expired": false,
+        "expiryDate": "2026-12-14T23:59:59+08:00",
+        "summary": "12-01～14 限时免费，客户端内使用",
+        "content": "腾讯 WorkBuddy 国际版限时免费提供 DeepSeek V4.1 Flash，限免期内调用不扣积分。\n\n- 时间：**12-01 0:00 ～ 12-14 23:59**\n- 模型：**DeepSeek V4.1 Flash**（1017 版）\n- 规格：**1M 上下文**，原生多模态\n- 计费：限免期内 **0.00x**，不扣积分\n- 端：国际版客户端内使用\n\n领取步骤：\n\n1. 打开 [WorkBuddy 国际版](https://workbuddy.ai/)下载并登录\n2. 在模型选择器选 DeepSeek V4.1 Flash\n3. 确认消耗速度为 0.00x 后开始用\n\n**注意**：官方公开页未公示该活动，信息来自社区与实测；额度与倍率以客户端实显为准。",
+        "link": "https://workbuddy.ai/",
+        "publishedAt": "2026-11-30",
+        "updatedAt": "2026-11-30",
+        "affiliate": false
+      },
+      {
+        "id": "autoclaw-weekly-100m-202611w4",
+        "title": "AutoClaw 本周领 1 亿积分，可用 GLM-5.4",
+        "vendor": "智谱",
+        "category": "credits",
+        "score": 72,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": true,
+        "expiryDate": "2026-11-29T23:59:59+08:00",
+        "summary": "登录领 1 亿积分，可跑 GLM-5.4",
+        "content": "AutoClaw 每周福利：11 月 23 日 0:00 至 11 月 29 日 23:59 登录国内版，即领 1 亿积分。\n\n- 额度：**1 亿积分**（客户端内显示，实测 2026-11）\n- 官方口径：公告称 **100M Tokens**，与积分非同一单位\n- 模型：支持 **GLM-5.4** 等\n- 门槛：活动期间登录即可，每账号限领一次\n\n领取步骤：\n\n1. 打开 [AutoClaw 国内版](https://autoclaw.zhipuai.cn/)下载桌面端并登录\n2. 登录后额度自动到账\n3. 新建任务即开始消耗\n\n**注意**：奖励 11 月 29 日 23:59 统一失效，不结转；仅国内版账号可参与；细则见[官方公告](https://autoclaw.zhipuai.cn/blog/news/)。",
+        "link": "https://autoclaw.zhipuai.cn/blog/news/",
+        "publishedAt": "2026-11-24",
+        "updatedAt": "2026-12-11",
+        "affiliate": false
+      },
+      {
+        "id": "quwork-register-1000-credits-202611",
+        "title": "QuWork 注册送 1000 积分",
+        "vendor": "QuWork",
+        "category": "credits",
+        "score": 74,
+        "tags": {
+          "duration": "longterm",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": null,
+        "summary": "注册即得 1000 积分，每日签到再领 100",
+        "content": "QuWork 是基于 DeepSeek Harness 的桌面 AI 工作台，官网公示注册即得 1000 积分。\n\n- 注册：**1000 积分**\n- 签到：**每日 100 积分**，积分**永久有效**\n- 兑换：头像 → 权益兑换，填邀请码 **992155 / 375369**\n- 客户端：macOS（Apple/Intel）、Windows 10+\n- 能力：对话、出图出视频、数据分析、浏览器自动化\n\n领取步骤：\n\n1. 打开 [QuWork 官网](https://quwork.cn)下载并注册登录\n2. 进客户端，点左下角头像\n3. 选「权益兑换」，填邀请码 992155 或 375369\n4. 每日签到领 100 积分\n\n**注意**：积分消耗速率随模型不同，以产品内为准。",
+        "link": "https://quwork.cn",
+        "publishedAt": "2026-11-24",
+        "updatedAt": "2026-11-24",
+        "affiliate": false
+      },
+      {
+        "id": "qoder-hungerg-free-202611",
+        "title": "Qoder 匿名模型 HungerG 限免",
+        "vendor": "阿里云 Qoder",
+        "category": "credits",
+        "score": 88,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": true,
+        "expiryDate": "2026-11-30T23:59:59+08:00",
+        "summary": "匿名模型 HungerG 限免 7 天，选它即免费",
+        "content": "Qoder CN 官方文档挂出的匿名模型限免活动，身份未公布，选它调用不扣 Credits。\n\n- 额度：调用 **0 Credits**，不设每日次数上限\n- 模型：匿名模型 **HungerG**，思考四档都免费\n- 适用：CN 版个人用户含免费与体验版；企业订阅不适用\n- 门槛：无需领取，Credits 为 0 也能直接用\n- 范围：仅 Qoder CN，IDE、插件、CLI 暂不支持\n\n使用步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/)，更新客户端到最新版；活动见[官方文档](https://docs.qoder.cn/events/hungerg-free)\n2. 在模型选择器里选 **HungerG**，直接对话或跑任务\n3. 用量面板可核对未扣 Credits\n\n**注意**：活动 **11 月 23 日 24:00 至 11 月 30 日 24:00（UTC+8）**；仅 HungerG 本身免费，其他模型按对应系数计费；高峰可能排队，付费用户优先；规则以官方文档为准。",
+        "link": "https://qoder.cn/",
+        "publishedAt": "2026-11-24",
+        "updatedAt": "2026-12-11",
+        "affiliate": false
+      },
+      {
+        "id": "bailu-ai-invite-register-202611",
+        "title": "白鹿 AI 注册送 8000 Credits 与 3.1 亿 Tokens",
+        "vendor": "白鹿 AI",
+        "category": "api-quota",
+        "score": 65,
+        "tags": {
+          "duration": "longterm",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": null,
+        "summary": "注册送 8000 Credits 与 3.1 亿 Tokens",
+        "content": "白鹿 AI 的额度分两块：BAILU CODE 编码额度与开放平台 API 额度，各自独立。\n\n- 编码：**8,000 Credits**，每日签到 **3,500 Credits**\n- API：送 **3.1 亿 Tokens**，全模型可用\n- API 令牌额度每日 **500 万 Tokens**\n- `/v1/messages` 接入每日 **500 万定向 Tokens**\n\n领取步骤：\n\n1. 打开下方链接注册并登录\n2. 编码额度在 BAILU CODE 中使用\n3. API 额度在开放平台创建令牌后调用\n\n**注意**：以上为实测（2026-11）。官方注册页口径为 1,000 Credits + 1000 万 Tokens；实测直接注册 1.6 亿 Tokens，走下方邀请链接 3.1 亿 Tokens，以控制台为准。",
+        "link": "https://bailucode.com/",
+        "publishedAt": "2026-11-23",
+        "updatedAt": "2026-11-23",
+        "affiliate": false
+      },
+      {
+        "id": "todayai-register-300m-pro-202611",
+        "title": "Today 注册送 3 亿 Tokens + 3 个月 Pro",
+        "vendor": "Today AI",
+        "category": "token",
+        "score": 75,
+        "tags": {
+          "duration": "longterm",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": null,
+        "summary": "注册送 3 亿 Tokens + 3 个月 Pro，基础版免费",
+        "content": "Today 国内版新用户注册即送 3 亿 Tokens 与 3 个月 Pro 权益，Pro 到期不自动续费，之后可继续永久免费使用基础版。官方称权益自动到账，无需兑换码。\n\n- 额度：**3 亿 Tokens**，注册后自动到账\n- 会员：**3 个月 Pro**，覆盖前沿模型与记忆等能力\n- 门槛：仅支持中国大陆手机号，免绑卡、免兑换码\n- 注意：官方未公布 Tokens 有效期与活动截止日\n\n领取步骤：\n\n1. 点击「去领取」用中国大陆手机号注册并登录\n2. 权益自动到账，可在账户页核对剩余额度\n\n**注意**：国际站 today.ai 是另一套 Free、Pro、Ultra 方案，不含本条 Tokens；额度与活动期随时可能调整，以官网与客户端内实时显示为准。",
+        "link": "https://todayai.cn/",
+        "publishedAt": "2026-11-18",
+        "updatedAt": "2026-11-18",
+        "affiliate": false
+      },
+      {
+        "id": "huawei-xhs-skill-contest-202611",
+        "title": "华为开发者大赛·小红书 Skill 创新赛",
+        "vendor": "华为云",
+        "category": "credits",
+        "score": 77,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": true,
+        "expiryDate": "2026-11-29T23:59:59+08:00",
+        "summary": "报名领 2000 积分 + 200 元券，每日再领 1000",
+        "content": "华为与小红书科技联合主办的 Skill 创新赛道，为参赛选手准备积分与云资源代金券，名额有限。\n\n- 报名礼：**2000 积分**，报名即可领\n- 新人加码：报名后首开通码道再送 **3000 积分**\n- 每日签到：**1000 积分/天**，所有参赛选手\n- 代金券：**200 元华为云无门槛云资源券**\n- 报名截止：2026-11-29，积分有效期至 12/26\n- 代金券发放：11/12 ～ 11/24，工作日 10:00\n- 门槛：需实名认证，限华为云主账号\n- [领取方法](https://developer.huaweicloud.com/competition/information/1300000350/html1)\n\n领取步骤：\n\n1. 点击「去领取」完成大赛报名与实名认证\n2. 等约 10 分钟，登录码道 CodeArts 网页端或 IDE\n3. 头像「活动福利」领报名礼，之后每天领 1000\n4. 云宝助手发送口令领 200 元代金券\n\n**注意**：代金券每人限领一次、子账号不可领；作品须用码道或果办开发并提交。",
+        "link": "https://developer.huaweicloud.com/competition/information/1300000350/myteam",
+        "publishedAt": "2026-11-18",
+        "updatedAt": "2026-12-11",
+        "affiliate": false
+      },
+      {
+        "id": "scnet-double11-100m-202611",
+        "title": "超算互联网 新用户领 1 亿 + 每日 3000 万",
+        "vendor": "超算互联网",
+        "category": "token",
+        "score": 80,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": "2026-12-31T23:59:59+08:00",
+        "summary": "新用户领 1 亿，每日再领 3000 万",
+        "content": "超算互联网 11.11 年终钜惠：新用户领 1 亿 Tokens，客户端每日再送 3000 万。\n\n- 新人礼：**1 亿 Tokens**，默认 **GLM-5.3-Flash**，30 天有效\n- 每日领：**3000 万 Tokens**，活动页领，限 **SCNet-Max**\n- 有效期：每日额度 **7 天**，逾期作废；多设备共享，先到期先扣\n- 门槛：新用户每账号限一次；每日额度每天一次\n- 截止：**12 月 31 日**\n\n领取步骤：\n\n1. 点下方「去领取」注册并实名，下载客户端登录\n2. 客户端「新人专享」领 1 亿 Tokens（GLM-5.3-Flash）\n3. 活动页每日领 3000 万，每天一次，**先领再用**\n\n**注意**：赠送额度**优先消耗**，用完会自动扣现金余额，不想扣费请在额度用完前停手；两项额度型号不同；细则以[官方活动页](https://www.scnet.cn/home/subject/maas/index.html)为准。",
+        "link": "https://www.scnet.cn/home/subject/maas/index.html",
+        "publishedAt": "2026-11-14",
+        "updatedAt": "2026-12-09",
+        "affiliate": false
+      },
+      {
+        "id": "cmcc-mobileclaw-token-100m-202611",
+        "title": "移动 MobileClaw 最高送 1 亿 Token",
+        "vendor": "中国移动",
+        "category": "token",
+        "score": 69,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": "2026-12-31T23:59:59+08:00",
+        "summary": "实名当天可领 3600 万，最高 1 亿 Token",
+        "content": "移动云双 11「领取 1 亿 Token」活动，MobileClaw 客户端实名注册领体验额度。\n\n- 实名：**2500 万**，实名后需要重启客户端领取\n- 每月：登录再领 **1000 万**，当日可领\n- 每日：登录再领 **100 万**，当日可领\n- 当天合计：**3600 万**，最高累计 1 亿\n- 模型：DeepSeek-V4.1-Flash、GLM-5.3-Flash 等\n- 限制：仅客户端内用，支持 Win / macOS / Linux\n- 节点：华北-呼和浩特资源池\n- 有效期：每次领取后 30 天，过期清零\n- 时间：2026 年 11 月 6 日～12 月 31 日\n\n领取步骤：\n\n1. 下载 MobileClaw 客户端（见下方活动页链接）\n2. 完成移动云账号注册与实名认证\n3. **重启客户端**后领取三项额度\n\n**注意**：不支持退订，额度不能导出 API。",
+        "link": "https://ecloud.10086.cn/mobilecloud/act/2026-double11",
+        "publishedAt": "2026-11-17",
+        "updatedAt": "2026-11-17",
+        "affiliate": false
+      },
+      {
+        "id": "officeace-login-points-202611",
+        "title": "华为果办 每日签到领 50 积分",
+        "vendor": "华为云",
+        "category": "credits",
+        "score": 45,
+        "tags": {
+          "duration": "longterm",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": null,
+        "summary": "免费体验版每日签到送 50 积分，注册另送 300",
+        "content": "华为云果办 OfficeAce 自 2026 年 11 月 15 日起调整个人版套餐，免费体验版积分额度整体下调。\n\n- 签到：体验版每日登录送 **50 积分**，当日有效\n- 注册：活动期间新用户注册赠 **300 积分**\n- 新版套餐：轻享 ¥39/800、畅享 ¥98/2000、优享 ¥198/4000\n- 旧权益到期：原 4000 注册礼与每日 100 已于 11 月 15 日调整\n- 能力：汇报材料、深度报告、文件整理、IM 远程办公\n- 形态：客户端或微信小程序均可\n\n领取步骤：\n\n1. 打开[活动页](https://activity.huaweicloud.com/officeace.html)下载客户端或进小程序\n2. 完成首次注册登录领取注册积分\n3. 每日登录后在「订阅与积分」核对签到到账\n\n**注意**：每日积分当日清零、不累计；官方活动页仍挂旧版 4000 与每日 100，但都标了「限时」，实际以客户端内实显为准；积分消耗随所选模型与任务复杂度变化。",
+        "link": "https://activity.huaweicloud.com/officeace.html",
+        "publishedAt": "2026-11-14",
+        "updatedAt": "2026-11-17",
+        "affiliate": false
+      },
+      {
+        "id": "minekuai-ds41flash-free-202611",
+        "title": "麦块云 DeepSeek 免费不限量",
+        "vendor": "麦块云",
+        "category": "token",
+        "score": 70,
+        "tags": {
+          "duration": "longterm",
+          "region": "cn"
+        },
+        "expired": true,
+        "expiryDate": null,
+        "summary": "免费不限量通道暂停，官方未公布恢复时间",
+        "content": "麦块云自部署 DeepSeek、GLM，免费模型不扣鱼币；官方现已挂出维护通知，免费不限量通道暂时关闭。\n\n- 公告原文：因算力资源不足，优先保证会员使用\n- 影响：免费不限量用户暂时无法使用，恢复时间未公布\n- 出路：官方称待新设备上架后恢复，急需可购买按量使用\n- 原额度：不设总量上限，高峰排队，会话限 1\n\n原步骤：\n\n1. 打开 [模型广场](https://minekuai.cn/llm)确认免费清单\n2. 手机号验证码注册，完成实名认证领奖励\n3. 控制台创建 API 密钥，端点填 https://minekuai.cn/v1\n\n**注意**：公告未给恢复日期，公开模型列表接口当前为空；实名送 5000 万永久 Token、签到兑 1 亿属暂停前的规则，恢复后是否延续以官网为准。",
+        "link": "https://minekuai.cn/llm",
+        "publishedAt": "2026-11-11",
+        "updatedAt": "2026-11-12",
+        "affiliate": false
+      },
+      {
+        "id": "antling-ling32flash-free-202611",
+        "title": "蚂蚁百灵 Ling-3.2-flash 限免",
+        "vendor": "蚂蚁百灵",
+        "category": "token",
+        "score": 58,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": true,
+        "expiryDate": "2026-11-19T23:59:59+08:00",
+        "summary": "原生多模态旗舰，上线 2 周免费，需绑支付宝",
+        "content": "蚂蚁百灵 11 月 5 日上线新一代原生多模态模型 Ling-3.2-flash，上线起 2 周内调用不计费。\n\n- 规格：560B 总参数、25B 激活，1M 上下文\n- 多模态：原生支持图像、文本与视频输入\n- 额度：限免期输入、输出、缓存读取全 **¥0**\n- 接口：OpenAI 与 Anthropic 双协议\n- 端点：api.ant-ling.com/v1\n- 门槛：需绑支付宝开通服务，API 的 QPS 限 2\n\n领取步骤：\n\n1. 打开 [API 控制台](https://chat.ant-ling.com/open)注册登录\n2. 绑定支付宝并开通百灵模型服务\n3. 创建令牌，model 填 Ling-3.2-flash 即可调\n\n**注意**：2 周从 11/5 上线起算，官方未公布恢复后的原价；同期 3.1-flash 2.5 折、3.0-flash 2.8 折优惠中，对话页也能在线体验。",
+        "link": "https://developer.ant-ling.com/zh-CN/docs/models/price/",
+        "publishedAt": "2026-11-11",
+        "updatedAt": "2026-12-11",
+        "affiliate": false
+      },
       {
         "id": "autoclaw-double11-50m-202611",
         "title": "AutoClaw 双十一领 5000 万",
@@ -12,7 +259,7 @@
           "duration": "limited",
           "region": "cn"
         },
-        "expired": false,
+        "expired": true,
         "expiryDate": "2026-11-15T23:59:59+08:00",
         "summary": "登录即得 5000 万 Token，15 日 23:59 清零",
         "content": "智谱 AutoClaw（澳龙）双十一福利，活动期间登录国内版即可领 5000 万 Tokens。\n\n- 额度：**5000 万 Tokens**，登录即到账，每账号限一次\n- 时间：**11 月 9 日 0 点至 11 月 15 日 23:59**，逾期不发\n- 用途：仅限 AutoClaw 内使用，不是通用 API 额度\n- 可用：GLM-5.3、GLM-5.3-Flash、GLM-5-Turbo 等\n\n领取步骤：\n\n1. 打开 [AutoClaw 国内版](https://autoclaw.zhipuai.cn/) 登录\n2. 5000 万 Tokens 自动到账，无需另外领\n3. 在客户端新建任务即开始消耗\n\n**注意**：积分有效期同样到 11 月 15 日 23:59，逾期自动失效，别囤着；自接模型 API 另行计费；仅国内版账号可参与。",
@@ -55,25 +302,6 @@
         "summary": "每月 1 日发 10 元抵扣券，新用户再送 20 元",
         "content": "百灵把原来的每日免费额度改成按月发券，新老账户都有份。\n\n- 月度：每月 1 日发 **10 元 Token 抵扣券**，当月有效不结转\n- 新人：注册即得 **20 元券**，老账户升级也补一次，60 天有效\n- 范围：百灵全部模型，按实际计费金额抵扣\n- 门槛：需开通百灵新钱包并完成实名\n\n领取步骤：\n\n1. 打开[百灵开放平台](https://developer.ant-ling.com/)注册\n2. 开通新钱包、创建 API Key\n3. 每月 1 日后券自动入账，调用模型时自动抵扣\n\n**注意**：月中才完成升级的账户当月不补发月度券，从下月 1 日开始发；原每日 50 万 Token 免费额度已停止；券不可提现或转让。",
         "link": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
-        "publishedAt": "2026-11-09",
-        "updatedAt": "2026-11-09",
-        "affiliate": false
-      },
-      {
-        "id": "scnet-maas-10m-202611",
-        "title": "超算互联网新用户领 1000 万",
-        "vendor": "超算互联网",
-        "category": "token",
-        "score": 62,
-        "tags": {
-          "duration": "longterm",
-          "region": "cn"
-        },
-        "expired": false,
-        "expiryDate": null,
-        "summary": "注册即领 1000 万 Token，限新用户",
-        "content": "国家超算互联网的 MaaS 专区给新用户送 Token 量包，注册即到账。\n\n- 额度：**1000 万 Tokens**，仅新用户可参与\n- 模型：当前发放 **GLM-5.3-Flash**，1024K 上下文\n- 场景：代码生成、科研辅助、数据分析、长文档\n- 领取：在 MaaS 特惠专场点「免费领取」，实时到账\n\n领取步骤：\n\n1. 打开 [MaaS 特惠专场](https://www.scnet.cn/home/subject/maas/index.html)\n2. 注册账号并完成实名认证\n3. 领包后在控制台创建 API Key 调用\n\n**注意**：仅限新用户，老账号领不到；需完成实名认证；量包当前对应 GLM-5.3-Flash，实际可用范围以控制台为准。",
-        "link": "https://www.scnet.cn/home/subject/maas/index.html",
         "publishedAt": "2026-11-09",
         "updatedAt": "2026-11-09",
         "affiliate": false
@@ -202,7 +430,7 @@
           "duration": "limited",
           "region": "cn"
         },
-        "expired": false,
+        "expired": true,
         "expiryDate": "2026-11-15T23:59:59+08:00",
         "summary": "Hy4 限免至 11 月 15 日，每日送免费额度",
         "content": "腾讯混元 Hy4 于 11 月 4 日正式上线，WorkBuddy 国内版与国际版同步首发接入，客户端模型列表直接标「限时免费」。\n\n- 时间：11 月 4 日至 11 月 15 日 23:59（北京时间）\n- 定位：最新旗舰模型，Agent 与多模专长\n- 计费：消耗速度 **0.00x**，额度内不扣积分\n- 额度：**每日赠送免费额度**，订阅用户享更高配额\n- 触及额度：可继续消耗积分使用，页面提示重置时间\n- 同期：Hy3 限免一并延长至 11 月 15 日 23:59\n\n领取步骤：\n\n1. 打开 [WorkBuddy](https://www.workbuddy.cn/events/invite?inviteCode=9k2j6pspbtl10) 注册并下载客户端\n2. 登录后在模型选择器选带「限时免费」标记的 Hy4\n3. 正常对话或跑 Agent 任务，用量处核对倍率 0.00x\n\n**注意**：生图、生视频任务会切换多模态模型，按正常规则消耗积分；资源繁忙时会排队；额度与倍率以客户端模型选择器实显为准。",
@@ -250,25 +478,6 @@
         "affiliate": false
       },
       {
-        "id": "apigoto-realname-plus-202611",
-        "title": "APIGOTO 实名送 1 个月 PLUS",
-        "vendor": "APIGOTO",
-        "category": "credits",
-        "score": 62,
-        "tags": {
-          "duration": "unknown",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": null,
-        "summary": "活动已取消，实名不再送会员",
-        "content": "APIGOTO 是统一的 LLM API 网关，桌面端叫 RouterCode。原「实名认证送一个月 PLUS」活动已于 2026 年 11 月 1 日公告取消，完成实名不再赠送会员。\n\n- 活动期：至 2026 年 11 月 1 日，官方当天发公告叫停\n- 已领用户：不受影响，按原额度和有效期用到期满\n- 现行 PLUS：月付 **29.9 元**，总额度 5000 万 TCredits\n- 另调整：国产模型订阅计算比例统一上调至 **125%**\n- 限制：**不含 Claude**，所有订阅套餐均不支持\n\n当时领取步骤（已失效）：\n\n1. 注册账号并完成实名认证\n2. 实名通过后在订阅页领一个月 PLUS\n\n**注意**：活动已结束，不再有免费会员；平台未公示经营主体，备案信息存疑，付费前请自行评估风险。",
-        "link": "https://www.apigoto.com/",
-        "publishedAt": "2026-11-01",
-        "updatedAt": "2026-11-01",
-        "affiliate": false
-      },
-      {
         "id": "minimax-code-checkin-202610",
         "title": "MiniMax Code 周签 4000 积分",
         "vendor": "MiniMax",
@@ -289,7 +498,7 @@
       },
       {
         "id": "coze-daily-login-202610",
-        "title": "扣子每日登录领 1500 积分",
+        "title": "扣子每日登录领 60 积分",
         "vendor": "扣子 Coze",
         "category": "credits",
         "score": 73,
@@ -299,8 +508,8 @@
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "每日登录领 1500 活动积分，当日有效",
-        "content": "扣子（Coze）个人版的每日登录福利，官方活动积分规则长期有效，免费版同样能领。\n\n- 额度：**每日登录领 1500 活动积分**\n- 时效：**自发放起 1 天有效**，隔天即归零\n- 累积：每日积分独立计时，可累计使用\n- 新人：首次注册再送 **1500 积分**，30 天有效\n- 范围：个人版含免费版，企业版不参与\n\n领取步骤：\n\n1. 打开 [扣子](https://www.coze.cn/)登录账号，网页端或客户端均可\n2. 登录后实时或 T+1 发放，去「订阅管理 - 总积分」查余额\n3. 当天就用掉，留到第二天会归零\n\n**注意**：抵扣时优先消耗最快到期的积分，同类到期按每日登录 → 新人 → 订阅 → 增购的顺序；活动为不定期开放，官方保留调整权，以[活动规则](https://docs.coze.cn/guides_coze_points_activity_rules)为准。",
+        "summary": "每日登录领 60 活动积分，当日有效",
+        "content": "扣子（Coze）个人版的每日登录福利，官方活动积分规则长期有效，免费版同样能领。\n\n- 额度：**每日登录领 60 活动积分**\n- 时效：**自发放起 1 天有效**，隔天即归零\n- 单位：11 月 5 日起 **25 旧积分 = 1 新积分**，权益不变\n- 新人：首次注册再送 **60 积分**，30 天有效\n- 范围：个人版含免费版，企业版不参与\n\n领取步骤：\n\n1. 打开 [扣子](https://www.coze.cn/)登录账号，网页端或客户端均可\n2. 登录后实时或 T+1 发放，去「订阅管理 - 总积分」查余额\n3. 当天就用掉，留到第二天会归零\n\n**注意**：抵扣时优先消耗最快到期的积分，同类到期按每日登录 → 新人 → 订阅 → 增购的顺序；活动为不定期开放，官方保留调整权，以[活动规则](https://docs.coze.cn/guides_coze_points_activity_rules)为准。",
         "link": "https://www.coze.cn/",
         "publishedAt": "2026-10-30",
         "updatedAt": "2026-10-30",
@@ -368,7 +577,7 @@
         "title": "豆包电脑版签到领 200 额度",
         "vendor": "字节跳动",
         "category": "credits",
-        "score": 68,
+        "score": 85,
         "tags": {
           "duration": "unknown",
           "region": "cn"
@@ -383,25 +592,6 @@
         "affiliate": false
       },
       {
-        "id": "zcode-flash-300m-daily-202610",
-        "title": "ZCode 每日送 3 亿 Token",
-        "vendor": "智谱",
-        "category": "token",
-        "score": 92,
-        "tags": {
-          "duration": "unknown",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": null,
-        "summary": "每天可领 3 亿 Token，只在 23 点后能用",
-        "content": "ZCode 把周末限时福利改成每日发放：每人每天 3 亿 GLM-5.3-Flash Token，天天可领，官方未公布截止日。\n\n- 额度：**3 亿 Token/天**，次日 09:00 清零、不累积\n- 领取：每天 19:00 起，客户端内点卡片领当日份额\n- 可用：当晚 23:00 ～ 次日 09:00，共 10 小时\n- 范围：仅客户端内，切 Global Building 选 Flash\n\n领取步骤：\n\n1. 更新 [ZCode 客户端](https://zcode.z.ai/cn)到最新版，低于 3.10 无入口\n2. 每天 19:00 后登录，点左下角活动卡片领取\n3. 模型设置切到 Global Building，选 GLM-5.3-Flash\n\n**注意**：领完要等 23:00 才生效，白天调用仍扣套餐额度；额度只在当夜有效、不结转；不能导出成 API Key；截止日未公布，以客户端实显为准。",
-        "link": "https://zcode.z.ai/cn",
-        "publishedAt": "2026-10-28",
-        "updatedAt": "2026-10-31",
-        "affiliate": false
-      },
-      {
         "id": "huaweicloud-codearts-checkin-202610",
         "title": "华为云码道每日签到领积分",
         "vendor": "华为云",
@@ -413,8 +603,8 @@
         },
         "expired": false,
         "expiryDate": "2026-12-31T23:59:59+08:00",
-        "summary": "体验版每日 100 分，新用户注册送 5000 积分",
-        "content": "华为云码道（CodeArts）每日签到自 10 月 27 日 20:00 起改为**按套餐档位**发放，**领取后 24 小时内有效**，过期清零。\n\n- 体验版：每日 **100 积分**\n- 标准版：每日 **150 积分**\n- 高级版/旗舰版：每日 **200 积分**\n- 活动期：至 **2026-12-31** 23:59:59\n- 门槛：需已切换到积分计费模式\n\n新用户注册礼：从未用过码道的新账号（含 IDE、插件）注册即领 **4000 积分**，走邀请链接再得 **1000**（邀请活动至 **11 月 15 日** 23:59），合计 **5000 积分**，到账起 1 个月有效。\n\n领取：头像 →「活动福利」→「每日领取」；IDE/插件为右上角「限时福利」。\n\n**注意**：计费说明页仍写 1000 分 / 30 天有效，与活动页不一致，以实际到账为准。",
+        "summary": "体验版每日 100 分，新用户注册送 4000 积分",
+        "content": "华为云码道（CodeArts）每日签到自 10 月 27 日 20:00 起改为**按套餐档位**发放，**领取后当天有效**，过期清零。\n\n- 体验版：每日 **100 积分**\n- 标准版：每日 **150 积分**\n- 高级版/旗舰版：每日 **200 积分**\n- 活动期：至 **2026-12-31** 23:59:59\n- 门槛：需已切换到积分计费模式\n\n新用户注册礼：即日起至 **12 月 31 日**，从未用过码道的新账号（含 IDE、插件）注册即领 **4000 积分**，自发放起 30 天内有效；邀请得 1000 积分的活动已于 11 月 15 日结束。\n\n领取：头像 →「活动福利」→「每日领取」；IDE/插件为右上角「限时福利」。\n\n**注意**：计费说明页仍写 1000 分 / 30 天有效，与活动页不一致，以实际到账为准。",
         "link": "https://devcloud.cn-north-4.huaweicloud.com/chat",
         "publishedAt": "2026-10-26",
         "updatedAt": "2026-11-05",
@@ -463,113 +653,18 @@
         "title": "七牛云 Conatus 免费 1 亿/日",
         "vendor": "七牛云",
         "category": "token",
-        "score": 81,
+        "score": 55,
         "tags": {
           "duration": "limited",
           "region": "cn"
         },
         "expired": false,
-        "expiryDate": "2026-11-30T23:59:59+08:00",
-        "summary": "实名后每日 1 亿 Token，免费用到 11 月底",
-        "content": "七牛云 1024 程序员节上线 Conatus 融合模型，实名后每日送 1 亿 Token，不充值也能用。\n\n- 额度：**每日 1 亿 Token**，输入、输出、缓存输入都计入\n- 限时：**10 月 24 日 ～ 11 月 30 日 23:59**，到期即停\n- 规格：1M 上下文、128K 输出，支持工具调用与图像理解\n- 接口：OpenAI 与 Anthropic 双协议通吃\n\n领取步骤：\n\n1. 打开 [七牛云活动页](https://www.qiniu.com/ai/free-models/conatus-2026)，登录做实名\n2. 控制台模型页创建 API Key，同账号共用一个额度池\n\nBaseURL：https://api.qnaigc.com/v1，模型名 **qiniu/conatus-free**。\n\n**注意**：单笔充值 >100 元（含历史）可升每日 10 亿，多笔不累加；额度每日 00:00 清零、用完即拒，不扣余额也不切付费模型；底层模型匿名可能轮换、无 SLA，别押主链路。",
+        "expiryDate": "2026-12-31T23:59:59+08:00",
+        "summary": "实名后每日 1 亿 Token，服务不稳定，延至 12 月底",
+        "content": "七牛云 1024 程序员节上线 Conatus 融合模型，实名后每日送 1 亿 Token，不充值也能用。\n\n- 额度：**每日 1 亿 Token**，输入、输出、缓存输入都计入\n- 限时：**10 月 24 日 ～ 12 月 31 日 23:59**，到期即停\n- 规格：1M 上下文、128K 输出，支持工具调用与图像理解\n- 接口：OpenAI 与 Anthropic 双协议通吃\n\n领取步骤：\n\n1. 打开 [七牛云活动页](https://www.qiniu.com/ai/free-models/conatus-2026)，登录做实名\n2. 控制台模型页创建 API Key，同账号共用一个额度池\n\nBaseURL：https://api.qnaigc.com/v1，模型名 **qiniu/conatus-free**。\n\n**注意**：**服务不稳定**，实测时好时坏、说停就停，别当主力；单笔充值 >100 元（含历史）可升每日 10 亿，多笔不累加；每日清零、用完即拒，不扣余额；底层模型匿名轮换、无 SLA。",
         "link": "https://www.qiniu.com/ai/free-models/conatus-2026",
         "publishedAt": "2026-10-25",
-        "updatedAt": "2026-10-25",
-        "affiliate": false
-      },
-      {
-        "id": "autoclaw-weekly-100m-202610",
-        "title": "AutoClaw 登录领 1 亿 Token",
-        "vendor": "智谱",
-        "category": "token",
-        "score": 69,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-11-01T23:59:59+08:00",
-        "summary": "10 月 26 日起登录领 1 亿 Token，限领一次",
-        "content": "AutoClaw 新一周福利：10 月 26 日（周一）00:00 至 11 月 1 日（周日）23:59，登录即领 1 亿 Token。\n\n- 额度：**1 亿 Token**（官方口径相当于 10,000 积分）\n- 门槛：活动期间登录即可，每账号限领一次\n- 时效：越早领取，可用时间越充足\n\n领取步骤：\n\n1. 打开 [AutoClaw 官网](https://autoclaw.zhipuai.cn/)下载桌面端并登录\n2. 26 日 00:00 后登录客户端，在活动入口领取\n3. 额度到账后直接派任务使用\n\n**注意**：奖励 11 月 1 日 23:59 统一失效，不结转；活动 26 日才开领，当前登录无效；领取入口位置以客户端实显为准，细则见[官方公告](https://autoclaw.zhipuai.cn/blog/news/M10W4/)。",
-        "link": "https://autoclaw.zhipuai.cn/blog/news/M10W4/",
-        "publishedAt": "2026-10-23",
-        "updatedAt": "2026-10-23",
-        "affiliate": false
-      },
-      {
-        "id": "zcode-1024-500m-202610",
-        "title": "ZCode 1024 送 5 亿 Token",
-        "vendor": "智谱",
-        "category": "token",
-        "score": 99,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-25T00:00:00+08:00",
-        "summary": "客户端弹窗领 5 亿 Token，26 日 09:00 清零",
-        "content": "1024 程序员节官方心意：10 月 23 日 20:00 起，20 万份 5 亿 Token 福利包先到先得，不限 Coding Plan 用户，免费账号也能领，GLM-5.3 与 GLM-5.3-Flash 都能用。\n\n- 额度：**5 亿 Token**，每份一次性发放\n- 领取：23 日 20:00 起，20 万份先到先得\n- 可用：23 日 23:00 ～ 26 日 09:00，到期清零\n\n领取步骤：\n\n1. 到 [ZCode 官网](https://zcode.z.ai/cn) 下载或更新最新版客户端\n2. 登录账号，在端内活动弹窗点击领取\n3. 23:00 生效后在「模型设置」确认模型可用\n\n**注意**：仅限客户端弹窗领取，无网页入口；领取后需等 23:00 才生效，空窗期发起对话仍扣自有额度；额度用不完不结转，剩余名额以客户端实显为准。",
-        "link": "https://zcode.z.ai/cn",
-        "publishedAt": "2026-10-23",
-        "updatedAt": "2026-10-23",
-        "affiliate": false
-      },
-      {
-        "id": "sensetime-raccoon-ds1017-free-202610",
-        "title": "小浣熊 DeepSeek-1017 限免",
-        "vendor": "商汤小浣熊",
-        "category": "credits",
-        "score": 78,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-31T23:59:59+08:00",
-        "summary": "DeepSeek-1017 限免，0× 不扣积分",
-        "content": "商汤小浣熊桌面端 v1.1.0 新增 DeepSeek-V4.1-Flash-1017，同步开了限时免费档：倍率 0×，跑任务不扣积分。\n\n- 限时：**至 10 月 31 日**（11 月 1 日 0 点截止）\n- 计费：倍率 **0×**，调用不消耗积分\n- 模型：DeepSeek-V4.1-Flash-1017\n- 门槛：需升级桌面端到 v1.1.0\n- 其他：DeepSeek V4.1 Flash 仍为 0.25 倍\n\n领取步骤：\n\n1. 下载并升级[小浣熊桌面端](https://xiaohuanxiong.com/)至 v1.1.0\n2. 新建任务，在模型选择器选 DeepSeek-V4.1-Flash-1017\n3. 面板显示「限免中」，跑完在用量处核对未扣积分\n\n**注意**：0× 只覆盖该型号，换其他模型照常扣积分；到期按届时倍率计费，个人版每日积分规则不受影响。",
-        "link": "https://xiaohuanxiong.com/",
-        "publishedAt": "2026-10-21",
-        "updatedAt": "2026-10-21",
-        "affiliate": false
-      },
-      {
-        "id": "qoder-deepseek-flash-free-202610",
-        "title": "Qoder DeepSeek-Flash 限免",
-        "vendor": "阿里云 Qoder",
-        "category": "credits",
-        "score": 89,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-11-01T00:00:00+08:00",
-        "summary": "限免已结束，现按峰谷系数计费",
-        "content": "Qoder CN 个人版限时免费用 DeepSeek-Flash：模型选择器里选它，消耗倍率显示 0×，调用不扣 Credits。\n\n- 限时：**至 11 月 1 日 00:00（UTC+8）**\n- 模型：DeepSeek-V4.1-Flash-1017，深度求索正式版\n- 计费：倍率 0×，调用不消耗 Credits\n- 范围：Qoder CN 个人版新老用户，企业订阅不适用\n- 门槛：无需领取，0 Credits 账号也能直接跑\n\n使用步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/activities) 下载桌面端并登录\n2. 在模型选择器里选 **DeepSeek-Flash**，确认倍率显示 0×\n3. 正常对话或跑 Agent 任务，用量面板可核对未扣 Credits\n\n**注意**：限免已于 11 月 1 日 0 点结束，现按峰谷系数计费（用户实测 2026-11）；倍率随客户端版本与账号批次变化，以模型选择器实显为准。",
-        "link": "https://qoder.cn/activities",
-        "publishedAt": "2026-10-20",
-        "updatedAt": "2026-11-01",
-        "affiliate": false
-      },
-      {
-        "id": "trae-1024-giveaway-202610",
-        "title": "TRAE 1024 签到抽 100 万积分",
-        "vendor": "TRAE",
-        "category": "credits",
-        "score": 56,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-24T18:00:00+08:00",
-        "summary": "IDE 每日签到抽奖，最高 100 万积分",
-        "content": "TRAE 面向中国区用户的 1024 程序员节签到抽奖活动。\n\n- 玩法：10 月 19 日至 24 日，IDE 内**每日签到**得一次随机奖励\n- 奖励：**88 积分**（每日 0.5%）或 **888 积分**（0.04%）\n- 优惠券：**10 元**（92.5%）或 **20 元**（2.4%）连续包月券\n- 锦鲤：1 名 **100 万积分**，10 月 24 日 19:00 直播间开奖\n- 有效期：签到积分 1 个月，优惠券至 10 月 31 日，锦鲤大奖 1 年\n\n领取步骤：\n\n1. 打开 [活动规则页](https://docs.trae.cn/ide_million-credits-giveaway-on-oct-24)了解细则\n2. 登录 TRAE IDE，在活动弹窗或头像下拉活动区点「签到」\n3. 奖励弹窗即时发放，积分入 TRAE 官网积分明细\n\n**注意**：签到与锦鲤登记截止 10 月 24 日 18:00；优惠券限连续包月套餐购买或升级、不可叠加；需使用支持本活动的 TRAE 客户端，细则以[官方活动页](https://docs.trae.cn/ide_million-credits-giveaway-on-oct-24)为准。",
-        "link": "https://docs.trae.cn/ide_million-credits-giveaway-on-oct-24",
-        "publishedAt": "2026-10-19",
-        "updatedAt": "2026-10-19",
+        "updatedAt": "2026-12-11",
         "affiliate": false
       },
       {
@@ -587,25 +682,6 @@
         "summary": "网安模型平台，每日签到领 3500 万 Token",
         "content": "无问社区（wwlib.cn）是网安垂直大模型平台，十月 Token 活动总盘子 3000 亿，注册即可参与。\n\n- 每日签到：**3500 万 Token/天**，访问开发者控制台自动到账\n- 十月兑换码：**WUWEN_OCT_TOKEN_TICKET**，在礼品卡页兑换\n- 转发奖励：活动原文转发朋友圈集 30 赞，得 **1 亿 Token**\n- 模型：N1PROMAX、N1PROFLASH、N1、WUWEN、MINI、G1\n\n领取步骤：\n\n1. 打开 [领取链接](https://www.wwlib.cn/)注册账号\n2. 每日访问开发者控制台，签到 Token 自动到账\n3. 礼品卡页输入兑换码，叠加额度\n\n**注意**：官方未公示活动截止日，兑换码建议尽早兑换；额度有效期与模型计费以控制台实际显示为准。",
         "link": "https://www.wwlib.cn/",
-        "publishedAt": "2026-10-16",
-        "updatedAt": "2026-10-16",
-        "affiliate": false
-      },
-      {
-        "id": "workbuddy-deepseek-comp-202610",
-        "title": "WorkBuddy 补偿领 500 积分",
-        "vendor": "腾讯 CodeBuddy",
-        "category": "credits",
-        "score": 57,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-22T23:59:59+08:00",
-        "summary": "DeepSeek 故障补偿：全量用户领 500 积分",
-        "content": "腾讯 CodeBuddy / WorkBuddy 国内版全量用户补偿福利，因 DeepSeek 10 月 15 日服务故障，官方发放两项补偿。\n\n- 补偿：**全量用户手动领 500 积分**，到账后有效期 1 个月\n- 返还：10.8–14 端内 DeepSeek 消耗积分全额返还，7 个工作日到账\n- 范围：不限于故障期间用过 DeepSeek 的用户\n- 截止：**10 月 22 日 24 点**前领取，过期不候\n\n领取步骤：\n\n1. 打开 [用量管理页](https://www.codebuddy.cn/profile/plans-usage)登录账号\n2. 在「套餐与用量」页面手动领取 500 积分\n3. 返还部分无需操作，个人在积分详情页查看到账\n\n**注意**：积分自到账起 1 个月有效，到期清零；返还以官方核算为准，企业用户在企业管理端查看。",
-        "link": "https://www.codebuddy.cn/profile/plans-usage",
         "publishedAt": "2026-10-16",
         "updatedAt": "2026-10-16",
         "affiliate": false
@@ -668,25 +744,6 @@
         "affiliate": false
       },
       {
-        "id": "volcengine-ark-collab-reward-202610",
-        "title": "火山方舟 协作奖励计划免费领",
-        "vendor": "火山方舟",
-        "category": "token",
-        "score": 75,
-        "tags": {
-          "duration": "longterm",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": null,
-        "summary": "在列模型已大批退出，现存型号价值有限",
-        "content": "火山方舟（豆包）协作奖励计划，授权数据采集即可免费领 Token 包。\n\n- 冷启动包：首次授权模型接入点即赠免费额度\n- 每日奖励包：按前一日用量**次日等量返还**\n- 上限：**单模型每日最高 500 万 Tokens**\n- 有效期：发放后 **30 天**，到期清零\n\n领取步骤：\n\n1. 打开 [协作奖励计划](https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh)阅读规则\n2. 控制台开通模型并授权数据采集\n3. 「开通管理 → 协作奖励计划」查看奖励包\n\n**注意**：需授权调用数据（输入输出）用于火山引擎模型优化，敏感数据勿用；奖励包仅抵扣后付费推理；同一主体仅限一个账号参与；9/1 与 10/8 各有大批模型退出，当前在列名单以活动页为准（如 Doubao-Seed-Evolving）。",
-        "link": "https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh",
-        "publishedAt": "2026-10-12",
-        "updatedAt": "2026-11-01",
-        "affiliate": false
-      },
-      {
         "id": "xfyun-spark-small-models-free-202610",
         "title": "讯飞星火 Spark 小模型免费",
         "vendor": "讯飞星火",
@@ -698,49 +755,11 @@
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "X2.5-1.7B 长期免费，4B 限时免费",
-        "content": "讯飞星火开放平台的 Spark-X2.5 小模型开放免费调用。\n\n- Spark-X2.5-1.7B：**长期免费**调用\n- Spark-X2.5-4B：**限时免费**（截止日未公布）\n- 规格：1.7B / 4B 端侧模型，**1M 上下文**\n- 星辰 MaaS 模型广场另有多款模型可「免费领取」\n\n领取步骤：\n\n1. 打开 [讯飞星火开放平台](https://xinghuo.xfyun.cn/sparkapi)注册并实名\n2. 控制台创建应用，获取 API Key\n3. 模型名选 Spark-X2.5-1.7B 或 Spark-X2.5-4B\n\n**注意**：仅这两个小参数模型免费，旗舰 Spark-X2.5 等仍按量计费；4B 为限时活动，随时可能结束，领取需先完成实名。",
+        "summary": "X2.6-4B 限时免费，X2.5-1.7B 免费",
+        "content": "讯飞星火开放平台把两款端侧小模型放进免费档，旗舰模型仍按量计费。\n\n- Spark-X2.6-4B：**限时免费**，官方未标截止日\n- Spark-X2.5-1.7B：**免费**调用，页面未标限时\n- 规格：端侧 Dense，原生 **1M 上下文**，200+ 语言\n- 门槛：注册 + 实名，控制台建应用拿 API Key\n- 精调：两款模型的精调也标「限时免费」\n- 渠道：星辰 MaaS 广场也能「免费领取」\n\n领取步骤：\n\n1. 打开 [讯飞星火开放平台](https://xinghuo.xfyun.cn/sparkapi)注册并实名\n2. 控制台创建应用，获取 API Key\n3. 模型名填 Spark-X2.6-4B 或 Spark-X2.5-1.7B\n\n**注意**：免费只覆盖小参数端侧模型，旗舰 Spark-X2.6／X2.5 分别按 6 折、3 折计费；官网首页 4B 档已由 X2.5-4B 换成 X2.6-4B，老款是否仍免费未标注；限免无截止日，随时结束。",
         "link": "https://xinghuo.xfyun.cn/sparkapi",
         "publishedAt": "2026-10-12",
         "updatedAt": "2026-10-12",
-        "affiliate": false
-      },
-      {
-        "id": "doubao-work-30day-sub-202610",
-        "title": "豆包工作 免费领 30 天订阅",
-        "vendor": "字节跳动",
-        "category": "credits",
-        "score": 78,
-        "tags": {
-          "duration": "unknown",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": null,
-        "summary": "限时免费领 30 天标准订阅，可用豆包 2.1 Pro",
-        "content": "豆包工作（豆包专业版）限时活动，免费领 30 天标准订阅。\n\n- 权益：**30 天标准套餐**（额度为免费版 5 倍以上）\n- 可用：**豆包 2.1 Pro**、工作任务（Agent）、定时任务、Office 套件\n- 门槛：需下载**豆包工作电脑版**（约 2GB）\n- 加赠：大学生完成认证，再领 3 个月\n\n领取步骤：\n\n1. 打开 [豆包工作](https://www.doubao.com/work)下载安装电脑版\n2. 用手机号 / 微信 / 抖音登录\n3. 按客户端活动提示领取，在「设置 → 订阅与额度管理」查看到期\n\n**注意**：属限时活动，官方未公布截止日，已领过可滚动续领；标准套餐连续包月价 ¥68，30 天后继续使用需付费；免费版基础问答不受影响。用户实测（2026-10）可正常领取。",
-        "link": "https://www.doubao.com/work",
-        "publishedAt": "2026-10-12",
-        "updatedAt": "2026-10-28",
-        "affiliate": false
-      },
-      {
-        "id": "tokenharbor-haiku55-free-202610",
-        "title": "Claude Haiku 5.5 限时免费",
-        "vendor": "Token Harbor",
-        "category": "api-quota",
-        "score": 66,
-        "tags": {
-          "duration": "limited",
-          "region": "global"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-15T21:00:00+08:00",
-        "summary": "Claude Haiku 5.5 限免，10-15 截止",
-        "content": "Token Harbor 的 Claude Haiku 5.5 限时免费，标价 0。\n\n- 截止：**2026-10-15 21:00（北京时间）**\n- 规格：**1M 上下文**，支持文字、图片、文件\n- 免费档：**模型名以 :free 结尾走免费额度**，永不扣余额\n- 限速：免费账号 **60 次/分、1800 次/时**\n\n同站另有 DeepSeek V4.1 Flash、MiMo V2.6 Flash 长期免费档。\n\n领取步骤：\n\n1. 打开 [注册页](https://tokenharbor.ai/signup)用邮箱注册，免信用卡\n2. 控制台创建 API Key（thk_live_ 开头）\n3. 模型名填 claude-haiku-5.5:free\n\nBase URL 填 https://tokenharbor.ai/v1。\n\n**注意**：漏填 :free 会走付费通道扣余额；免费额度按个人 7×24 小时滚动计；免费通道数据保留需自行设置，敏感内容慎传。",
-        "link": "https://tokenharbor.ai/models?category=free",
-        "publishedAt": "2026-10-09",
-        "updatedAt": "2026-10-09",
         "affiliate": false
       },
       {
@@ -782,44 +801,6 @@
         "affiliate": false
       },
       {
-        "id": "antling-ling31flash-free-202610",
-        "title": "蚂蚁百灵 Ling-3.1-flash 限免",
-        "vendor": "蚂蚁百灵",
-        "category": "token",
-        "score": 56,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-14T23:59:59+08:00",
-        "summary": "Ling-3.1-flash 限免至 10/14，需绑支付宝",
-        "content": "蚂蚁百灵上线 Ling-3.1-flash，官方定价页标注「新一代长流程版」，限时免费 2 周。\n\n- 额度：**限免期输入/输出/缓存读取全 ¥0**\n- 时效：免费至 10/14，体验期后转正式计费\n- 协议：OpenAI 兼容，端点 api.ant-ling.com/v1\n- 同步：OpenRouter、ZenMux 同款 $0\n- 门槛：需绑定支付宝账户开通服务\n\n领取步骤：\n\n1. 打开 [API 控制台](https://chat.ant-ling.com/open)注册登录\n2. 绑定支付宝，开通百灵模型服务\n3. 创建令牌，OpenAI 格式直调 Ling-3.1-flash\n\n**注意**：签署小程序云代扣协议的账户，免费额度耗尽或体验期结束后将自动转按量付费；限免起止与细则以[定价页](https://developer.ant-ling.com/zh-CN/docs/models/price/)为准。",
-        "link": "https://developer.ant-ling.com/zh-CN/docs/models/price/",
-        "publishedAt": "2026-10-08",
-        "updatedAt": "2026-10-08",
-        "affiliate": false
-      },
-      {
-        "id": "autoclaw-fangong-chongdianli-202610",
-        "title": "AutoClaw 返工登录领 1 亿 Token",
-        "vendor": "智谱",
-        "category": "token",
-        "score": 68,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-15T23:59:59+08:00",
-        "summary": "10.8 起登录领 1 亿 Token，两日各 5000 万",
-        "content": "智谱 AutoClaw（澳龙）「国庆返工充电礼」，10 月 8 日至 15 日登录分批领 Token 与积分。\n\n- 大额日：**10.8、10.12 各领 5000 万 Token + 5000 积分**\n- 周内 VIP：每日 1000 万 Token + 1000 积分\n- 普通用户：每日 300 万 Token + 300 积分\n- VIP：AutoClaw 付费订阅或智谱 Coding Plan 用户\n- 适用：GLM-5.3-Flash，Token 额度基于其单价换算\n- 时效：活动积分当天 24:00 前有效\n\n领取步骤：\n\n1. 打开 [AutoClaw 官网](https://autoclaw.zhipuai.cn/)下载桌面端登录\n2. 10.8 起进「灵感与活动」领当日 Token 与积分\n3. 10.12 再领一轮，周内每天登录领对应档位\n\n**注意**：大额集中在 10.8 与 10.12 两天，漏领不补；细则以[官方资讯](https://autoclaw.zhipuai.cn/blog/news/national-day-token-gift/)为准。",
-        "link": "https://autoclaw.zhipuai.cn/blog/news/national-day-token-gift/",
-        "publishedAt": "2026-10-08",
-        "updatedAt": "2026-10-08",
-        "affiliate": false
-      },
-      {
         "id": "fiimeopc-register-202610",
         "title": "FiimeOPC 社区任务领 Token",
         "vendor": "FiimeOPC",
@@ -832,53 +813,15 @@
         "expired": true,
         "expiryDate": "2026-12-08T21:00:00+08:00",
         "summary": "社区任务每日合计最多5000万；Token榜累计10亿送1亿",
-        "content": "FiimeOPC（opc.fiime.cn）是面向「一人公司」创业者的社区平台，内置模型服务与 API 中转。注册本身不直接送 Token，额度来自社区任务与 Token 榜，按模型倍率计费。\n\n- 每日任务：发帖、发项目、发 AI 创意三个任务合计最多 5000 万/天\n- Token 榜：每累计使用 10 亿再送 1 亿，每周一次，最多领取 3 次\n- 注册方式：邮箱 / QQ / GitHub，需完成邮箱激活\n\n领取步骤：\n\n1. 打开 [注册页](https://opc.fiime.cn/register?invite=NE7JZHET)\n2. 邮箱或 QQ / GitHub 注册，查收激活邮件完成激活\n3. 完成社区任务或累计用量后按规则领取，工作台创建 API Key 调用\n\n**注意**：模型服务为社区自营中转，底层供应商不公开；调用按模型倍率扣减 Token，实际可用量低于名义额度；平台规模较小，勿存重要数据，额度用完即止。",
-        "link": "https://opc.fiime.cn/register?invite=NE7JZHET",
+        "content": "FiimeOPC（opc.fiime.cn）是面向「一人公司」创业者的社区平台，内置模型服务与 API 中转。注册本身不直接送 Token，额度来自社区任务与 Token 榜，按模型倍率计费。\n\n- 每日任务：发帖、发项目、发 AI 创意三个任务合计最多 5000 万/天\n- Token 榜：每累计使用 10 亿再送 1 亿，每周一次，最多领取 3 次\n- 注册方式：邮箱 / QQ / GitHub，需完成邮箱激活\n\n领取步骤：\n\n1. 打开 [注册页](https://opc.fiime.cn/register)\n2. 邮箱或 QQ / GitHub 注册，查收激活邮件完成激活\n3. 完成社区任务或累计用量后按规则领取，工作台创建 API Key 调用\n\n**注意**：模型服务为社区自营中转，底层供应商不公开；调用按模型倍率扣减 Token，实际可用量低于名义额度；平台规模较小，勿存重要数据，额度用完即止。",
+        "link": "https://opc.fiime.cn/register",
         "publishedAt": "2026-10-05",
         "updatedAt": "2026-10-22",
-        "affiliate": true
-      },
-      {
-        "id": "unisound-u2flash-free-202610",
-        "title": "云知声 U2-Flash API 限免调用",
-        "vendor": "云知声",
-        "category": "token",
-        "score": 72,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-31T23:59:59+08:00",
-        "summary": "U2-Flash 限免已结束，由 U Plan 接棒",
-        "content": "云知声 Token Hub 平台 U2-Flash 全新上线，活动期 2026.09.30-2026.10.31 限时免费无限量调用，新老用户均可。U2-Flash 主打 Agent/Coding 场景，300B 规模，512K 上下文，OpenAI/Anthropic 双协议兼容。\n\n- 额度：**限免期间调用全免**，输入/输出均 ¥0/百万 Token\n- 限制：RPM 100，TPM 1000 万，最大输出 128K\n\n领取步骤：\n\n1. 打开 [模型页](https://maas.unisound.com/model-hub/u2-flash)\n2. 注册/登录云知声 Token Hub，创建 API Key\n3. 按 OpenAI 兼容端点调用 u2-flash 模型\n\n**注意**：免费期已于 10 月 31 日结束，现由 [U Plan Free 档](https://maas.unisound.com/token-plan) 接棒（每周送积分）；自研新模型，能力待验证，以官方页面为准。",
-        "link": "https://maas.unisound.com/model-hub/u2-flash",
-        "publishedAt": "2026-10-04",
-        "updatedAt": "2026-11-01",
-        "affiliate": false
-      },
-      {
-        "id": "huawei-codearts-daily-202609",
-        "title": "华为云码道每日 1000 万 Token 已结束",
-        "vendor": "华为云",
-        "category": "token",
-        "score": 71,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-20T23:59:59+08:00",
-        "summary": "华为云码道每日 1000 万 Token 已结束",
-        "content": "华为云码道 CodeArts「码力续航计划」每日 1000 万免费 Token，已于 2026 年 10 月 20 日结束，官方规则文档同步下线。\n\n- 状态：每日 1000 万 Token 福利已收尾\n- 模型：原含 DeepSeek V4.1 Flash 等四款福利位\n- 凭证：华为云开发者学堂帖确认 10-20 结束\n- 迁移：每日签到 1000 积分仍有效，见独立条目\n\n**注意**：本条目为历史存档；现行福利请看「华为云码道每日签到 1000 积分」；细则以华为云官方页为准。",
-        "link": "https://devcloud.cn-north-4.huaweicloud.com/chat",
-        "publishedAt": "2026-09-30",
-        "updatedAt": "2026-10-26",
         "affiliate": false
       },
       {
         "id": "atria-tokenplan-202609",
-        "title": "Atria API 四款模型限免",
+        "title": "Atria API 注册送墨点可抵模型调用",
         "vendor": "上海AI实验室",
         "category": "api-quota",
         "score": 72,
@@ -888,8 +831,8 @@
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "书生-S2 等 4 款限免，OpenAI 协议直连",
-        "content": "上海AI实验室开源 744B 模型 Atria Dawn，配套 TokenPlan 对外公示四款模型限时免费，价格全 0。\n\n- 免费：**Agents-A1、Atria-Dawn、Sage-A1.5、书生-S2**\n- 收费：DeepSeek、GLM、Kimi 等 6 款按墨点计费\n- 协议：OpenAI / Anthropic 兼容，可接编码工具\n- 规格：Atria-Dawn、Sage-A1.5 为 512K，另两款 256K\n\n领取步骤：\n\n1. 打开 [TokenPlan 控制台](https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0)注册\n2. 创建 API Key（10 个上限，共享额度限速）\n3. Base URL 用控制台展示的网关地址\n\n**注意**：限时免费无截止公示；Sage-A1.5 站内标 New 属新上架；Atria-Dawn 仅纯文本，其余三款支持图像。",
+        "summary": "每周 5 万墨点，每 5 小时再送 1 万",
+        "content": "上海AI实验室 TokenPlan（书生·端砚），注册后赠送墨点，可抵扣站内模型调用。\n\n- 赠送：**每周 5 万墨点 + 每 5 小时 1 万墨点**（实测）\n- 可用：站内 11 款模型，含 Atria-Dawn、书生-S2\n- 现价：输入 4～13000、输出 16～68000 墨点\n- 协议：OpenAI / Anthropic 兼容，可接编码工具\n\n使用步骤：\n\n1. 打开 [TokenPlan 控制台](https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0)注册\n2. 创建 API Key（10 个上限，共享额度限速）\n3. Base URL 用控制台展示的网关地址\n\n**注意**：赠送额度为实测，官方未公示规则，以控制台为准；站内模型价差大，贵的（如 GLM、Kimi）消耗快。",
         "link": "https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0",
         "publishedAt": "2026-09-19",
         "updatedAt": "2026-10-29",
@@ -897,19 +840,19 @@
       },
       {
         "id": "qoder-daily-credits-202609",
-        "title": "Qoder 每日领 100 Credits",
+        "title": "Qoder 新用户注册送 300 Credits",
         "vendor": "阿里云 Qoder",
         "category": "credits",
-        "score": 76,
+        "score": 55,
         "tags": {
           "duration": "longterm",
           "region": "cn"
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "每日登录领 100 通用 Credits，可累积",
-        "content": "Qoder「每日登录有礼」长期奖励，官方公告暂无结束时间，每天可领一份通用额度。\n\n- 额度：**每日登录领 100 通用 Credits**\n- 时效：自领取起 30 天有效，未用完可累积\n- 领取：每天 10:00 开放新一轮，每账号一轮一次\n- 到账：计入 Add-on Credits，不改变订阅档位\n- 范围：国际版与 CN 版新老个人用户，含免费用户\n- 可用端：Qoder、IDE、JetBrains 插件、CLI 等\n\n领取步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/)下载桌面端登录\n2. 左下角用量面板 → 礼物图标领当日奖励\n3. 每天 10:00 后记得回来再领，漏领不补\n\n**注意**：未到期的额度可以累积，今天没用完也能留到后面用；细则以[官方公告](https://mp.weixin.qq.com/s/8hl-9hfkyLmnBuQOKGE5zQ)为准。",
-        "link": "https://qoder.cn/activities",
+        "summary": "新人注册领 300 Credits，2 周免费试用",
+        "content": "Qoder CN 新用户注册即得 **300 Credits**，另有 **2 周免费试用**，免费注册、无需绑卡（官方活动页口径，2026-11 核实）。\n\n- 额度：**新人一次性 300 Credits**\n- 附加：**2 周免费试用**，可体验完整功能\n- 门槛：注册免费，中国大陆个人用户\n- 用途：Qoder CN 全系产品通用（桌面端、IDE、插件、CLI、网页版等）\n\n领取步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/)点击「立即注册」\n2. 用手机号或账号完成注册，300 Credits 自动到账\n3. 需要时可在客户端左下角用量面板查看余额\n\n**注意**：原「每日登录领 100 Credits」已下线（官方活动页改为订阅用户专属，免费版不再显示该入口）；官方文档页仍可访问但口径已变，以客户端实际为准。",
+        "link": "https://qoder.cn/",
         "publishedAt": "2026-09-18",
         "updatedAt": "2026-10-20",
         "affiliate": false
@@ -921,16 +864,16 @@
         "category": "credits",
         "score": 74,
         "tags": {
-          "duration": "unknown",
+          "duration": "limited",
           "region": "cn"
         },
-        "expired": false,
-        "expiryDate": null,
-        "summary": "匿名模型每日免费，CN 版与国际版客户端都能用",
-        "content": "Qoder 的匿名模型 Qoduck 于 11 月 7 日上架，身份暂不公布，CN 版与国际版同步开放限时每日免费额度。\n\n- 额度：**每日一定次数免费**，付费用户次数更多\n- 计费：额度内系数 **0.0×**，思考拉满也免费\n- 额度外：继续用按 **0.5×** 扣 Credits，次日恢复\n- 入口：**CN／国际版客户端**都能选，IDE、插件、CLI 暂不支持\n- 人群：个人用户含会员卡用户；团队版、企业版看不到该模型\n\n使用步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/activities)下载 CN 版客户端登录\n2. 客户端更新到最新版，模型选择器里选 **Qoduck**\n3. 直接对话或跑 Agent 任务，免费额度内不扣 Credits\n\n**注意**：无需领取，选中即生效；国际版客户端同样能选到；活动结束时间未定，会提前公告；模型身份未知，公司代码、客户数据、未公开方案别往里放。",
+        "expired": true,
+        "expiryDate": "2026-11-11T10:00:00+08:00",
+        "summary": "匿名模型每日免费，官方 11/11 10:00 已结束",
+        "content": "Qoder 的匿名模型 Qoduck 于 11 月 7 日上架，身份始终未公布，CN 版与国际版曾同步开放限时每日免费额度，官方现已结束活动、模型下线。\n\n- 额度：**每日一定次数免费**，付费用户次数更多\n- 计费：额度内系数 **0.0×**，思考拉满也免费\n- 额度外：继续用按 **0.5×** 扣 Credits，次日恢复\n- 入口：**CN／国际版客户端**都能选，IDE、插件、CLI 不支持\n- 人群：个人用户含会员卡用户；团队版、企业版看不到该模型\n\n原步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/activities)下载 CN 版客户端登录\n2. 客户端更新到最新版，模型选择器里选 **Qoduck**\n3. 直接对话或跑 Agent 任务，免费额度内不扣 Credits\n\n**注意**：活动于 2026 年 11 月 11 日 10:00（UTC+8）结束，Qoduck 已下线，需切换到其他模型；模型身份未知，历史对话别放公司代码与客户数据。",
         "link": "https://qoder.cn/activities",
         "publishedAt": "2026-11-07",
-        "updatedAt": "2026-11-07",
+        "updatedAt": "2026-11-11",
         "affiliate": false
       },
       {
@@ -957,18 +900,18 @@
         "title": "商汤小浣熊每日免费 300 积分",
         "vendor": "商汤小浣熊",
         "category": "credits",
-        "score": 75,
+        "score": 77,
         "tags": {
           "duration": "longterm",
           "region": "cn"
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "每日登录领 300 积分，新人再得 6000 一年有效",
-        "content": "商汤小浣熊是商汤出品的 AI 办公助手，覆盖网页、桌面与移动三端，个人免费版长期每日送积分（用户实测 2026-09）。\n\n- 额度：**每日登录 300 积分**，24:00 清零不累计\n- 新人礼：注册+桌面登录各 3000，一年有效\n- 模型：Kimi K3、GLM 5.3、GLM 5.3 Flash\n- 另含：DeepSeek V4.1 Flash（0.25 倍）\n- 功能：数据分析、PPT、任务规划等办公场景\n\n领取步骤：\n\n1. 打开 [官网](https://xiaohuanxiong.com/)注册登录，每日积分自动发放\n2. 下载桌面端并登录，额外领 3000 积分\n3. 对话里选模型直接用，积分自动抵扣\n\n**注意**：免费版仅限标准模型，名单以产品内为准。",
+        "summary": "每日 300 积分改为手动领，逾期作废",
+        "content": "商汤小浣熊是商汤出品的 AI 办公助手，覆盖网页、桌面与移动三端，个人免费版长期每日送积分。\n\n- 额度：**每日 300 积分**，需**当天手动领取**，逾期作废不补发\n- 领取：每日积分弹窗点「领取积分」，或「资源用量」-「积分明细」\n- 有效期：领取后 **7 天**（含当天，至第 6 天 24:00）\n- 新版加赠：老用户回馈、注册、桌面端登录**最高 6000 积分**\n- 新人任务：完成最高可领 12000 积分\n- 模型：Kimi K3、GLM 5.3、GLM 5.3 Flash\n\n领取步骤：\n\n1. 打开 [小浣熊官网](https://xiaohuanxiong.com/)登录，客户端升级到支持领取的版本\n2. 在每日积分弹窗点「领取积分」，完成验证即到账\n3. 关了弹窗也能领：「设置」-「资源用量」-「积分明细」点「领取每日积分」\n\n**注意**：**2026-12-09 起由自动发放改为手动领取**，每天 24:00 前不领即失效；免费版仅限标准模型。",
         "link": "https://xiaohuanxiong.com/",
         "publishedAt": "2026-09-17",
-        "updatedAt": "2026-10-21",
+        "updatedAt": "2026-12-08",
         "affiliate": false
       },
       {
@@ -983,11 +926,11 @@
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "注册领 Key，免费池现挂 11 款模型",
-        "content": "AMD TokenFactory（Beta）免费开放一批公有模型，注册发 Key、免绑卡、OpenAI / Anthropic 双协议。\n\n- 模型：官方负载接口现列 **11 款免费**\n- 主力：**DeepSeek-V4 / V4.1-Flash**、Qwen3.8-27B\n- 另含 **GLM-5.3-Flash**、Gemma-4-31B、MiMo-V2.6\n- 轻量：MiniCPM5-2B、MiniCPM-V-4.7\n- 接口：developer.amd.com.cn/radeon/api/v1\n- 门槛：无需绑卡，Beta 期免费\n\n领取步骤：\n\n1. 打开 [TokenFactory 页](https://developer.amd.com.cn/radeon/tokenfactory)注册登录\n2. 在「Public Free Model APIs」开模型卡片\n3. 复制弹窗内 API Key，全模型通用\n\n**注意**：免费池常年满载（热门款 90%+ 负载），要排队；清单与限额随时调整。",
+        "summary": "注册领 Key，免费池常驻多款模型",
+        "content": "AMD TokenFactory（Beta）免费开放一批公有模型，注册发 Key、免绑卡、OpenAI / Anthropic 双协议。\n\n- 模型：官方「Public Free Model APIs」常驻一批免费模型\n- 主力：**DeepSeek-V4 / V4.1-Flash**、Qwen3.8-27B\n- 另含 **GLM-5.3-Flash**、Gemma-4-31B、MiMo-V2.6\n- 接口：developer.amd.com.cn/radeon/api/v1\n- 门槛：无需绑卡，Beta 期免费\n\n领取步骤：\n\n1. 打开 [TokenFactory 页](https://developer.amd.com.cn/radeon/tokenfactory)注册登录\n2. 在「Public Free Model APIs」开模型卡片\n3. 复制弹窗内 API Key，全模型通用\n\n**注意**：免费池常年满载（热门款 90%+ 负载），要排队；清单与限额随时调整。",
         "link": "https://developer.amd.com.cn/radeon/tokenfactory",
         "publishedAt": "2026-09-16",
-        "updatedAt": "2026-09-16",
+        "updatedAt": "2026-11-19",
         "affiliate": false
       },
       {
@@ -1067,25 +1010,6 @@
         "affiliate": false
       },
       {
-        "id": "wx-miniapp-contest-2026",
-        "title": "小程序大赛送 10 亿 Token",
-        "vendor": "微信",
-        "category": "token",
-        "score": 82,
-        "tags": {
-          "duration": "limited",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": "2026-10-17T23:59:59+08:00",
-        "summary": "Token 权益已停发，大赛报名与提报仍至 10 月 17 日",
-        "content": "2026 微信小程序开发大赛 7 月 17 日在 WAIC 官宣启动，主题「与 AI 共生」，面向全球开发者，个人即可报名。其原参赛权益中最实用的一项——报名审核通过后邮件领取 **Coding Plan Token 10 亿额度**——**已于 9 月停止发放**，本条据此下架。\n\n- 原权益：报名审核通过后邮件领 10 亿 Coding Plan Token\n- 现状：Token 已停止发放，现在报名不再赠送\n- 奖金：49 万元奖金池，一等奖 10 万\n\n大赛时间线：\n\n1. 启动报名 7 月 17 日，提报截止 10 月 17 日\n2. 线上初审 10 月 28 日，决赛 11 月\n\n**注意**：本条因 Token 停发下架，为 Token 而来请勿报名；只关注大赛本身可照常参赛，细则以[大赛官网](https://contest.weixin.qq.com/eventDetails?id=4598379302114656257)为准。",
-        "link": "https://contest.weixin.qq.com/eventDetails?id=4598379302114656257",
-        "publishedAt": "2026-09-09",
-        "updatedAt": "2026-10-13",
-        "affiliate": false
-      },
-      {
         "id": "xunfei-loomy-202609",
         "title": "讯飞 Loomy 每日送 5000 积分",
         "vendor": "讯飞 Loomy",
@@ -1162,38 +1086,19 @@
         "affiliate": false
       },
       {
-        "id": "qiniu-ai-inference-202608",
-        "title": "七牛云 AI 推理注册领 300 万 Token",
-        "vendor": "七牛云",
-        "category": "token",
-        "score": 35,
-        "tags": {
-          "duration": "longterm",
-          "region": "cn"
-        },
-        "expired": false,
-        "expiryDate": null,
-        "summary": "注册领 300 万 Token，企业认证再领 1200 万",
-        "content": "七牛云 AI 大模型平台注册福利，一个 API Key 调用多家模型。\n\n- 额度：**新用户专享 300 万 Token**\n- 企业认证：再领 1200 万 Token\n- 覆盖 50+ 模型：DeepSeek-V4、Kimi K3\n- 另含 GLM-5.2、MiniMax 等\n\n使用步骤：\n\n1. 打开七牛云 AI 平台注册登录，领取 300 万 Token\n2. 到控制台创建 API Key\n3. 完成企业认证后可再领 1200 万 Token\n\n**注意**：免费额度与模型名单以官方页面为准。",
-        "link": "https://www.qiniu.com/",
-        "publishedAt": "2026-08-31",
-        "updatedAt": "2026-08-31",
-        "affiliate": false
-      },
-      {
         "id": "monkeycode-free-tier-202608",
-        "title": "MonkeyCode 免费档每日 10M Token",
+        "title": "MonkeyCode 送 5000 积分",
         "vendor": "长亭 MonkeyCode",
-        "category": "token",
-        "score": 68,
+        "category": "credits",
+        "score": 55,
         "tags": {
           "duration": "longterm",
           "region": "cn"
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "¥0 永久免费档每天 10M Token，仅限平台内使用",
-        "content": "长亭科技出品的在线 AI 编程开发平台，免费档长期可用。\n\n- 额度：**¥0 永久免费，每天 10M Token**\n- 环境：云开发环境 1C / 4G、1 个任务并发，浏览器即用\n- 攒额度：每日签到 100 积分，邀请 1 位新用户 +5000 积分\n- 模型：内置 GLM、Kimi、MiniMax、Qwen、DeepSeek 等\n- 免费档：仅基础模型可用\n\n使用步骤：\n\n1. 打开 [MonkeyCode 官网](https://monkeycode-ai.com/)注册\n2. 控制台创建开发任务，每日额度自动到账\n3. 每日签到与邀请好友攒积分\n\n**注意**：额度仅限 MonkeyCode 平台内使用，不可导出或用于 API；免费档限基础模型范围与单任务并发；平台 GitHub 开源（AGPLv3），规则以官网为准。",
+        "summary": "注册送 5000 积分，签到 100 分/天仍在",
+        "content": "长亭科技 AI 编程平台，11 月 11 日起基础档取消每日额度。\n\n- 注册：新用户一次性赠 **5000 积分**\n- 签到：每日 100 积分，长期有效不清空\n- 邀请：每人 5000 积分，上限 10 人 / 5 万积分\n- 额度变化：基础档每日 10M 专属模型额度已取消\n- 基础模型：不扣积分，官方称永久免费（以控制台标记为准）\n- 积分用途：调专业/旗舰模型、联网搜索等工具\n- 升级：专业 ¥99/月每天 100M，旗舰 ¥499/月每天 300M\n- 环境：1 任务并发，云开发环境 1C / 4G\n\n领取步骤：\n\n1. 打开 [MonkeyCode 官网](https://monkeycode-ai.com/)注册\n2. 在钱包页确认 5000 积分到账\n3. 每天签到领 100 积分，积分账单看消耗\n\n**注意**：取消的是每日专属模型额度，基础模型仍免费用；专业、旗舰档额度与权益不变；仅限平台内使用，不可导出 API，规则以官网为准。",
         "link": "https://monkeycode-ai.com/",
         "publishedAt": "2026-08-31",
         "updatedAt": "2026-09-04",
@@ -1216,25 +1121,6 @@
         "link": "https://platform.agnes-ai.com",
         "publishedAt": "2026-08-31",
         "updatedAt": "2026-08-31",
-        "affiliate": false
-      },
-      {
-        "id": "zhipu-glm47flash-free-202608",
-        "title": "智谱 GLM-4.7-Flash 永久免费",
-        "vendor": "智谱",
-        "category": "api-quota",
-        "score": 45,
-        "tags": {
-          "duration": "longterm",
-          "region": "cn"
-        },
-        "expired": true,
-        "expiryDate": null,
-        "summary": "官方免费档：200K 上下文 / 128K 输出，高峰可用性差",
-        "content": "智谱 BigModel 官方免费档文本模型，官方定价页标注免费。\n\n- 额度：**输入 / 输出均免费**，官方长期档\n- 参数：200K 上下文，最大输出 128K\n- 支持：深度思考、MCP 工具调用、Agent 编码\n- 同系列：GLM-4.6V-Flash（视觉）同免费\n\n领取步骤：\n\n1. 打开 [BigModel 开放平台](https://open.bigmodel.cn/)注册\n2. 控制台创建 API Key，调用 `glm-4.7-flash`\n\n**注意**：免费档有速率 / 并发限制，高频建议升付费档；上一代 GLM-4.5-Flash 已下线，请求自动路由至本模型；细则以[官方定价页](https://open.bigmodel.cn/pricing)为准。\n\n**可用性提醒**：由于使用人数众多，该模型高峰期可用性较差，请求可能频繁失败，对稳定性有要求的场景建议选付费模型。",
-        "link": "https://open.bigmodel.cn/",
-        "publishedAt": "2026-08-31",
-        "updatedAt": "2026-10-31",
         "affiliate": false
       },
       {
@@ -1401,8 +1287,8 @@
         },
         "expired": false,
         "expiryDate": null,
-        "summary": "每日签到领 100 积分，月最高 3100，新人送 4000",
-        "content": "TRAE（TraeWork 与 TraeCode 已于 2026-10-09 合并）每日签到福利，长期有效。\n\n- 签到：免费用户**每日 100 积分**，会员**每日 200 积分**\n- 月累计：按 31 天计，免费最高 3100 积分\n- 新人：注册一次性送 **4000 积分**，有效期 31 天\n- 另有：每月登录送 500，邀请新用户双方各 500\n- 积分类型：**会员积分**（订阅/增购）与**奖励积分**（活动获取），全平台通用\n\n签到步骤：\n\n1. 打开 [TRAE 官网](https://www.trae.cn/)注册并登录\n2. 点击头像，在菜单中选择「签到」\n3. 每日签到即可领取积分\n\n**注意**：积分有效期为 31 个自然日，多类积分并存时优先消耗最快到期者；仅调用内置模型消耗积分，自定义模型不扣；细则以[官方计费文档](https://docs.trae.cn/ide_plans-and-billing)为准。",
+        "summary": "每日签到领 100 积分，月最高 3100，新人送 1500",
+        "content": "TRAE（TraeWork 与 TraeCode 已于 2026-10-09 合并）每日签到福利，长期有效。\n\n- 签到：免费用户**每日 100 积分**，会员**每日 200 积分**\n- 月累计：按 31 天计，免费最高 3100 积分\n- 新人：注册一次性送 **1500 积分**，有效期 31 天\n- 另有：每月登录送 500，邀请新用户双方各 500\n- 积分类型：**会员积分**（订阅/增购）与**奖励积分**（活动获取），全平台通用\n\n签到步骤：\n\n1. 点击「去领取」注册并登录\n2. 点击头像，在菜单中选择「签到」\n3. 每日签到即可领取积分\n\n**注意**：积分有效期为 31 个自然日，多类积分并存时优先消耗最快到期者；仅调用内置模型消耗积分，自定义模型不扣；细则以[官方计费文档](https://docs.trae.cn/ide_plans-and-billing)为准。",
         "link": "https://www.trae.cn/",
         "publishedAt": "2026-08-30",
         "updatedAt": "2026-10-13",
@@ -1426,16 +1312,54 @@
         "publishedAt": "2026-08-30",
         "updatedAt": "2026-08-30",
         "affiliate": false
+      },
+      {
+        "id": "workbuddy-hy4-flash-free-202611",
+        "title": "WorkBuddy Hy4 flash 限免",
+        "vendor": "WorkBuddy",
+        "category": "credits",
+        "score": 59,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": "2026-12-31T23:59:59+08:00",
+        "summary": "Hy4 flash 限免至 12 月底，每日送免费额度",
+        "content": "腾讯混元 Hy4 flash 于 11 月 16 日上线，WorkBuddy 国内版与国际版同步首发，端内限时免费，现延长到 12 月底。\n\n- 时间：11-16 起至 **12-31** 23:59（北京时间）\n- 计费：消耗速度 **0.00x**，每日免费额度内不扣积分\n- 定位：更轻量、更高效的日常主力，适合办公等高频场景\n- 规格：224B 总参数、激活 12B，多模态 1M 上下文\n- 触顶：可消耗积分继续用，页面会提示额度重置时间\n\n领取步骤：\n\n1. 打开 [WorkBuddy](https://www.workbuddy.cn/events/invite?inviteCode=9k2j6pspbtl10) 注册并下载客户端\n2. 输入框下方模型选择器选「Hy4 flash 限时免费」\n3. 确认消耗速度显示 **0.00x** 再开跑\n\n**注意**：生图、生视频会切到多模态模型按正常规则扣积分；上下文窗口客户端最高 960K（模型支持 1M）；额度与倍率以客户端实显为准。",
+        "link": "https://www.workbuddy.cn/events/invite?inviteCode=9k2j6pspbtl10",
+        "publishedAt": "2026-11-16",
+        "updatedAt": "2026-11-16",
+        "affiliate": true
+      },
+      {
+        "id": "teleai-xing41-10b-202612",
+        "title": "天翼 AI 领 10 亿 Token",
+        "vendor": "天翼 AI 开放平台",
+        "category": "token",
+        "score": 68,
+        "tags": {
+          "duration": "limited",
+          "region": "cn"
+        },
+        "expired": false,
+        "expiryDate": "2026-12-15T23:59:59+08:00",
+        "summary": "10 亿 Token 限时领，12 月 15 日截止",
+        "content": "天翼 AI 开放平台随 Xing4.1-Preview 上线推出限时领券，0 元换原价 999 元的 10 亿 Token 资源包。\n\n- 额度：**10 亿 Token**，仅限 Xing4.1-Preview 调用\n- 适用模型：285B 稀疏 MoE，17B 激活，原生 1M 上下文\n- 领取期限：**2026-11-27 至 12-15**，每账号限领一次\n- 时效：领券后 **10 天内**核销，逾期券作废\n\n领取步骤：\n\n1. 打开 [活动页](https://console.teleai.com.cn/model-service-web/coupon) 登录\n2. 领取「Xing4.1-Preview 10 亿 Token 抵扣券」\n3. 到订单页用券 0 元开通资源包，核销后额度到账\n\n**注意**：券需在 12 月 15 日前领取、领后 10 天内核销；额度只能调 Xing4.1-Preview，核销前留意关闭后付费，避免超额扣费。",
+        "link": "https://console.teleai.com.cn/model-service-web/coupon",
+        "publishedAt": "2026-12-06",
+        "updatedAt": "2026-12-06",
+        "affiliate": false
       }
     ]
   },
   "models": {
-    "dataUpdatedAt": "2026-12-08T14:35:01Z",
+    "dataUpdatedAt": "2026-12-11T03:51:45Z",
     "rankings": {
       "source": "artificial-analysis",
       "sourceUrl": "https://artificialanalysis.ai/",
       "indexVersion": "5",
-      "updatedAt": "2026-12-08T14:35:01Z",
+      "updatedAt": "2026-12-11T03:51:45Z",
       "intelligence": [
         {
           "modelId": "claude-fable-5-2",
@@ -1448,7 +1372,7 @@
           "rank": 2
         },
         {
-          "modelId": "gpt-6-2-astra-xhigh",
+          "modelId": "gpt-6-2-astra",
           "score": 62,
           "rank": 3
         },
@@ -1543,52 +1467,203 @@
           "rank": 21
         },
         {
+          "modelId": "muse-ember-1-1",
+          "score": 41,
+          "rank": 22
+        },
+        {
           "modelId": "step-5",
           "score": 40,
-          "rank": 22
+          "rank": 23
         },
         {
           "modelId": "amazon-ergo",
           "score": 38,
-          "rank": 23
+          "rank": 24
         },
         {
           "modelId": "claude-haiku-5-5",
           "score": 37,
-          "rank": 24
+          "rank": 25
         },
         {
           "modelId": "muse-spark-1-3",
           "score": 37,
-          "rank": 25
+          "rank": 26
         },
         {
           "modelId": "muse-ember",
           "score": 36,
-          "rank": 26
+          "rank": 27
         },
         {
           "modelId": "grok-4-7-high",
           "score": 35,
-          "rank": 27
+          "rank": 28
         },
         {
           "modelId": "tencent-hy4",
           "score": 35,
-          "rank": 28
+          "rank": 29
         },
         {
           "modelId": "qwen3-8-max",
           "score": 34,
-          "rank": 29
-        },
-        {
-          "modelId": "ling-3-2-flash",
-          "score": 33,
           "rank": 30
         }
       ],
-      "coding": []
+      "coding": [
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 73,
+          "rank": 1
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 67,
+          "rank": 2
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 67,
+          "rank": 3
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 65,
+          "rank": 4
+        },
+        {
+          "modelId": "gemini-4-carbon",
+          "score": 65,
+          "rank": 5
+        },
+        {
+          "modelId": "gpt-6-astra",
+          "score": 62,
+          "rank": 6
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 61,
+          "rank": 7
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 60,
+          "rank": 8
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 59,
+          "rank": 9
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 59,
+          "rank": 10
+        },
+        {
+          "modelId": "claude-fable-5-1-xhigh",
+          "score": 57,
+          "rank": 11
+        },
+        {
+          "modelId": "gemini-4-argon",
+          "score": 57,
+          "rank": 12
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 55,
+          "rank": 13
+        },
+        {
+          "modelId": "muse-wonder-full",
+          "score": 55,
+          "rank": 14
+        },
+        {
+          "modelId": "claude-opus-5",
+          "score": 51,
+          "rank": 15
+        },
+        {
+          "modelId": "kimi-k3-1-pro",
+          "score": 51,
+          "rank": 16
+        },
+        {
+          "modelId": "minimax-m4",
+          "score": 51,
+          "rank": 17
+        },
+        {
+          "modelId": "muse-wonder",
+          "score": 50,
+          "rank": 18
+        },
+        {
+          "modelId": "qwen4-max",
+          "score": 50,
+          "rank": 19
+        },
+        {
+          "modelId": "gpt-6-sol",
+          "score": 49,
+          "rank": 20
+        },
+        {
+          "modelId": "glm-5-4",
+          "score": 48,
+          "rank": 21
+        },
+        {
+          "modelId": "step-5",
+          "score": 48,
+          "rank": 22
+        },
+        {
+          "modelId": "muse-ember-1-1",
+          "score": 46,
+          "rank": 23
+        },
+        {
+          "modelId": "muse-spark-1-3",
+          "score": 44,
+          "rank": 24
+        },
+        {
+          "modelId": "amazon-ergo",
+          "score": 43,
+          "rank": 25
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "score": 43,
+          "rank": 26
+        },
+        {
+          "modelId": "grok-4-7-high",
+          "score": 42,
+          "rank": 27
+        },
+        {
+          "modelId": "muse-ember",
+          "score": 42,
+          "rank": 28
+        },
+        {
+          "modelId": "tencent-hy4",
+          "score": 41,
+          "rank": 29
+        },
+        {
+          "modelId": "gemini-3-8-flash",
+          "score": 39,
+          "rank": 30
+        }
+      ]
     },
     "models": [
       {
@@ -1601,7 +1676,7 @@
         "outputCost": 3.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/amazon-ergo",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "claude-fable-5-1-xhigh",
@@ -1613,7 +1688,7 @@
         "outputCost": 50.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1-xhigh",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "claude-fable-5-2",
@@ -1625,7 +1700,7 @@
         "outputCost": 40.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "claude-haiku-5-5",
@@ -1637,7 +1712,7 @@
         "outputCost": 0.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "claude-opus-5",
@@ -1649,7 +1724,7 @@
         "outputCost": 25.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "claude-opus-5-5",
@@ -1661,7 +1736,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "claude-sonnet-5-5",
@@ -1673,7 +1748,19 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      },
+      {
+        "id": "gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash",
+        "vendor": "Google",
+        "aaId": "8a999846-4c1d-4ce7-a8b7-1310a7166fd7",
+        "releasedAt": "2026-09-02",
+        "inputCost": 0.75,
+        "outputCost": 3.75,
+        "priceSource": "artificial-analysis",
+        "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash",
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gemini-4-argon",
@@ -1685,7 +1772,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gemini-4-carbon",
@@ -1697,7 +1784,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gemini-4-hydrogen",
@@ -1709,7 +1796,7 @@
         "outputCost": 7.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gemini-4-neon",
@@ -1721,7 +1808,7 @@
         "outputCost": 15.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "glm-5-4",
@@ -1733,7 +1820,7 @@
         "outputCost": 4.4,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gpt-6-1-sol",
@@ -1745,7 +1832,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gpt-6-1-terra",
@@ -1757,19 +1844,19 @@
         "outputCost": 5.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
-        "id": "gpt-6-2-astra-xhigh",
+        "id": "gpt-6-2-astra",
         "name": "GPT-6.2 Astra",
         "vendor": "OpenAI",
-        "aaId": "592572d5-f789-4106-abbc-fadf2206d10b",
+        "aaId": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
         "releasedAt": "2026-11-17",
         "inputCost": 8.0,
         "outputCost": 40.0,
         "priceSource": "artificial-analysis",
-        "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gpt-6-2-sol",
@@ -1781,7 +1868,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gpt-6-astra",
@@ -1793,7 +1880,7 @@
         "outputCost": 50.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "gpt-6-sol",
@@ -1805,7 +1892,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "grok-4-7-high",
@@ -1817,7 +1904,7 @@
         "outputCost": 6.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/grok-4-7-high",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "kimi-k3-1-pro",
@@ -1829,19 +1916,7 @@
         "outputCost": 10.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
-      },
-      {
-        "id": "ling-3-2-flash",
-        "name": "Ling 3.2 Flash",
-        "vendor": "InclusionAI",
-        "aaId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
-        "releasedAt": "2026-12-05",
-        "inputCost": 0.075,
-        "outputCost": 0.22,
-        "priceSource": "artificial-analysis",
-        "priceSourceUrl": "https://artificialanalysis.ai/models/ling-3-2-flash",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "minimax-m4",
@@ -1853,7 +1928,7 @@
         "outputCost": 3.1,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "muse-ember",
@@ -1865,7 +1940,19 @@
         "outputCost": 0.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/muse-ember",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      },
+      {
+        "id": "muse-ember-1-1",
+        "name": "Muse Ember 1.1",
+        "vendor": "Meta",
+        "aaId": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+        "releasedAt": "2026-12-08",
+        "inputCost": 0.07,
+        "outputCost": 0.35,
+        "priceSource": "artificial-analysis",
+        "priceSourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1",
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "muse-spark-1-3",
@@ -1877,7 +1964,7 @@
         "outputCost": 4.25,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "muse-wonder",
@@ -1889,7 +1976,7 @@
         "outputCost": 20.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "muse-wonder-full",
@@ -1913,7 +2000,7 @@
         "outputCost": 6.0,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "qwen4-max",
@@ -1925,7 +2012,7 @@
         "outputCost": 4.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "step-5",
@@ -1937,7 +2024,7 @@
         "outputCost": 2.7,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/step-5",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       },
       {
         "id": "tencent-hy4",
@@ -1949,7 +2036,7 @@
         "outputCost": 2.5,
         "priceSource": "artificial-analysis",
         "priceSourceUrl": "https://artificialanalysis.ai/models/tencent-hy4",
-        "priceUpdatedAt": "2026-12-08T14:35:01Z"
+        "priceUpdatedAt": "2026-12-11T03:51:45Z"
       }
     ],
     "plans": [
@@ -2017,38 +2104,43 @@
         ],
         "models": [
           "Claude Haiku 4.5",
-          "Claude Opus 4.7",
+          "Claude Haiku 5.5",
           "Claude Opus 4.8",
-          "Claude Opus 4.8 (fast mode) (preview)",
-          "Claude Opus 5",
+          "Claude Opus 5.5",
           "Claude Fable 5",
           "Claude Fable 5.1",
+          "Claude Fable 5.2",
           "Claude Sonnet 4.6",
-          "Claude Sonnet 5",
-          "Gemini 3.5 Flash",
-          "Gemini 3.6 Flash",
-          "Gemini 3.7 Flash",
+          "Claude Sonnet",
+          "Claude Sonnet 5.5",
           "Gemini 3.8 Flash",
-          "GPT-5 mini",
+          "Gemini 4 Argon",
+          "Gemini 4 Carbon",
+          "Gemini 4 Hydrogen",
+          "Gemini 4 Neon",
           "GPT-5.3-Codex",
-          "GPT-5.4",
-          "GPT-5.4 mini",
           "GPT-5.4 nano",
-          "GPT-5.5",
           "GPT-5.6 Luna",
           "GPT-5.6 Sol",
-          "GPT-5.6 Terra",
           "GPT-6 Astra",
+          "GPT-6 Luna",
+          "GPT-6 Sol",
+          "GPT-6.1 Sol",
+          "GPT-6.1 Terra",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
           "Grok 4.5",
           "Grok 4.6",
-          "Kimi K2.7 Code",
+          "Grok 4.7",
           "Kimi K3",
-          "MAI-Code-1.1-Flash"
+          "MAI-Code-1.1-Flash",
+          "MAI Code",
+          "MAI Code 2 Flash"
         ],
         "status": "available",
         "source": "official",
         "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans",
-        "updatedAt": "2026-09-29",
+        "updatedAt": "2026-12-11",
         "checkMethod": "auto"
       },
       {
@@ -2060,7 +2152,7 @@
         "group": "domestic",
         "tagline": "5 小时与每周双周期积分，支持 6 款编程工具",
         "highlights": [
-          "GLM-5.3 与 GLM-5.3-Flash 全档可用",
+          "GLM-5.4 / GLM-5.3 与 Flash 全档可用",
           "5 小时与每周双周期积分",
           "非高峰时段积分 5 折",
           "支持 ZCode / Claude Code 等 20+ 编程工具"
@@ -2116,13 +2208,14 @@
           }
         ],
         "models": [
+          "GLM-5.4",
           "GLM-5.3",
           "GLM-5.3-Flash"
         ],
         "status": "available",
         "source": "official",
         "sourceUrl": "https://docs.bigmodel.cn/cn/coding-plan/overview",
-        "updatedAt": "2026-10-08",
+        "updatedAt": "2026-12-11",
         "checkMethod": "auto"
       },
       {
@@ -2202,19 +2295,24 @@
       },
       {
         "id": "opencode-go-plan",
+        "rank": 1,
+        "rankBasis": "$10 换 $60 等值额度、18 款开源模型可自带 key",
         "vendor": "OpenCode",
         "product": "OpenCode Go",
         "group": "overseas",
-        "tagline": "每月 $10，可搭配任意编程 Agent 使用",
+        "tagline": "每月 $10 起，提供 Go 与 Go Plus 两档开放权重模型订阅",
         "highlights": [
-          "单档 $10/月",
-          "官方页列出 28 个模型",
-          "额度按模型分配",
-          "可充值、随时取消"
+          "Go $10/月、Go Plus $40/月",
+          "官方页列出 30 个模型",
+          "支持 OpenCode / Claude Code / Codex / Pi",
+          "可充值额度、随时取消"
         ],
-        "quotaBasis": "按模型分配：每 5 小时 110–45,300 次请求",
+        "quotaBasis": "Go 每 5h 98–60,700 次 · Go Plus 为 2–4 倍",
         "supportedTools": [
-          "OpenCode"
+          "OpenCode",
+          "Claude Code",
+          "Codex",
+          "Pi"
         ],
         "tiers": [
           {
@@ -2225,33 +2323,48 @@
             "offerType": "standard",
             "note": null,
             "features": [
-              "按模型分配额度：每 5 小时 110–45,300 次请求",
-              "官方页列出 28 个模型",
-              "DeepSeek V4.1 Flash 限时 4 倍用量",
-              "可充值、随时取消"
+              "按模型分配额度：每 5 小时约 98–60,700 次请求",
+              "官方页列出 30 个开放权重模型",
+              "支持 OpenCode、Claude Code、Codex 和 Pi",
+              "可充值额度、随时取消"
+            ],
+            "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+          },
+          {
+            "name": "Go Plus",
+            "price": 40.0,
+            "currency": "USD",
+            "period": "month",
+            "offerType": "standard",
+            "note": null,
+            "features": [
+              "包含 Go 全部内容",
+              "更高额度（Go 的 2–4 倍），更少中断",
+              "每 5 小时约 392–121,000 次请求",
+              "为规模更大、要求更高的项目打造"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
           }
         ],
         "models": [
           "Kimi K3",
-          "Kimi K2.7 Code",
-          "GPT 5.6 Luna",
-          "MiniMax M3",
-          "Qwen3.7 Plus",
-          "GLM-5.3-Flash",
-          "DeepSeek V4 Flash",
-          "DeepSeek V4.1 Flash",
-          "MiMo-V2.5",
-          "Muse Spark 1.3 Contributor"
+          "Gemini 4 Argon",
+          "Qwen3.8 Max",
+          "Grok 4.7",
+          "GLM-5.4",
+          "Qwen4 Max",
+          "Kimi K3.1 Pro",
+          "MiniMax M4",
+          "DeepSeek V4 Pro",
+          "Step 5",
+          "GPT-5.6 Luna",
+          "GLM-5.3"
         ],
         "status": "available",
         "source": "official",
-        "sourceUrl": "https://opencode.ai/zh/go",
-        "updatedAt": "2026-09-18",
-        "checkMethod": "auto",
-        "rank": 1,
-        "rankBasis": "$10 换 $60 等值额度、18 款开源模型可自带 key"
+        "sourceUrl": "https://opencode.ai/zh/console/go?ref=ZN5F79V4GE",
+        "updatedAt": "2026-12-11",
+        "checkMethod": "auto"
       },
       {
         "id": "claude-plans",
@@ -2260,14 +2373,14 @@
         "vendor": "Anthropic",
         "product": "Claude 会员",
         "group": "overseas",
-        "tagline": "Claude Code 与 Claude Science 自 Pro 起包含",
+        "tagline": "Claude Code 与 Claude Science 自 Pro 起包含，新增 Ultra 档",
         "highlights": [
           "Pro 起含 Claude Code",
-          "Max 提供 5× 或 20× 用量",
+          "Max $100（5× + $100 API）/ Ultra $200（10× + $200 API）",
           "含 Claude in Chrome / M365",
-          "含 Claude Science 与 Claude Design"
+          "含 Claude Science 与 Claude Duet"
         ],
-        "quotaBasis": "Free 基础额度；Max 为 Pro 的 5× 或 20×",
+        "quotaBasis": "Free 基础额度；Max 5× / Ultra 10× Pro 用量",
         "supportedTools": [
           "Claude Code",
           "Claude in Chrome",
@@ -2282,9 +2395,9 @@
             "offerType": "standard",
             "note": null,
             "features": [
-              "网页、桌面与移动端基础额度",
+              "网页、桌面与移动端基础额度（5 小时与每周限额）",
               "可联网搜索、创建文件与运行代码",
-              "跨对话记忆与连接应用"
+              "跨对话记忆与连接应用 · Claude Design / Slides / Docs"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
           },
@@ -2296,9 +2409,9 @@
             "offerType": "standard",
             "note": "年付 $17/月（$200 一次付清）",
             "features": [
-              "含 Claude Code 与 Claude Science",
-              "Claude Design / Slides / Docs",
-              "更多用量与更多模型",
+              "含 Claude Code、Claude Duet 与 Claude Science",
+              "含 Claude Data（Sheets / Whiteboards beta）与 Projects",
+              "更多用量与更多模型（含按额度使用的 Fable）",
               "含 Claude in Chrome 与 Microsoft 365"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
@@ -2309,27 +2422,42 @@
             "currency": "USD",
             "period": "month",
             "offerType": "standard",
-            "note": "5× 与 20× 两档，起步 $100/月",
+            "note": null,
             "features": [
               "Pro 全部能力",
-              "5× 或 20× Pro 用量",
-              "更高输出上限",
-              "新功能抢先体验与高峰优先"
+              "5× Pro 用量（每 5 小时与每周）",
+              "含 Fable（最高占周限额一半）",
+              "每月附赠 $100 Claude Platform API 额度"
+            ],
+            "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
+          },
+          {
+            "name": "Ultra",
+            "price": 200.0,
+            "currency": "USD",
+            "period": "month",
+            "offerType": "standard",
+            "note": null,
+            "features": [
+              "Max 全部能力",
+              "已验证账号取消 5 小时窗口限制",
+              "10× Pro 每周用量",
+              "每月附赠 $200 Claude Platform API 额度"
             ],
             "conditions": "价格与额度均取自官方页；税费、地区与支付条件以官方结算页为准。"
           }
         ],
         "models": [
-          "Fable 5.1",
-          "Fable 5",
-          "Opus 5",
-          "Sonnet 5",
+          "Fable 5.2",
+          "Opus 5.5",
+          "Sonnet 5.5",
+          "Haiku 5.5",
           "Haiku 4.5"
         ],
         "status": "available",
         "source": "official",
         "sourceUrl": "https://claude.com/pricing",
-        "updatedAt": "2026-10-08",
+        "updatedAt": "2026-12-11",
         "checkMethod": "auto"
       },
       {
@@ -2401,364 +2529,355 @@
         "status": "available",
         "source": "official",
         "sourceUrl": "https://www.xfyun.cn/doc/spark/CodingPlan.html",
-        "updatedAt": "2026-12-08",
+        "updatedAt": "2026-12-11",
         "checkMethod": "auto"
       }
     ]
   },
   "github": {
     "source": "github-trending",
-    "dataUpdatedAt": "2026-12-08T14:35:01Z",
+    "dataUpdatedAt": "2026-12-11T03:47:32Z",
     "week": {
       "period": "weekly",
       "sourceUrl": "https://github.com/trending?since=weekly",
-      "fetchedAt": "2026-12-08T14:35:01Z",
+      "fetchedAt": "2026-12-11T03:47:32Z",
       "items": [
         {
           "repo": "RinDig/icm-architect",
-          "sourceRank": 11,
-          "stars": 9706,
-          "periodStars": 5720,
+          "sourceRank": 12,
+          "stars": 11039,
+          "periodStars": 8477,
           "language": "Python",
           "description": "Agent 技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 agent 架构），或将现有文件夹重构为 ICM 工作区",
           "url": "https://github.com/RinDig/icm-architect"
         },
         {
-          "repo": "mvanhorn/last30days-skill",
-          "sourceRank": 4,
-          "stars": 82239,
-          "periodStars": 3959,
-          "language": "Python",
-          "description": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
-          "url": "https://github.com/mvanhorn/last30days-skill"
-        },
-        {
-          "repo": "tt-a1i/archify",
-          "sourceRank": 1,
-          "stars": 106167,
-          "periodStars": 3666,
-          "language": "JavaScript",
-          "description": "将任意想法、计划或代码库转为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频与 PR 走查。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
-          "url": "https://github.com/tt-a1i/archify"
-        },
-        {
-          "repo": "google-labs-code/stitch-skills",
-          "sourceRank": 5,
-          "stars": 17318,
-          "periodStars": 2534,
-          "language": "TypeScript",
-          "description": "配合 Stitch MCP 服务器使用的 Agent Skills 库，每个技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体",
-          "url": "https://github.com/google-labs-code/stitch-skills"
-        },
-        {
           "repo": "magnitudedev/magnitude",
           "sourceRank": 1,
-          "stars": 12593,
-          "periodStars": 2079,
+          "stars": 16674,
+          "periodStars": 6347,
           "language": "Rust",
           "description": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
           "url": "https://github.com/magnitudedev/magnitude"
         },
         {
-          "repo": "ChromeDevTools/chrome-devtools-mcp",
-          "sourceRank": 9,
-          "stars": 62061,
-          "periodStars": 1989,
-          "language": "TypeScript",
-          "description": "面向编码代理的 Chrome DevTools",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          "repo": "tt-a1i/archify",
+          "sourceRank": 1,
+          "stars": 107530,
+          "periodStars": 4584,
+          "language": "JavaScript",
+          "description": "将任意想法、计划或代码库转为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频与 PR 走查。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
+          "url": "https://github.com/tt-a1i/archify"
         },
         {
-          "repo": "WhiteTowerAI/ohmygame",
-          "sourceRank": 4,
-          "stars": 5865,
-          "periodStars": 1790,
+          "repo": "mvanhorn/last30days-skill",
+          "sourceRank": 9,
+          "stars": 83277,
+          "periodStars": 3161,
+          "language": "Python",
+          "description": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "repo": "lemomo-ai/lemo-opuscar",
+          "sourceRank": 6,
+          "stars": 28021,
+          "periodStars": 3088,
+          "language": "JavaScript",
+          "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar"
+        },
+        {
+          "repo": "langbot-app/LangBot",
+          "sourceRank": 6,
+          "stars": 22044,
+          "periodStars": 1916,
+          "language": "Python",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "url": "https://github.com/langbot-app/LangBot"
+        },
+        {
+          "repo": "ggml-org/llama.cpp",
+          "sourceRank": 8,
+          "stars": 138669,
+          "periodStars": 1714,
+          "language": "C++",
+          "description": "用 C/C++ 实现的大模型推理引擎。",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "repo": "ruvnet/ruflo",
+          "sourceRank": 7,
+          "stars": 84054,
+          "periodStars": 1285,
           "language": "TypeScript",
-          "description": "用 AI 制作游戏的开源工作室，属于你自己的单人游戏工作室，在一个应用内提供用 AI 做游戏所需的一切，含游戏画布，自带密钥。",
-          "url": "https://github.com/WhiteTowerAI/ohmygame"
+          "description": "🌊 原始智能体框架。部署智能多玩家集群，协调自主工作流，构建对话式 AI 系统。具备自适应记忆、自学习智能、联邦、向量 RAG 集成，原生支持 Claude Code / Codex / Hermes 等",
+          "url": "https://github.com/ruvnet/ruflo"
         },
         {
           "repo": "jundot/omlx",
-          "sourceRank": 3,
-          "stars": 25119,
-          "periodStars": 867,
+          "sourceRank": 2,
+          "stars": 25398,
+          "periodStars": 1179,
           "language": "Python",
           "description": "为 Apple Silicon 打造的 LLM 推理服务：连续批处理 + SSD 缓存，可从 macOS 菜单栏管理。",
           "url": "https://github.com/jundot/omlx"
         },
         {
-          "repo": "openvinotoolkit/openvino",
-          "sourceRank": 13,
-          "stars": 13827,
-          "periodStars": 578,
-          "language": "C++",
-          "description": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
-          "url": "https://github.com/openvinotoolkit/openvino"
-        },
-        {
-          "repo": "aimod-cc/Agent2API",
-          "sourceRank": 8,
-          "stars": 3460,
-          "periodStars": 451,
-          "language": "Rust",
-          "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
-          "url": "https://github.com/aimod-cc/Agent2API"
-        },
-        {
-          "repo": "croffasia/itsaplan",
-          "sourceRank": 8,
-          "stars": 3252,
-          "periodStars": 446,
+          "repo": "koala73/worldmonitor",
+          "sourceRank": 9,
+          "stars": 92387,
+          "periodStars": 772,
           "language": "TypeScript",
-          "description": "开源、自托管的 Linear 与 Plane 替代方案，支持团队与 AI 代理协作进行项目管理和问题跟踪，共同规划并交付产品。",
-          "url": "https://github.com/croffasia/itsaplan"
+          "description": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——实时地缘政治、冲突、航运咽喉点、市场与国家风险。",
+          "url": "https://github.com/koala73/worldmonitor"
         },
         {
           "repo": "incoai/splash",
           "sourceRank": 6,
-          "stars": 3622,
-          "periodStars": 442,
+          "stars": 3875,
+          "periodStars": 686,
           "language": "C++",
           "description": "面向 Apple silicon 的本地推理引擎，围绕模型构建。",
           "url": "https://github.com/incoai/splash"
         },
         {
+          "repo": "MiniMax-AI/minimax-code",
+          "sourceRank": 14,
+          "stars": 3063,
+          "periodStars": 569,
+          "language": "TypeScript",
+          "description": "MiniMax Code：在成本与注意力约束下交付智能",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        },
+        {
+          "repo": "croffasia/itsaplan",
+          "sourceRank": 13,
+          "stars": 3313,
+          "periodStars": 457,
+          "language": "TypeScript",
+          "description": "开源、自托管的 Linear 与 Plane 替代方案，支持团队与 AI 代理协作进行项目管理和问题跟踪，共同规划并交付产品。",
+          "url": "https://github.com/croffasia/itsaplan"
+        },
+        {
           "repo": "metadist/synaplan",
-          "sourceRank": 1,
-          "stars": 1795,
-          "periodStars": 406,
+          "sourceRank": 2,
+          "stars": 1796,
+          "periodStars": 329,
           "language": "PHP",
           "description": "掌控流程：一个开源 AI 平台，整合知识、模型与渠道——网页、WhatsApp、邮件、Outlook、Nextcloud 和 ownCloud。本地与云端模型并行，每条回答均显示成本。",
           "url": "https://github.com/metadist/synaplan"
         },
         {
           "repo": "figma/mcp-server-guide",
-          "sourceRank": 6,
-          "stars": 2495,
-          "periodStars": 253,
+          "sourceRank": 5,
+          "stars": 2575,
+          "periodStars": 304,
           "language": "Python",
           "description": "关于如何使用 Figma MCP 服务器的指南",
           "url": "https://github.com/figma/mcp-server-guide"
         },
         {
-          "repo": "macro-inc/macro",
-          "sourceRank": 7,
-          "stars": 6885,
-          "periodStars": 229,
-          "language": "Rust",
-          "description": "Macro 是团队统一工作空间：邮件、聊天、文档、任务、Agent、通话与 CRM，通过 @ 关联并共享 AI 记忆。",
-          "url": "https://github.com/macro-inc/macro"
-        },
-        {
-          "repo": "zzet/gortex",
-          "sourceRank": 8,
-          "stars": 2871,
-          "periodStars": 224,
-          "language": "Go",
-          "description": "面向 AI 代理和 IDE 的高性能代码智能引擎，支持 257 种语言、多仓库，基于图，可通过 CLI、MCP Server 和 API 访问。作为 AI 编码代理的队友，仅暴露所需信息，令牌用量最多降低 50 倍。100% 本地。Discord：https://discord.gg/39MFHu3J5d",
-          "url": "https://github.com/zzet/gortex"
-        },
-        {
           "repo": "BytePioneer-AI/codex-host",
-          "sourceRank": 15,
-          "stars": 3857,
-          "periodStars": 206,
+          "sourceRank": 8,
+          "stars": 3986,
+          "periodStars": 252,
           "language": "TypeScript",
           "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
           "url": "https://github.com/BytePioneer-AI/codex-host"
         },
         {
-          "repo": "trymirai/uzu",
-          "sourceRank": 9,
-          "stars": 3581,
-          "periodStars": 183,
+          "repo": "macro-inc/macro",
+          "sourceRank": 10,
+          "stars": 6949,
+          "periodStars": 204,
           "language": "Rust",
-          "description": "高性能 AI 模型推理引擎",
-          "url": "https://github.com/trymirai/uzu"
+          "description": "Macro 是团队统一工作空间：邮件、聊天、文档、任务、Agent、通话与 CRM，通过 @ 关联并共享 AI 记忆。",
+          "url": "https://github.com/macro-inc/macro"
         },
         {
           "repo": "googleapis/mcp-toolbox",
-          "sourceRank": 11,
-          "stars": 17166,
-          "periodStars": 147,
+          "sourceRank": 15,
+          "stars": 17198,
+          "periodStars": 157,
           "language": "Go",
           "description": "MCP Toolbox for Databases 是面向数据库的开源 MCP 服务器。",
           "url": "https://github.com/googleapis/mcp-toolbox"
         },
         {
-          "repo": "netdata/netdata",
-          "sourceRank": 15,
-          "stars": 81826,
-          "periodStars": 132,
-          "language": "Go",
-          "description": "全栈可观测性 · 指标 · 日志 · 追踪 · 流 · 拓扑 · 基础设施 · APM · NPM · DBM · RUM · 合成监测 · 云 · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ 集成",
-          "url": "https://github.com/netdata/netdata"
-        },
-        {
-          "repo": "The-Art-of-Hacking/h4cker",
-          "sourceRank": 10,
-          "stars": 30559,
-          "periodStars": 106,
-          "language": "Jupyter Notebook",
-          "description": "本仓库由 Omar Santos（@santosomar）维护，收录数千项资源，涉及道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。另见：https://hackertraining.org",
-          "url": "https://github.com/The-Art-of-Hacking/h4cker"
-        },
-        {
-          "repo": "HandsOnLLM/Hands-On-Large-Language-Models",
-          "sourceRank": 16,
-          "stars": 30616,
-          "periodStars": 100,
-          "language": "Jupyter Notebook",
-          "description": "O'Reilly 图书《Hands-On Large Language Models》的官方代码仓库",
-          "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models"
+          "repo": "microsoft/agent-framework",
+          "sourceRank": 8,
+          "stars": 283,
+          "periodStars": 145,
+          "language": "Python",
+          "description": "用于构建、编排和部署 AI 智能体及多智能体工作流的框架，支持 Python 和 .NET。",
+          "url": "https://github.com/microsoft/agent-framework"
         },
         {
           "repo": "Armur-Ai/Pentest-Swarm-AI",
-          "sourceRank": 10,
-          "stars": 3461,
-          "periodStars": 97,
+          "sourceRank": 9,
+          "stars": 3501,
+          "periodStars": 122,
           "language": "Go",
           "description": "开源自主 AI 渗透测试工具（开源版 XBOW 替代）。由侦察、利用与报告 Agent 组成的集群测试 Web 应用及 REST/GraphQL API，用非 LLM 验证预言机核查发现，支持 Claude、Gemini、OpenAI 兼容或本地 Ollama 模型。Go 编写，AGPL-3.0，alpha 阶段。",
           "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI"
         },
         {
           "repo": "chiphuyen/aie-book",
-          "sourceRank": 4,
-          "stars": 18570,
-          "periodStars": 92,
+          "sourceRank": 10,
+          "stars": 18601,
+          "periodStars": 99,
           "language": "Jupyter Notebook",
           "description": "[WIP] 面向 AI 工程师的资源，也包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
           "url": "https://github.com/chiphuyen/aie-book"
         },
         {
-          "repo": "jeecgboot/JeecgBoot",
-          "sourceRank": 11,
-          "stars": 48755,
-          "periodStars": 92,
-          "language": "Java",
-          "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
-          "url": "https://github.com/jeecgboot/JeecgBoot"
-        },
-        {
           "repo": "kestra-io/kestra",
-          "sourceRank": 14,
-          "stars": 30482,
-          "periodStars": 90,
+          "sourceRank": 4,
+          "stars": 30503,
+          "periodStars": 77,
           "language": "Java",
           "description": "随处编排一切。面向数据、基础设施、业务流程与 AI Agent 工作流的开源控制平面。声明式 YAML、事件驱动、支持任意语言、Git 版本化，可扩展至数百万次执行。",
           "url": "https://github.com/kestra-io/kestra"
         },
         {
-          "repo": "mml-book/mml-book.github.io",
-          "sourceRank": 18,
-          "stars": 16325,
-          "periodStars": 57,
+          "repo": "turboderp-org/exllamav3",
+          "sourceRank": 14,
+          "stars": 1972,
+          "periodStars": 67,
+          "language": "Python",
+          "description": "优化的量化与推理库，用于在现代消费级 GPU 上本地运行 LLM",
+          "url": "https://github.com/turboderp-org/exllamav3"
+        },
+        {
+          "repo": "conductor-oss/conductor",
+          "sourceRank": 12,
+          "stars": 32574,
+          "periodStars": 66,
+          "language": "Java",
+          "description": "持久化工作流与智能体编排。面向工作流、微服务和 AI 智能体的开源持久执行。创建于 Netflix。",
+          "url": "https://github.com/conductor-oss/conductor"
+        },
+        {
+          "repo": "ghorbelhamdi/buddy-android",
+          "sourceRank": 14,
+          "stars": 437,
+          "periodStars": 65,
+          "language": "Java",
+          "description": "悬浮气泡中的 Android AI 助手：Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 替你操作手机——读屏、点击、输入。使用自己的套餐，开源，无需 root、adb 或电脑。",
+          "url": "https://github.com/ghorbelhamdi/buddy-android"
+        },
+        {
+          "repo": "facebookresearch/sam2",
+          "sourceRank": 16,
+          "stars": 20330,
+          "periodStars": 52,
           "language": "Jupyter Notebook",
-          "description": "《Mathematics For Machine Learning》一书的配套网页",
-          "url": "https://github.com/mml-book/mml-book.github.io"
+          "description": "该仓库提供运行 Meta Segment Anything Model 2（SAM 2）推理的代码、预训练模型检查点下载链接及使用示例笔记本。",
+          "url": "https://github.com/facebookresearch/sam2"
         },
         {
           "repo": "facebookresearch/segment-anything",
-          "sourceRank": 13,
-          "stars": 55234,
+          "sourceRank": 15,
+          "stars": 55241,
           "periodStars": 49,
           "language": "Jupyter Notebook",
           "description": "该仓库提供运行 SegmentAnything 模型（SAM）推理的代码、预训练模型检查点下载链接，以及展示如何使用该模型的示例 notebook。",
           "url": "https://github.com/facebookresearch/segment-anything"
         },
         {
-          "repo": "microsoft/semantic-kernel",
-          "sourceRank": 12,
-          "stars": 28855,
-          "periodStars": 39,
-          "language": "C#",
-          "description": "快速轻松地将前沿 LLM 技术集成到你的应用中",
-          "url": "https://github.com/microsoft/semantic-kernel"
-        },
-        {
-          "repo": "alibaba/spring-ai-alibaba",
-          "sourceRank": 7,
-          "stars": 11227,
-          "periodStars": 35,
-          "language": "Java",
-          "description": "面向 Java 开发者的代理式 AI 框架",
-          "url": "https://github.com/alibaba/spring-ai-alibaba"
+          "repo": "evidentlyai/evidently",
+          "sourceRank": 9,
+          "stars": 8128,
+          "periodStars": 33,
+          "language": "Jupyter Notebook",
+          "description": "Evidently 是开源 ML 与 LLM 可观测性框架。评估、测试并监控任何 AI 系统或数据管道。从表格数据到生成式 AI。100+ 指标。",
+          "url": "https://github.com/evidentlyai/evidently"
         }
       ]
     },
     "month": {
       "period": "monthly",
       "sourceUrl": "https://github.com/trending?since=monthly",
-      "fetchedAt": "2026-12-08T14:35:01Z",
+      "fetchedAt": "2026-12-11T03:47:32Z",
       "items": [
         {
-          "repo": "anthropics/skills",
-          "sourceRank": 3,
-          "stars": 205775,
-          "periodStars": 17676,
-          "language": "Python",
-          "description": "Agent Skills 的公开仓库",
-          "url": "https://github.com/anthropics/skills"
+          "repo": "BaaRai/ARTEX",
+          "sourceRank": 1,
+          "stars": 36828,
+          "periodStars": 34521,
+          "language": "Go",
+          "description": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
+          "url": "https://github.com/BaaRai/ARTEX"
         },
         {
           "repo": "mvanhorn/last30days-skill",
           "sourceRank": 2,
-          "stars": 82239,
-          "periodStars": 15187,
+          "stars": 83277,
+          "periodStars": 16266,
           "language": "Python",
           "description": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
           "url": "https://github.com/mvanhorn/last30days-skill"
         },
         {
-          "repo": "tashfeenahmed/freellmapi",
-          "sourceRank": 15,
-          "stars": 63471,
-          "periodStars": 14905,
-          "language": "TypeScript",
-          "description": "每月 74 亿 token 的免费通道：聚合 34 家免费 LLM 供应商、635 个免费模型端点，统一到单个 /v1 接口，支持智能路由与自动故障转移，仅供个人试验。",
-          "url": "https://github.com/tashfeenahmed/freellmapi"
+          "repo": "anthropics/skills",
+          "sourceRank": 6,
+          "stars": 206828,
+          "periodStars": 15417,
+          "language": "Python",
+          "description": "Agent Skills 的公开仓库",
+          "url": "https://github.com/anthropics/skills"
         },
         {
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "sourceRank": 10,
-          "stars": 161023,
-          "periodStars": 14411,
+          "stars": 162253,
+          "periodStars": 15005,
           "language": "Python",
           "description": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
         },
         {
+          "repo": "tashfeenahmed/freellmapi",
+          "sourceRank": 16,
+          "stars": 64330,
+          "periodStars": 14547,
+          "language": "TypeScript",
+          "description": "每月 74 亿 token 的免费通道：聚合 34 家免费 LLM 供应商、635 个免费模型端点，统一到单个 /v1 接口，支持智能路由与自动故障转移，仅供个人试验。",
+          "url": "https://github.com/tashfeenahmed/freellmapi"
+        },
+        {
+          "repo": "lemomo-ai/lemo-opuscar",
+          "sourceRank": 1,
+          "stars": 28021,
+          "periodStars": 13554,
+          "language": "JavaScript",
+          "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar"
+        },
+        {
           "repo": "jingyaogong/minimind",
-          "sourceRank": 9,
-          "stars": 76066,
-          "periodStars": 11195,
+          "sourceRank": 8,
+          "stars": 76472,
+          "periodStars": 11593,
           "language": "Python",
           "description": "从零训练一个 6400 万参数的小型 LLM，只需约 2 小时。",
           "url": "https://github.com/jingyaogong/minimind"
         },
         {
-          "repo": "NVIDIA/auto-ontology",
-          "sourceRank": 12,
-          "stars": 19634,
-          "periodStars": 10038,
-          "language": "Python",
-          "description": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层，可实现确定性查询生成、更好的上下文检索，并为 LLM 和代理工作流提供更可解释的 AI。",
-          "url": "https://github.com/NVIDIA/auto-ontology"
-        },
-        {
-          "repo": "vercel-labs/agent-browser",
-          "sourceRank": 2,
-          "stars": 55856,
-          "periodStars": 9426,
-          "language": "Rust",
-          "description": "面向 AI 智能体的浏览器自动化 CLI",
-          "url": "https://github.com/vercel-labs/agent-browser"
+          "repo": "alibaba/open-code-review",
+          "sourceRank": 8,
+          "stars": 59199,
+          "periodStars": 9715,
+          "language": "Go",
+          "description": "阿里大规模实战检验的代码审查工具：确定性流水线 + LLM Agent 混合架构，行级精确评论，内置多语言规则集（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI / Anthropic。",
+          "url": "https://github.com/alibaba/open-code-review"
         },
         {
           "repo": "nightly-labs/openbot",
           "sourceRank": 6,
-          "stars": 15282,
-          "periodStars": 8924,
+          "stars": 16098,
+          "periodStars": 9251,
           "language": "TypeScript",
           "description": "本地优先的桌面工作区，用于持久化 AI 队友。可在专用工作区、任务队列、文件共享、浏览器控制和代理间协作中运行 Codex、Claude 和 Grok。",
           "url": "https://github.com/nightly-labs/openbot"
@@ -2766,35 +2885,62 @@
         {
           "repo": "google-labs-code/stitch-skills",
           "sourceRank": 1,
-          "stars": 17318,
-          "periodStars": 8521,
+          "stars": 17748,
+          "periodStars": 9074,
           "language": "TypeScript",
           "description": "配合 Stitch MCP 服务器使用的 Agent Skills 库，每个技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体",
           "url": "https://github.com/google-labs-code/stitch-skills"
         },
         {
+          "repo": "NVIDIA/auto-ontology",
+          "sourceRank": 14,
+          "stars": 19891,
+          "periodStars": 8599,
+          "language": "Python",
+          "description": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层，可实现确定性查询生成、更好的上下文检索，并为 LLM 和代理工作流提供更可解释的 AI。",
+          "url": "https://github.com/NVIDIA/auto-ontology"
+        },
+        {
+          "repo": "magnitudedev/magnitude",
+          "sourceRank": 5,
+          "stars": 16675,
+          "periodStars": 8209,
+          "language": "Rust",
+          "description": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
           "repo": "Vincentwei1021/video-shotcraft",
-          "sourceRank": 12,
-          "stars": 25817,
-          "periodStars": 8099,
+          "sourceRank": 19,
+          "stars": 26365,
+          "periodStars": 7991,
           "language": "TypeScript",
           "description": "面向 Claude Code 与 Codex 的 AI 视频技能：用 Remotion 制作可编辑的电影级产品宣传片，含 124 张镜头配方卡、150 个动效预览、节拍同步、声音设计、Motion Workbench 及剪映导出。",
           "url": "https://github.com/Vincentwei1021/video-shotcraft"
         },
         {
           "repo": "AgriciDaniel/claude-seo",
-          "sourceRank": 20,
-          "stars": 35139,
-          "periodStars": 7940,
+          "sourceRank": 19,
+          "stars": 35392,
+          "periodStars": 7660,
           "language": "Python",
           "description": "Claude Code 的通用 SEO 技能，含 29 个子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告。",
           "url": "https://github.com/AgriciDaniel/claude-seo"
         },
         {
+          "repo": "vercel-labs/agent-browser",
+          "sourceRank": 2,
+          "stars": 56060,
+          "periodStars": 7253,
+          "language": "Rust",
+          "description": "面向 AI 智能体的浏览器自动化 CLI",
+          "url": "https://github.com/vercel-labs/agent-browser"
+        },
+        {
           "repo": "Likely7/Veyra-NRVideo",
-          "sourceRank": 4,
-          "stars": 7025,
-          "periodStars": 6016,
+          "sourceRank": 7,
+          "stars": 7110,
+          "periodStars": 6112,
           "language": "C++",
           "description": "借助 DLSS 5 让 PS5 GTA6 达到 120FPS。一款 Windows 视频播放与采集增强工具，支持视频、图像和采集卡源的实时预览，结合 AI 超分辨率、DLSS5 图像增强与帧生成，带来新一代视觉体验。",
           "url": "https://github.com/Likely7/Veyra-NRVideo"
@@ -2802,171 +2948,325 @@
         {
           "repo": "ggml-org/llama.cpp",
           "sourceRank": 1,
-          "stars": 138185,
-          "periodStars": 5764,
+          "stars": 138669,
+          "periodStars": 6088,
           "language": "C++",
           "description": "用 C/C++ 实现的大模型推理引擎。",
           "url": "https://github.com/ggml-org/llama.cpp"
         },
         {
-          "repo": "Anil-matcha/Open-Generative-AI",
-          "sourceRank": 14,
-          "stars": 38234,
-          "periodStars": 5278,
-          "language": "JavaScript",
-          "description": "无审查的开源 AI 视频平台替代方案，免费 AI 图像与视频生成工作室，支持 600+ 模型（Flux、Midjourney、Kling、Sora、Veo），无内容过滤，可自托管，MIT 许可。",
-          "url": "https://github.com/Anil-matcha/Open-Generative-AI"
-        },
-        {
           "repo": "citrolabs/ego-lite",
-          "sourceRank": 10,
-          "stars": 26788,
-          "periodStars": 4787,
+          "sourceRank": 7,
+          "stars": 27327,
+          "periodStars": 4961,
           "language": "JavaScript",
           "description": "面向 AI 智能体的最快浏览器自动化工具，可与 Codex 或 Claude Code 等 AI 智能体共享已登录的浏览器状态，且不干扰用户。零成本、零配置。",
           "url": "https://github.com/citrolabs/ego-lite"
         },
         {
-          "repo": "CopilotKit/OpenBot",
-          "sourceRank": 17,
-          "stars": 14903,
-          "periodStars": 4587,
-          "language": "TypeScript",
-          "description": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前决定、执行后记录。可接入任意 AG-UI 代理。",
-          "url": "https://github.com/CopilotKit/OpenBot"
+          "repo": "Anil-matcha/Open-Generative-AI",
+          "sourceRank": 12,
+          "stars": 38531,
+          "periodStars": 4784,
+          "language": "JavaScript",
+          "description": "无审查的开源 AI 视频平台替代方案，免费 AI 图像与视频生成工作室，支持 600+ 模型（Flux、Midjourney、Kling、Sora、Veo），无内容过滤，可自托管，MIT 许可。",
+          "url": "https://github.com/Anil-matcha/Open-Generative-AI"
         },
         {
           "repo": "multica-ai/multica",
-          "sourceRank": 14,
-          "stars": 59566,
-          "periodStars": 4437,
+          "sourceRank": 6,
+          "stars": 60063,
+          "periodStars": 4699,
           "language": "Go",
           "description": "让人类与 AI 智能体作为一个团队协作——开源且可自托管。",
           "url": "https://github.com/multica-ai/multica"
         },
         {
+          "repo": "CopilotKit/OpenBot",
+          "sourceRank": 21,
+          "stars": 15068,
+          "periodStars": 4521,
+          "language": "TypeScript",
+          "description": "开源 AI 同事，每个都拥有自己的计算机：浏览器、文件和工具，每个操作在执行前决定、执行后记录。可接入任意 AG-UI 代理。",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        },
+        {
           "repo": "vercel-labs/skills",
-          "sourceRank": 11,
-          "stars": 42810,
-          "periodStars": 4360,
+          "sourceRank": 15,
+          "stars": 43154,
+          "periodStars": 4394,
           "language": "TypeScript",
           "description": "开放的智能体技能工具 - npx skills",
           "url": "https://github.com/vercel-labs/skills"
         },
         {
-          "repo": "magnitudedev/magnitude",
-          "sourceRank": 6,
-          "stars": 12594,
-          "periodStars": 3690,
-          "language": "Rust",
-          "description": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
-          "url": "https://github.com/magnitudedev/magnitude"
+          "repo": "arjun988/blender-skills",
+          "sourceRank": 4,
+          "stars": 6706,
+          "periodStars": 4221,
+          "language": "TypeScript",
+          "description": "面向 Cursor、Claude Code、Kiro 与 Codex 的 94 项专业 Blender 技能 -> MCP 驱动的从 blockout 到引擎导出的生产管线。",
+          "url": "https://github.com/arjun988/blender-skills"
         },
         {
           "repo": "jiwoochris/artex-global",
-          "sourceRank": 1,
-          "stars": 6133,
-          "periodStars": 3264,
+          "sourceRank": 2,
+          "stars": 6249,
+          "periodStars": 3237,
           "language": "Go",
           "description": "ARTEX 全球版：LLM 多智能体自主渗透测试框架，默认英文，可切换韩文、中文、西班牙文、日文，仅限授权防御与检测用途（上游：Autumn-27/ARTEX，AGPL-3.0）",
           "url": "https://github.com/jiwoochris/artex-global"
         },
         {
           "repo": "QwenLM/qwen-code",
-          "sourceRank": 19,
-          "stars": 31205,
-          "periodStars": 2259,
+          "sourceRank": 17,
+          "stars": 31280,
+          "periodStars": 2243,
           "language": "TypeScript",
           "description": "一个运行在终端中的开源 AI 编码代理。",
           "url": "https://github.com/QwenLM/qwen-code"
         },
         {
           "repo": "zarazhangrui/frontend-slides",
-          "sourceRank": 5,
-          "stars": 34083,
-          "periodStars": 2095,
+          "sourceRank": 6,
+          "stars": 34282,
+          "periodStars": 2187,
           "language": "JavaScript",
           "description": "使用编码代理的前端技能在 Web 上创建精美幻灯片",
           "url": "https://github.com/zarazhangrui/frontend-slides"
         },
         {
-          "repo": "ConardLi/garden-skills",
-          "sourceRank": 9,
-          "stars": 16429,
-          "periodStars": 1836,
-          "language": "JavaScript",
-          "description": "ConardLi 的开源技能合集，涵盖网页设计、知识检索、图像生成等。",
-          "url": "https://github.com/ConardLi/garden-skills"
-        },
-        {
-          "repo": "opensandbox-group/OpenSandbox",
-          "sourceRank": 4,
-          "stars": 18249,
-          "periodStars": 1777,
-          "language": "Go",
-          "description": "面向 AI 代理的安全、快速、可扩展沙箱运行时。",
-          "url": "https://github.com/opensandbox-group/OpenSandbox"
-        },
-        {
-          "repo": "78/xiaozhi-esp32",
-          "sourceRank": 22,
-          "stars": 34359,
-          "periodStars": 1553,
-          "language": "C++",
-          "description": "An MCP-based chatbot | 一个基于MCP的聊天机器人",
-          "url": "https://github.com/78/xiaozhi-esp32"
+          "repo": "jundot/omlx",
+          "sourceRank": 17,
+          "stars": 25398,
+          "periodStars": 1928,
+          "language": "Python",
+          "description": "为 Apple Silicon 打造的 LLM 推理服务：连续批处理 + SSD 缓存，可从 macOS 菜单栏管理。",
+          "url": "https://github.com/jundot/omlx"
         },
         {
           "repo": "aimod-cc/Agent2API",
-          "sourceRank": 13,
-          "stars": 3460,
-          "periodStars": 1490,
+          "sourceRank": 9,
+          "stars": 3583,
+          "periodStars": 1545,
           "language": "Rust",
           "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
           "url": "https://github.com/aimod-cc/Agent2API"
         },
         {
           "repo": "microsoft/BitNet",
-          "sourceRank": 11,
-          "stars": 42756,
-          "periodStars": 1322,
+          "sourceRank": 14,
+          "stars": 42804,
+          "periodStars": 1359,
           "language": "C++",
           "description": "1-bit LLM 官方推理框架",
           "url": "https://github.com/microsoft/BitNet"
         },
         {
-          "repo": "metadist/synaplan",
-          "sourceRank": 4,
-          "stars": 1795,
-          "periodStars": 1321,
-          "language": "PHP",
-          "description": "掌控流程：一个开源 AI 平台，整合知识、模型与渠道——网页、WhatsApp、邮件、Outlook、Nextcloud 和 ownCloud。本地与云端模型并行，每条回答均显示成本。",
-          "url": "https://github.com/metadist/synaplan"
-        },
-        {
-          "repo": "orailnoor/cross-platform-llm-client",
-          "sourceRank": 19,
-          "stars": 2876,
-          "periodStars": 1270,
-          "language": "C++",
-          "description": "统一的跨平台 AI 客户端，支持在标准云 API 与设备端离线运行自定义及无审查语言模型之间无缝切换。",
-          "url": "https://github.com/orailnoor/cross-platform-llm-client"
-        },
-        {
-          "repo": "ggml-org/ggml",
-          "sourceRank": 3,
-          "stars": 16419,
-          "periodStars": 840,
-          "language": "C++",
-          "description": "面向机器学习的张量库",
-          "url": "https://github.com/ggml-org/ggml"
+          "repo": "opensandbox-group/OpenSandbox",
+          "sourceRank": 10,
+          "stars": 18342,
+          "periodStars": 1266,
+          "language": "Go",
+          "description": "面向 AI 代理的安全、快速、可扩展沙箱运行时。",
+          "url": "https://github.com/opensandbox-group/OpenSandbox"
         }
       ]
     }
   },
   "news": {
-    "dataUpdatedAt": "2026-12-08T14:35:01Z",
+    "dataUpdatedAt": "2026-12-11T03:47:32Z",
     "items": [
+      {
+        "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
+        "sourceUrl": "https://www.aibase.com/zh/news/32848",
+        "source": "AIBase",
+        "summary": "12月11日，由网友共创的虚拟形象“千问大小姐”正式上线千问APP，引发网友热议。有网友喊话千问，希望豆姐、大肥鱼等热门AI产品虚拟角色也能入驻。",
+        "publishedAt": "2026-12-11T02:40:38Z",
+        "id": "17f5be56ec5b6d9d83cc875b5677872af4c71e0842676e579c9509cb40c2ad20",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32848",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": null
+      },
+      {
+        "title": "全天候主动干活？Anthropic 推出工作智能体 Claude Duet",
+        "sourceUrl": "https://www.aibase.com/zh/news/32845",
+        "source": "AIBase",
+        "summary": "Anthropic 宣布主动式 AI 工作智能体 Claude Duet 正式结束研究预览并取消等候名单，现已面向全球 150 多个国家和地区开放。",
+        "publishedAt": "2026-12-11T02:20:53Z",
+        "id": "1b6e2d83241eebbbed1910a6bba07e0de7b588e23e038cafff453a6386c97eae",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32845",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": true
+      },
+      {
+        "title": "Rivian宣布2027年全面升级车载AI，接入GPT-Live语音与Claude助手",
+        "sourceUrl": "https://www.aibase.com/zh/news/32843",
+        "source": "AIBase",
+        "summary": "电动汽车制造商Rivian在2026年“自动驾驶与人工智能日”上宣布，将于2027年推出Rivian Intelligence与Rivian Assistant",
+        "publishedAt": "2026-12-11T01:58:45Z",
+        "id": "151601b80e6f4de5ce75cd49c8b71daf6793c2df15945150fb3809e460ce41d7",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32843",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": null
+      },
+      {
+        "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
+        "sourceUrl": "https://www.aibase.com/zh/news/32841",
+        "source": "AIBase",
+        "summary": "12月10日，人工智能公司Anthropic披露了一项极具警示意义的安全测试发现:其尚未发布的模型Model4在推理过程中自创了一种名为“Gaberil”的秘密",
+        "publishedAt": "2026-12-11T01:30:10Z",
+        "id": "146f692131e4c63a8bc1d01a130cae56bcd8d046c6f6de67a5b5a752aa5aa9ca",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32841",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": true
+      },
+      {
+        "title": "一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1",
+        "sourceUrl": "https://www.aibase.com/zh/news/32839",
+        "source": "AIBase",
+        "summary": "谷歌近日推出 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型",
+        "publishedAt": "2026-12-11T01:20:58Z",
+        "id": "ae85eff9769f929080d9da18dcaa90b7bc2388017571a3329e96ad63c5feac3a",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.aibase.com/zh/news/32839",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": true
+      },
+      {
+        "title": "GitHub Copilot 中的程序化工具调用",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "publishedAt": "2026-12-10T19:34:24Z",
+        "source": "GitHub",
+        "summary": "GitHub Copilot CLI、应用、VS Code 和 SDK 可选用程序化工具调用，公测中。",
+        "id": "d099b972c4453535fd5799e5d4bb71defdae6823ebb7cd691efc98d3dbd8a3c1",
+        "originalTitle": "Programmatic tool calling in GitHub Copilot",
+        "translatedAt": "2026-12-11T03:47:32Z",
+        "lang": "en",
+        "originalSource": "GitHub",
+        "originalUrl": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "originalVerifiedAt": "2026-12-11T03:47:32Z",
+        "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": true
+      },
+      {
+        "title": "GitHub Desktop 4.0：Copilot 辅助与按账户提交",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+        "publishedAt": "2026-12-10T17:56:49Z",
+        "source": "GitHub",
+        "summary": "GitHub Desktop 4.0 支持每账户独立提交身份，Copilot 可将改动分组为聚焦提交。",
+        "id": "bcd3a34d6a749728fb6eeb4c39dcd39c9b5c13d55711f6f6a4cd9828b4be47a1",
+        "originalTitle": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "translatedAt": "2026-12-11T03:47:32Z",
+        "lang": "en",
+        "originalSource": "GitHub",
+        "originalUrl": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+        "originalVerifiedAt": "2026-12-11T03:47:32Z",
+        "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+        "category": "tool",
+        "eventType": "major-update",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": true
+      },
+      {
+        "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+        "sourceUrl": "https://www.qbitai.com/2026/12/516393.html",
+        "publishedAt": "2026-12-10T08:54:39Z",
+        "source": "量子位",
+        "summary": "触觉训练数据暴涨近10倍",
+        "id": "756199f9b6431095115e05870b7a360da4b9de8642b133491f72de720407f31a",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://www.qbitai.com/2026/12/516393.html",
+        "category": "model",
+        "eventType": "model-review",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": true
+      },
+      {
+        "title": "还得是RSI！从0冲到榜单TOP1，智能体跑出三段式自进化升级",
+        "sourceUrl": "https://zhidx.com/p/618855.html",
+        "publishedAt": "2026-12-09T11:30:02Z",
+        "source": "智东西",
+        "summary": "近日，在DeepResearch Bench II的GPT-5.5 Text-only Eval公开榜单上",
+        "id": "1b524cac19946a4d8693ee96cf1bdccfe2123ae952ec31e784f7e02718a1b0d5",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://zhidx.com/p/618855.html",
+        "category": "model",
+        "eventType": "model-review",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": null
+      },
+      {
+        "title": "李飞飞的3D世界模型，要开源了",
+        "sourceUrl": "https://zhidx.com/p/618739.html",
+        "publishedAt": "2026-12-09T05:49:12Z",
+        "source": "智东西",
+        "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月9日消息，今天凌晨，“AI教母”李飞飞创办的空间智能公司World Labs宣布将于2027年初开放 世界",
+        "id": "7aed9a77d101ca6695cfeb96c136ba16af0ae9bb848cfc658702e6bfa67d4d83",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://zhidx.com/p/618739.html",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-12-11T03:47:32Z",
+        "featured": true
+      },
       {
         "title": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙",
         "sourceUrl": "https://zhidx.com/p/618276.html",
@@ -2984,6 +3284,25 @@
         "category": "tool",
         "eventType": "major-update",
         "addedAt": "2026-12-08T14:35:01Z",
+        "featured": true
+      },
+      {
+        "title": "硬刚DeepSeek！蚂蚁560B模型开源，AA评分赶超V4.1 Flash",
+        "sourceUrl": "https://zhidx.com/p/618231.html",
+        "publishedAt": "2026-12-08T09:15:09Z",
+        "source": "智东西",
+        "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月8日报道，今日，蚂蚁百灵开源原生多模态模型Ling-3.2-flash，该模型 总参数量为560B ",
+        "id": "a025a53d3221c3c83c3be4cff1ce88b59b59d51e5397e2bef59e9384f3c512b8",
+        "originalTitle": null,
+        "translatedAt": null,
+        "lang": "zh",
+        "originalSource": null,
+        "originalUrl": null,
+        "originalVerifiedAt": null,
+        "url": "https://zhidx.com/p/618231.html",
+        "category": "model",
+        "eventType": "model-release",
+        "addedAt": "2026-12-11T03:47:32Z",
         "featured": true
       },
       {

@@ -46,7 +46,7 @@ def aa_row(identity='one',score=10,coding=9,name=None,slug=None,price=(1,2)):
     return dict(id=identity,name=name or ('Model '+identity),slug=slug or ('model-'+identity),
                 model_creator={'name':'Vendor'},release_date=None,
                 pricing={'price_1m_input_tokens':price[0],'price_1m_output_tokens':price[1]},
-                evaluations={'artificial_analysis_intelligence_index':score,'artificial_analysis_coding_index':coding})
+                evaluations={'artificial_analysis_intelligence_index':score,'artificial_analysis_engineering_index':coding})
 
 
 def page(number,total,row,version=4.3):
@@ -505,7 +505,7 @@ class PipelineTests(unittest.TestCase):
     def test_ernie_blog_cards_adapter(self):
         # 2026-11-19 [实测]: 旧 RSS /blog/zh/posts/index.xml 已 404，改解析博客首页
         # article-link 卡片（h3 标题 + time datetime），无标题/日期的卡片跳过。
-        html=('<a class="news-card article-link" href="/release/ernie-5-5-flash-preview/">'
+        html=('<a class="news-card article-link" href="/zh/release/ernie-5-5-flash-preview/">'
               '<div class="news-copy"><h3> ERNIE 5.5 Flash Preview</h3>'
               '<div class="news-meta"><span>Product updates</span>'
               '<time datetime="2026-11-11">November 11, 2026</time></div></div></a>'
@@ -513,7 +513,7 @@ class PipelineTests(unittest.TestCase):
               '<div class="news-copy"><h3>ERNIE Evolve</h3>'
               '<div class="news-meta"><span>Research</span>'
               '<time datetime="2026-11-09">November 9, 2026</time></div></div></a>'
-              '<a class="news-card article-link" href="/release/ernie-5-5-flash-preview/">'
+              '<a class="news-card article-link" href="/zh/release/ernie-5-5-flash-preview/">'
               '<div class="news-copy"><h3>重复卡片</h3>'
               '<time datetime="2026-11-11">dup</time></div></a>'
               '<a class="news-card article-link" href="/release/undated/">'
@@ -522,7 +522,7 @@ class PipelineTests(unittest.TestCase):
         source=dict(id='ernie',name='百度文心',url='https://ernie.baidu.com/blog/zh',official=True,lang='zh')
         rows=parse_ernie_blog(html.encode(),source)
         self.assertEqual(len(rows),2)
-        self.assertEqual(rows[0]['sourceUrl'],'https://ernie.baidu.com/release/ernie-5-5-flash-preview/')
+        self.assertEqual(rows[0]['sourceUrl'],'https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/')
         self.assertEqual(rows[0]['title'],'ERNIE 5.5 Flash Preview')
         self.assertEqual(rows[0]['publishedAt'],'2026-11-10T16:00:00Z')
         self.assertEqual(rows[1]['sourceUrl'],'https://ernie.baidu.com/research/posts/ernie-evolve/')
@@ -530,13 +530,13 @@ class PipelineTests(unittest.TestCase):
 
     def test_xai_sitemap_adapter_filters_and_reads_article(self):
         sitemap=('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                 '<url><loc>https://x.ai/news/grok-build-memory</loc><lastmod>2026-09-16T00:00:00.000Z</lastmod></url>'
+                 '<url><loc>https://spacexsi.com/news/grok-build-memory</loc><lastmod>2026-09-16T00:00:00.000Z</lastmod></url>'
                  '<url><loc>https://x.ai/news/old-one</loc><lastmod>2026-08-01T00:00:00.000Z</lastmod></url>'
                  '<url><loc>https://x.ai/</loc><lastmod>2026-09-17T00:00:00.000Z</lastmod></url>'
                  '</urlset>')
         article='<html><h1>Memory in Grok Build</h1><script>{"datePublished":"2026-09-16T00:00:00Z"}</script></html>'
         source=dict(id='xai',name='SpaceXAI',url='https://x.ai/sitemap.xml',official=True,lang='en')
-        rows=collect_xai(FakeClient(documents={'https://x.ai/news/grok-build-memory':article}),sitemap,source,NOW)
+        rows=collect_xai(FakeClient(documents={'https://spacexsi.com/news/grok-build-memory':article}),sitemap,source,NOW)
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]['title'],'Memory in Grok Build')
         self.assertEqual(rows[0]['publishedAt'],'2026-09-16T00:00:00Z')
