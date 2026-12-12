@@ -19,21 +19,6 @@
     "source": "deepseek-flash",
     "at": "2026-11-04T18:40:18Z"
   },
-  "Anil-matcha/Open-Generative-AI": {
-    "text": "无审查的开源 AI 视频平台替代方案，免费 AI 图像与视频生成工作室，支持 600+ 模型（Flux、Midjourney、Kling、Sora、Veo），无内容过滤，可自托管，MIT 许可。",
-    "source": "deepseek-flash",
-    "at": "2026-11-10T11:19:31Z"
-  },
-  "opensandbox-group/OpenSandbox": {
-    "text": "面向 AI 代理的安全、快速、可扩展沙箱运行时。",
-    "source": "deepseek-flash",
-    "at": "2026-11-12T11:24:53Z"
-  },
-  "QwenLM/qwen-code": {
-    "text": "一个运行在终端中的开源 AI 编码代理。",
-    "source": "deepseek-flash",
-    "at": "2026-11-14T17:11:03Z"
-  },
   "Likely7/Veyra-NRVideo": {
     "text": "借助 DLSS 5 让 PS5 GTA6 达到 120FPS。一款 Windows 视频播放与采集增强工具，支持视频、图像和采集卡源的实时预览，结合 AI 超分辨率、DLSS5 图像增强与帧生成，带来新一代视觉体验。",
     "source": "deepseek-flash",
@@ -79,11 +64,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "chiphuyen/aie-book": {
-    "text": "[WIP] 面向 AI 工程师的资源，也包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "NVIDIA/auto-ontology": {
     "text": "Auto Ontology 是一个 Python 框架，用于在数据之上构建基于图的语义推理层，可实现确定性查询生成、更好的上下文检索，并为 LLM 和代理工作流提供更可解释的 AI。",
     "source": "deepseek-flash",
@@ -99,18 +79,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "googleapis/mcp-toolbox": {
-    "text": "MCP Toolbox for Databases 是面向数据库的开源 MCP 服务器。",
-    "source": "deepseek-flash",
-    "at": "2026-12-05T12:07:33Z"
-  },
   "RinDig/icm-architect": {
     "text": "Agent 技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 agent 架构），或将现有文件夹重构为 ICM 工作区",
-    "source": "deepseek-flash",
-    "at": "2026-12-06T12:04:18Z"
-  },
-  "figma/mcp-server-guide": {
-    "text": "关于如何使用 Figma MCP 服务器的指南",
     "source": "deepseek-flash",
     "at": "2026-12-06T12:04:18Z"
   },
@@ -121,11 +91,6 @@
   },
   "incoai/splash": {
     "text": "面向 Apple silicon 的本地推理引擎，围绕模型构建。",
-    "source": "deepseek-flash",
-    "at": "2026-12-07T13:41:14Z"
-  },
-  "macro-inc/macro": {
-    "text": "Macro 是团队统一工作空间：邮件、聊天、文档、任务、Agent、通话与 CRM，通过 @ 关联并共享 AI 记忆。",
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
@@ -161,11 +126,6 @@
   },
   "microsoft/agent-framework": {
     "text": "用于构建、编排和部署 AI 智能体及多智能体工作流的框架，支持 Python 和 .NET。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
-  },
-  "turboderp-org/exllamav3": {
-    "text": "优化的量化与推理库，用于在现代消费级 GPU 上本地运行 LLM",
     "source": "deepseek-flash",
     "at": "2026-12-11T03:47:32Z"
   },
@@ -209,16 +169,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-11T19:44:33Z"
   },
-  "tianma-if/edgeever": {
-    "text": "AI 原生笔记应用，Evernote/Obsidian 替代品。全平台即时同步，富笔记（表格、思维导图、图表、海报），网页剪藏与 MCP。在 Cloudflare 或 Docker 上完全免费。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
-  },
-  "Osmantic/ODS": {
-    "text": "在自有硬件上运行本地 AI：面向 Linux、Apple Silicon macOS 和 Windows 的模型、聊天、智能体与工作流",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
-  },
   "lemonade-sdk/lemonade": {
     "text": "Lemonade 通过直接在用户自己的 GPU 和 NPU 上提供优化后的 LLM，帮助用户发现并运行本地 AI 应用。加入我们的 Discord：https://discord.gg/5xXzkMu8Zk",
     "source": "deepseek-flash",
@@ -228,5 +178,55 @@
     "text": "快速轻松地将前沿 LLM 技术集成到你的应用中",
     "source": "deepseek-flash",
     "at": "2026-12-11T19:44:33Z"
+  },
+  "garrytan/gstack": {
+    "text": "交付可信的智能体编写代码：审查、QA、破坏性命令防护及自带证据的 PR，适用于 Claude Code 等编码智能体。",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "genspark-ai/genoffice": {
+    "text": "免费开源 AI Office 套件：Docs、Sheets、Slides、PDF、Markdown 与 HTML 编辑器，内置 AI 智能体，并提供 genoffice CLI 与智能体技能，让 Claude Code、Codex 和 Cursor 在本地创建和编辑真实 .docx/.xlsx/.pptx 文件。自带密钥。支持 macOS、Windows 和 Linux。",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "MiniMax-AI/minimax-code": {
+    "text": "MiniMax Code：在成本与注意力约束下交付智能",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "avenoxai/avenoxbeyin": {
+    "text": "一条命令打造你的 AI 第二大脑——开源 Obsidian + Claude Code 系统，具备跨会话持久记忆。avenox.lol/beyin.md",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "googlecolab/colab-mcp": {
+    "text": "用于与 Google Colab 交互的 MCP 服务器",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "GoogleCloudPlatform/generative-ai": {
+    "text": "Google Cloud 上生成式 AI 的示例代码与笔记本，基于 Gemini 平台",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "CompVis/stable-diffusion": {
+    "text": "潜在文本到图像扩散模型",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "citrolabs/ego-lite": {
+    "text": "面向 AI 智能体运行浏览器自动化的最快浏览器，专为与 Codex 或 Claude Code 等 AI 智能体共享已登录浏览器状态而设计，不打扰你。零成本、零配置。",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "getpaseo/paseo": {
+    "text": "从桌面和移动端编排多个编码智能体",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "openvinotoolkit/openvino": {
+    "text": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
   }
 }

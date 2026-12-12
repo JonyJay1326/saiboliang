@@ -1,10 +1,10 @@
 {
-  "dataUpdatedAt": "2026-12-11T03:51:45Z",
+  "dataUpdatedAt": "2026-12-12T18:25:30Z",
   "rankings": {
     "source": "artificial-analysis",
     "sourceUrl": "https://artificialanalysis.ai/",
     "indexVersion": "5",
-    "updatedAt": "2026-12-11T03:51:45Z",
+    "updatedAt": "2026-12-12T18:25:30Z",
     "intelligence": [
       {
         "modelId": "claude-fable-5-2",
@@ -12,148 +12,148 @@
         "rank": 1
       },
       {
+        "modelId": "gpt-6-3-astra",
+        "score": 64,
+        "rank": 2
+      },
+      {
+        "modelId": "gpt-6-3-astra-persistent",
+        "score": 63,
+        "rank": 3
+      },
+      {
         "modelId": "gemini-4-neon",
         "score": 62,
-        "rank": 2
+        "rank": 4
       },
       {
         "modelId": "gpt-6-2-astra",
         "score": 62,
-        "rank": 3
+        "rank": 5
       },
       {
         "modelId": "gemini-4-carbon",
         "score": 60,
-        "rank": 4
+        "rank": 6
       },
       {
         "modelId": "claude-opus-5-5",
         "score": 59,
-        "rank": 5
+        "rank": 7
       },
       {
         "modelId": "gpt-6-2-sol",
         "score": 57,
-        "rank": 6
+        "rank": 8
       },
       {
         "modelId": "gpt-6-astra",
         "score": 57,
-        "rank": 7
+        "rank": 9
       },
       {
         "modelId": "claude-sonnet-5-5",
         "score": 55,
-        "rank": 8
+        "rank": 10
       },
       {
         "modelId": "gpt-6-1-sol",
         "score": 55,
-        "rank": 9
+        "rank": 11
       },
       {
         "modelId": "gemini-4-hydrogen",
         "score": 54,
-        "rank": 10
+        "rank": 12
       },
       {
         "modelId": "gemini-4-argon",
         "score": 51,
-        "rank": 11
+        "rank": 13
       },
       {
         "modelId": "gpt-6-1-terra",
         "score": 51,
-        "rank": 12
+        "rank": 14
       },
       {
         "modelId": "claude-fable-5-1-xhigh",
         "score": 50,
-        "rank": 13
+        "rank": 15
       },
       {
         "modelId": "muse-wonder-full",
         "score": 50,
-        "rank": 14
+        "rank": 16
       },
       {
         "modelId": "kimi-k3-1-pro",
         "score": 47,
-        "rank": 15
+        "rank": 17
       },
       {
         "modelId": "minimax-m4",
         "score": 47,
-        "rank": 16
+        "rank": 18
       },
       {
         "modelId": "claude-opus-5",
         "score": 44,
-        "rank": 17
+        "rank": 19
       },
       {
         "modelId": "gpt-6-sol",
         "score": 44,
-        "rank": 18
+        "rank": 20
       },
       {
         "modelId": "muse-wonder",
         "score": 44,
-        "rank": 19
+        "rank": 21
       },
       {
         "modelId": "qwen4-max",
         "score": 43,
-        "rank": 20
+        "rank": 22
       },
       {
         "modelId": "glm-5-4",
         "score": 42,
-        "rank": 21
+        "rank": 23
       },
       {
         "modelId": "muse-ember-1-1",
         "score": 41,
-        "rank": 22
+        "rank": 24
       },
       {
         "modelId": "step-5",
         "score": 40,
-        "rank": 23
+        "rank": 25
       },
       {
         "modelId": "amazon-ergo",
         "score": 38,
-        "rank": 24
+        "rank": 26
       },
       {
         "modelId": "claude-haiku-5-5",
         "score": 37,
-        "rank": 25
+        "rank": 27
       },
       {
         "modelId": "muse-spark-1-3",
         "score": 37,
-        "rank": 26
+        "rank": 28
       },
       {
         "modelId": "muse-ember",
         "score": 36,
-        "rank": 27
+        "rank": 29
       },
       {
         "modelId": "grok-4-7-high",
         "score": 35,
-        "rank": 28
-      },
-      {
-        "modelId": "tencent-hy4",
-        "score": 35,
-        "rank": 29
-      },
-      {
-        "modelId": "qwen3-8-max",
-        "score": 34,
         "rank": 30
       }
     ],
@@ -164,148 +164,148 @@
         "rank": 1
       },
       {
-        "modelId": "gemini-4-neon",
-        "score": 67,
+        "modelId": "gpt-6-3-astra",
+        "score": 68,
         "rank": 2
       },
       {
-        "modelId": "gpt-6-2-astra",
+        "modelId": "gemini-4-neon",
         "score": 67,
         "rank": 3
       },
       {
+        "modelId": "gpt-6-2-astra",
+        "score": 67,
+        "rank": 4
+      },
+      {
+        "modelId": "gpt-6-3-astra-persistent",
+        "score": 67,
+        "rank": 5
+      },
+      {
         "modelId": "claude-opus-5-5",
         "score": 65,
-        "rank": 4
+        "rank": 6
       },
       {
         "modelId": "gemini-4-carbon",
         "score": 65,
-        "rank": 5
+        "rank": 7
       },
       {
         "modelId": "gpt-6-astra",
         "score": 62,
-        "rank": 6
+        "rank": 8
       },
       {
         "modelId": "gpt-6-2-sol",
         "score": 61,
-        "rank": 7
+        "rank": 9
       },
       {
         "modelId": "gemini-4-hydrogen",
         "score": 60,
-        "rank": 8
+        "rank": 10
       },
       {
         "modelId": "claude-sonnet-5-5",
         "score": 59,
-        "rank": 9
+        "rank": 11
       },
       {
         "modelId": "gpt-6-1-sol",
         "score": 59,
-        "rank": 10
+        "rank": 12
       },
       {
         "modelId": "claude-fable-5-1-xhigh",
         "score": 57,
-        "rank": 11
+        "rank": 13
       },
       {
         "modelId": "gemini-4-argon",
         "score": 57,
-        "rank": 12
+        "rank": 14
       },
       {
         "modelId": "gpt-6-1-terra",
         "score": 55,
-        "rank": 13
+        "rank": 15
       },
       {
         "modelId": "muse-wonder-full",
         "score": 55,
-        "rank": 14
+        "rank": 16
       },
       {
         "modelId": "claude-opus-5",
         "score": 51,
-        "rank": 15
+        "rank": 17
       },
       {
         "modelId": "kimi-k3-1-pro",
         "score": 51,
-        "rank": 16
+        "rank": 18
       },
       {
         "modelId": "minimax-m4",
         "score": 51,
-        "rank": 17
+        "rank": 19
       },
       {
         "modelId": "muse-wonder",
         "score": 50,
-        "rank": 18
+        "rank": 20
       },
       {
         "modelId": "qwen4-max",
         "score": 50,
-        "rank": 19
+        "rank": 21
       },
       {
         "modelId": "gpt-6-sol",
         "score": 49,
-        "rank": 20
+        "rank": 22
       },
       {
         "modelId": "glm-5-4",
         "score": 48,
-        "rank": 21
+        "rank": 23
       },
       {
         "modelId": "step-5",
         "score": 48,
-        "rank": 22
+        "rank": 24
       },
       {
         "modelId": "muse-ember-1-1",
         "score": 46,
-        "rank": 23
+        "rank": 25
       },
       {
         "modelId": "muse-spark-1-3",
         "score": 44,
-        "rank": 24
+        "rank": 26
       },
       {
         "modelId": "amazon-ergo",
         "score": 43,
-        "rank": 25
+        "rank": 27
       },
       {
         "modelId": "claude-haiku-5-5",
         "score": 43,
-        "rank": 26
+        "rank": 28
       },
       {
         "modelId": "grok-4-7-high",
         "score": 42,
-        "rank": 27
+        "rank": 29
       },
       {
         "modelId": "muse-ember",
         "score": 42,
-        "rank": 28
-      },
-      {
-        "modelId": "tencent-hy4",
-        "score": 41,
-        "rank": 29
-      },
-      {
-        "modelId": "gemini-3-8-flash",
-        "score": 39,
         "rank": 30
       }
     ]
@@ -321,7 +321,7 @@
       "outputCost": 3.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/amazon-ergo",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "claude-fable-5-1-xhigh",
@@ -333,7 +333,7 @@
       "outputCost": 50.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1-xhigh",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "claude-fable-5-2",
@@ -345,7 +345,7 @@
       "outputCost": 40.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "claude-haiku-5-5",
@@ -357,7 +357,7 @@
       "outputCost": 0.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "claude-opus-5",
@@ -369,7 +369,7 @@
       "outputCost": 25.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "claude-opus-5-5",
@@ -381,7 +381,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "claude-sonnet-5-5",
@@ -393,19 +393,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
-    },
-    {
-      "id": "gemini-3-8-flash",
-      "name": "Gemini 3.8 Flash",
-      "vendor": "Google",
-      "aaId": "8a999846-4c1d-4ce7-a8b7-1310a7166fd7",
-      "releasedAt": "2026-09-02",
-      "inputCost": 0.75,
-      "outputCost": 3.75,
-      "priceSource": "artificial-analysis",
-      "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gemini-4-argon",
@@ -417,7 +405,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gemini-4-carbon",
@@ -429,7 +417,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gemini-4-hydrogen",
@@ -441,7 +429,7 @@
       "outputCost": 7.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gemini-4-neon",
@@ -453,7 +441,7 @@
       "outputCost": 15.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "glm-5-4",
@@ -465,7 +453,7 @@
       "outputCost": 4.4,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gpt-6-1-sol",
@@ -477,7 +465,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gpt-6-1-terra",
@@ -489,7 +477,7 @@
       "outputCost": 5.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gpt-6-2-astra",
@@ -501,7 +489,7 @@
       "outputCost": 40.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gpt-6-2-sol",
@@ -513,7 +501,31 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "aaId": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "releasedAt": "2026-12-11",
+      "inputCost": 8.0,
+      "outputCost": 40.0,
+      "priceSource": "artificial-analysis",
+      "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
+    },
+    {
+      "id": "gpt-6-3-astra-persistent",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "vendor": "OpenAI",
+      "aaId": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+      "releasedAt": "2026-12-11",
+      "inputCost": 8.0,
+      "outputCost": 40.0,
+      "priceSource": "artificial-analysis",
+      "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra-persistent",
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gpt-6-astra",
@@ -525,7 +537,7 @@
       "outputCost": 50.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "gpt-6-sol",
@@ -537,7 +549,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "grok-4-7-high",
@@ -549,7 +561,7 @@
       "outputCost": 6.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/grok-4-7-high",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "kimi-k3-1-pro",
@@ -561,7 +573,7 @@
       "outputCost": 10.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "minimax-m4",
@@ -573,7 +585,7 @@
       "outputCost": 3.1,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "muse-ember",
@@ -585,7 +597,7 @@
       "outputCost": 0.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/muse-ember",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "muse-ember-1-1",
@@ -597,7 +609,7 @@
       "outputCost": 0.35,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "muse-spark-1-3",
@@ -609,7 +621,7 @@
       "outputCost": 4.25,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "muse-wonder",
@@ -621,7 +633,7 @@
       "outputCost": 20.0,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "muse-wonder-full",
@@ -636,18 +648,6 @@
       "priceUpdatedAt": null
     },
     {
-      "id": "qwen3-8-max",
-      "name": "Qwen3.8 Max (0902)",
-      "vendor": "Alibaba",
-      "aaId": "b112af07-3bd5-4647-b09f-b23204361bb2",
-      "releasedAt": "2026-09-02",
-      "inputCost": 2.0,
-      "outputCost": 6.0,
-      "priceSource": "artificial-analysis",
-      "priceSourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
-    },
-    {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "vendor": "Alibaba",
@@ -657,7 +657,7 @@
       "outputCost": 4.5,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     },
     {
       "id": "step-5",
@@ -669,19 +669,7 @@
       "outputCost": 2.7,
       "priceSource": "artificial-analysis",
       "priceSourceUrl": "https://artificialanalysis.ai/models/step-5",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
-    },
-    {
-      "id": "tencent-hy4",
-      "name": "Tencent Hy4",
-      "vendor": "Tencent",
-      "aaId": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-      "releasedAt": "2026-11-03",
-      "inputCost": 0.83,
-      "outputCost": 2.5,
-      "priceSource": "artificial-analysis",
-      "priceSourceUrl": "https://artificialanalysis.ai/models/tencent-hy4",
-      "priceUpdatedAt": "2026-12-11T03:51:45Z"
+      "priceUpdatedAt": "2026-12-12T18:25:30Z"
     }
   ],
   "plans": [
@@ -1248,7 +1236,7 @@
       "status": "available",
       "source": "official",
       "sourceUrl": "https://claude.com/pricing",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-13",
       "checkMethod": "auto"
     },
     {
@@ -2766,7 +2754,7 @@
       "status": "available",
       "source": "official",
       "sourceUrl": "https://www.xfyun.cn/doc/spark/CodingPlan.html",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-13",
       "checkMethod": "auto"
     },
     {
@@ -2861,6 +2849,6 @@
       "checkMethod": "manual"
     }
   ],
-  "version": "2026-12-11T19:44:33Z",
-  "generatedAt": "2026-12-11T19:44:33Z"
+  "version": "2026-12-12T18:25:30Z",
+  "generatedAt": "2026-12-12T18:25:30Z"
 }

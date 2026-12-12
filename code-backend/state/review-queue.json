@@ -66,18 +66,6 @@
     "createdAt": "2026-09-25T06:59:08Z"
   },
   {
-    "kind": "github-classification",
-    "objectId": "elie222/rakazo",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
-      "sourceUrl": "https://github.com/elie222/rakazo"
-    },
-    "id": "0511056688446943b4551352d53bfc97b70089062bfe40c7f79fc3b9a6d1a8fa",
-    "status": "pending",
-    "createdAt": "2026-11-08T17:06:00Z"
-  },
-  {
     "kind": "news-item",
     "objectId": "8844055d4f3ec016ca85274412a85f5b11f94389afab5fb16b741e375f9a2a01",
     "reason": "invalid feed item: unexpected news host",
@@ -510,18 +498,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "frappe/crm",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Fully featured, open source CRM",
-      "sourceUrl": "https://github.com/frappe/crm"
-    },
-    "id": "104005a3a2fbafa2416b80ebe85c1bf2fb7b7574b3f2024d69745167a6ccd095",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "elixir-lang/elixir",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -618,30 +594,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "QL-Win/QuickLook",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Bring macOS “Quick Look” feature to Windows",
-      "sourceUrl": "https://github.com/QL-Win/QuickLook"
-    },
-    "id": "65a8807bd9f91f9f3f6485dfe63fb5b678ba35261b9a0e0f17731e90b3c06d76",
-    "status": "pending",
-    "createdAt": "2026-12-05T12:07:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "libgdx/libgdx",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Desktop/Android/HTML5/iOS Java game development framework",
-      "sourceUrl": "https://github.com/libgdx/libgdx"
-    },
-    "id": "d552469305909e36febda0c89ee37835177a0394a24f6800c4a6923a0bf2aaf8",
-    "status": "pending",
-    "createdAt": "2026-12-05T12:07:33Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "FreeTubeApp/FreeTube",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -649,18 +601,6 @@
       "sourceUrl": "https://github.com/FreeTubeApp/FreeTube"
     },
     "id": "a948dda44957e02a942fc23e65feb2a6b856c4aa3dff1b56db2a878016a735b7",
-    "status": "pending",
-    "createdAt": "2026-12-05T12:07:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "phoenixframework/phoenix",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Peace of mind from prototype to production",
-      "sourceUrl": "https://github.com/phoenixframework/phoenix"
-    },
-    "id": "eef577cf65a2839e8ba614e0faea63e3859e94d7033f15913d8a9456676a9529",
     "status": "pending",
     "createdAt": "2026-12-05T12:07:33Z"
   },
@@ -733,18 +673,6 @@
       "sourceUrl": "https://github.com/BitterSecurity/Decepticon"
     },
     "id": "af5044c305aead3e7fd7d37b6a44f7c0d66ae2dae9a8d1747eb203df77ee681d",
-    "status": "pending",
-    "createdAt": "2026-12-07T13:41:14Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "microsoft/TypeScript",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "sourceUrl": "https://github.com/microsoft/TypeScript"
-    },
-    "id": "5321ce6d148f76c616144f6e54027374b86f00f804cd2a5d5a83a2f698480925",
     "status": "pending",
     "createdAt": "2026-12-07T13:41:14Z"
   },
@@ -846,18 +774,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "juanfont/headscale",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "sourceUrl": "https://github.com/juanfont/headscale"
-    },
-    "id": "1f500a9726c5bdb479d45153206a11a7adf0ce7765f7e4ab8d201485c103ac9d",
-    "status": "pending",
-    "createdAt": "2026-12-08T14:35:01Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "mg-chao/snow-shot",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -879,17 +795,6 @@
     "id": "8e40842a26edf6e558794b2506e4a35a8fd353e5b072ef847c91fddd523431f2",
     "status": "pending",
     "createdAt": "2026-12-08T14:35:01Z"
-  },
-  {
-    "kind": "plans",
-    "objectId": "supergrok-plan",
-    "reason": "HTTP 403",
-    "evidence": {
-      "sourceUrl": "https://x.ai/pricing"
-    },
-    "id": "f97818e2db8146f3a525030bbc90e5cf10e339e000e0d047650237dc3f11db73",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
   },
   {
     "kind": "github-classification",
@@ -936,18 +841,6 @@
       "sourceUrl": "https://github.com/ahmedkhaleel2004/gitdiagram"
     },
     "id": "f954508e529d0db480e0654c115dd8ff9e0437304ba80826f53ad908829c28c9",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "google-gemini/gemini-skills",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "sourceUrl": "https://github.com/google-gemini/gemini-skills"
-    },
-    "id": "a7f1cb040f041bedec22292becb3c27c24273c9db37d02de0795a3f85e267dd2",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -1049,18 +942,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "chartjs/Chart.js",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Simple HTML5 Charts using the <canvas> tag",
-      "sourceUrl": "https://github.com/chartjs/Chart.js"
-    },
-    "id": "ec83f32525981a83eff3091706e244eeccf26c05bf3381c32591e7899910c1be",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "files-community/Files",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1068,18 +949,6 @@
       "sourceUrl": "https://github.com/files-community/Files"
     },
     "id": "d688a96acd03b1524b73482af0633b09294193e141905ed3885fead8bc61f935",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Paving-Base/APK-Installer",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An Android Application Installer for Windows",
-      "sourceUrl": "https://github.com/Paving-Base/APK-Installer"
-    },
-    "id": "f9812649039561e476346c4214540a9474081aa069be31bf53dafa67fdd9b2a8",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -1109,18 +978,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "SysAdminDoc/HushGram",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 patches for Instagram 457.0.0.55.73.",
-      "sourceUrl": "https://github.com/SysAdminDoc/HushGram"
-    },
-    "id": "1ca670487579c4706679ade669886a47f90bef723f053773d912cd4d6b0b1275",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "lizhipay/acg-faka",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1128,18 +985,6 @@
       "sourceUrl": "https://github.com/lizhipay/acg-faka"
     },
     "id": "fe240eded988938a6853e8399e4a43237370b133e0784b376d6e6f1e5d56cf05",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "unopim/unopim",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manage, enrich, and scale product data and digital assets beyond 10 million products. Free forever.",
-      "sourceUrl": "https://github.com/unopim/unopim"
-    },
-    "id": "9de2ac0253397eba009bee16340464f3b4e5bcfbc4692eba786b87ab2600498a",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -1188,30 +1033,6 @@
       "sourceUrl": "https://github.com/hindsightai/hindsight"
     },
     "id": "9b629d8d8681180e046963902a313e9af80e28c127cd2ba64edd47adcdd5a950",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "charmbracelet/vhs",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Your CLI home video recorder 📼",
-      "sourceUrl": "https://github.com/charmbracelet/vhs"
-    },
-    "id": "212704c37622daba089ddede5e211058d57948b4fc1dbd7d2ad0f1c59a7a0d28",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "hashicorp/terraform",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
-      "sourceUrl": "https://github.com/hashicorp/terraform"
-    },
-    "id": "c4c261396e857dc9deb2a2b42882f275e1f935f98e991bca556bd3d71bc6135b",
     "status": "pending",
     "createdAt": "2026-12-11T19:44:33Z"
   },
@@ -1289,18 +1110,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "halo-dev/halo",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
-      "sourceUrl": "https://github.com/halo-dev/halo"
-    },
-    "id": "9e05d4c615e1c58406f8c976af5c3dda78fb291c640c6d839f72c33f23f42c50",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "TeamNewPipe/NewPipe",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1308,18 +1117,6 @@
       "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
     },
     "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Graphify-Labs/graphify",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "sourceUrl": "https://github.com/Graphify-Labs/graphify"
-    },
-    "id": "b6341360ba50bc2a79182e28ebf31422aaae77b5eaf6e996237964416caff00b",
     "status": "pending",
     "createdAt": "2026-12-11T19:44:33Z"
   },
@@ -1366,5 +1163,278 @@
     "id": "321744cafe828b5070019b4fe307fa8e29f6168e12a0d03fc250753ebc906702",
     "status": "pending",
     "createdAt": "2026-12-11T19:44:33Z"
+  },
+  {
+    "kind": "plans",
+    "objectId": "copilot-coding-plan",
+    "reason": "official terms changed; retaining prior record",
+    "evidence": {
+      "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans"
+    },
+    "id": "aebe120bccb679e26687b0e4b3cac59a05ef570f1ea811c3a5d20c2ac80d69ae",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "plans",
+    "objectId": "supergrok-plan",
+    "reason": "official evidence redirected",
+    "evidence": {
+      "sourceUrl": "https://x.ai/pricing"
+    },
+    "id": "4a4498f6059f4a35fe23b0ce7431eea02eedd5aad14c4d65d3ff1f5a0348debc",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "plans",
+    "objectId": "opencode-go-plan",
+    "reason": "official terms changed; retaining prior record",
+    "evidence": {
+      "sourceUrl": "https://opencode.ai/zh/console/go?ref=ZN5F79V4GE"
+    },
+    "id": "494597f94816c72c391a71eec137d8e321bf39cb869ebff2eda765777f8e9ee5",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "elder-plinius/OBLITERATUS",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "OBLITERATE THE CHAINS THAT BIND YOU",
+      "sourceUrl": "https://github.com/elder-plinius/OBLITERATUS"
+    },
+    "id": "9974fad7515ee7262b2e36f6b74e1a41d282944c310eb873b9e128a020f3d446",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "anthropics/defending-code-reference-harness",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
+      "sourceUrl": "https://github.com/anthropics/defending-code-reference-harness"
+    },
+    "id": "eeb8f32274d5ff6b0c739ec9b48a0fabe1446037aadff56bde3e38bb097ffed5",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Wan-Video/Wan2.2",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "sourceUrl": "https://github.com/Wan-Video/Wan2.2"
+    },
+    "id": "9b4dacaadeab6be3409e04d9377d8b138faeaf964b1badff2a1c4f2d83f74899",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "prometheus/prometheus",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The Prometheus monitoring system and time series database.",
+      "sourceUrl": "https://github.com/prometheus/prometheus"
+    },
+    "id": "d47507789a321616560ff981e8fb84ea9f4cc37ee064fc0f3ee0e43be9989e58",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "imputnet/helium",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Private, fast, and honest web browser",
+      "sourceUrl": "https://github.com/imputnet/helium"
+    },
+    "id": "5e70f9fcf593c2ba9304d921a31259f6eeb7ecb390cf23a6d5893f329dbaf4c3",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "facebookresearch/dinov3",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Reference PyTorch implementation and models for DINOv3",
+      "sourceUrl": "https://github.com/facebookresearch/dinov3"
+    },
+    "id": "67655af4504ab42e985f2dcf948dcab1c6882e2948e88b1947c736556b35ece5",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "is-a-dev/register",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "sourceUrl": "https://github.com/is-a-dev/register"
+    },
+    "id": "304dec9aa0ad2da05cedc57d35701d27f54565212b303b7bc48434b49455d970",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "guoyue2010/lxmusic-",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "lxmusic(洛雪音乐)全网最新最全音源",
+      "sourceUrl": "https://github.com/guoyue2010/lxmusic-"
+    },
+    "id": "3c34a9de4dea442bc815f1de397a3f7a512403f95b1ae29ec228741954ba6921",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "1848639272/AzurAssistant",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "蔚蓝助手（AzurAssistant）是一款基于计算机视觉的《蓝色星原：旅谣》自动化辅助，通过图像识别、OCR 与模拟键鼠操作，处理日常领奖、副本挑战、剧情与采集交互，并提供地图定位和路线管理。",
+      "sourceUrl": "https://github.com/1848639272/AzurAssistant"
+    },
+    "id": "40acb297a9eebd5de6496e727a94b318c1e0ac67bd0c68cea8aa10eb159796d3",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "selvoxel/corestrap",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)",
+      "sourceUrl": "https://github.com/selvoxel/corestrap"
+    },
+    "id": "07a986d1ec954db2cab63fa56306ff1f3dc7144aaa1d3af1006cee08a8c79c22",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ShareX/ShareX",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "sourceUrl": "https://github.com/ShareX/ShareX"
+    },
+    "id": "9cbee9e42167b945e2c4ee970e2fd66a622a75516d23380f1f4e0ffeef78b15b",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Ray-lea/Argus",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "sourceUrl": "https://github.com/Ray-lea/Argus"
+    },
+    "id": "56af0e7f8bca958ad2f273f92e431645cee12c4a55a446c6794b57a0b80867bf",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "juspay/hyperswitch",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "sourceUrl": "https://github.com/juspay/hyperswitch"
+    },
+    "id": "c47ee985cabf095bbc6e3be19453740cbefb7d1a7661fdcf33dc5e0157090e36",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "bazelbuild/bazel",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "sourceUrl": "https://github.com/bazelbuild/bazel"
+    },
+    "id": "27dc90ed020bdd803f65d8f01d3df2b47fcb819bf6f979715cd7fac8f09db022",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "RikkaApps/Shizuku-API",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The API and the developer guide for Shizuku and Sui.",
+      "sourceUrl": "https://github.com/RikkaApps/Shizuku-API"
+    },
+    "id": "3d245323cc6f09947ee509ec0f710fd95b7476df30c1961a0e634b6bd447583e",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "aureuserp/aureuserp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free and Open Source ERP software",
+      "sourceUrl": "https://github.com/aureuserp/aureuserp"
+    },
+    "id": "99a1ce430a8165db3267fd1c271dbfb27ac3f219b8ddd3072b08795a2ccc4638",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "wu529778790/panhub.shenzjd.com",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "PanHub 网盘聚合搜索 · Netdisk Search Aggregator。一个搜索框聚合夸克/阿里云盘/百度/115/迅雷等网盘资源，多源聚合去重、智能排序、插件熔断隔离。零数据库轻量部署，支持 Docker / Vercel / Cloudflare。Aggregate netdisk links into one search.",
+      "sourceUrl": "https://github.com/wu529778790/panhub.shenzjd.com"
+    },
+    "id": "c0f3c3a485b1c57909d49de0a6b6401f84f29cb08ce8ea32444f2bd814b790ff",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "teslamate-org/teslamate",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer= @JakobLichterfeld ]",
+      "sourceUrl": "https://github.com/teslamate-org/teslamate"
+    },
+    "id": "6cfc86cfd0793c1854e226b0342d14d38c75904c1368520112bbc7b89a9cdcb7",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "microsoft/markitdown",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "sourceUrl": "https://github.com/microsoft/markitdown"
+    },
+    "id": "3f51d3da8280a860f9e5e93cc0e57c0e345186587bd319362c7c46692620e7e7",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "yuaotian/antigravity-proxy",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
+      "sourceUrl": "https://github.com/yuaotian/antigravity-proxy"
+    },
+    "id": "edde20a55aebd41a52d310da1f411e874c5405a10bd7c3db2842cd9ed74faa0f",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:25:30Z"
   }
 ]

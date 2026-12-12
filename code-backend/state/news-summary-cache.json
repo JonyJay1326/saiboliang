@@ -1,17 +1,22 @@
 {
-  "8023c013a38bf951cf449d5e717bb31deb2eb4e2a4ca9adba81696aee9124867": {
-    "summary": "GitHub Copilot 图像生成正式可用，可在聊天中描述所需图像并获取可用于项目的文件。",
+  "031cbdb51e66be423eca064b01e11548533bf6731807c179af4eb4f2a6167abc": {
+    "summary": "GitHub Copilot 中引入 OpenAI 的 GPT-6.3 Astra",
     "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
+    "at": "2026-12-12T18:25:30Z"
   },
-  "021995bc565444ab0c0f8f6ba05a02ac8c74986361dee5daad2642901c73156f": {
-    "summary": "腾讯云大模型服务平台 TokenHub 发布 Hy3D 旧版接口下线通知。",
+  "c3c13bb713445f79ded73d2b435b7d8dbac1ca2f98b72a6d19670e36c606785a": {
+    "summary": "修复代码审查被计为云代理活动的错误，每次审查只计一次",
     "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
+    "at": "2026-12-12T18:25:30Z"
   },
-  "7c1a7266fb3dc7efb308d4d2e79e790358dc4998d660fcc6ab65dc4c8adfa5b4": {
-    "summary": "腾讯云大模型服务平台 TokenHub 发布 Hy-ASR-3.0-preview 模型下线通知。",
+  "44c0612fc059f8898bc887af684e006f6f4aca2aa6d1e9607f766fb267bbcbe3": {
+    "summary": "GitHub Copilot 应用内可直接处理 Word、Excel 和 PowerPoint 文件",
     "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
+    "at": "2026-12-12T18:25:30Z"
+  },
+  "1771dc92518d00fe5cb43ab3fd5595a3046c87f00f10ff73529ed37275452b0c": {
+    "summary": "新增仓库设置，可选择 Copilot 代码审查在 PR 中发布的评论严重级别",
+    "source": "deepseek-flash",
+    "at": "2026-12-12T18:25:30Z"
   }
 }
