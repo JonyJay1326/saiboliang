@@ -150,18 +150,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "docker/compose",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Define and run multi-container applications with Docker",
-      "sourceUrl": "https://github.com/docker/compose"
-    },
-    "id": "76a0dc1e1d796534131c55d84cfb340dd95cf71bdbf741540b72e0f99e81da7f",
-    "status": "pending",
-    "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "2dust/v2rayN",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -342,18 +330,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "Helldez/BigMoeOnEdge",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
-      "sourceUrl": "https://github.com/Helldez/BigMoeOnEdge"
-    },
-    "id": "aacb02a7f09c2935d3ab65a93ec8837fa7072a6339c62667c6de9ab77d4124e3",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "zeux/meshoptimizer",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -366,18 +342,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "google-gemini/cookbook",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Examples and guides for using the Gemini API",
-      "sourceUrl": "https://github.com/google-gemini/cookbook"
-    },
-    "id": "82d2bc36be90563588f1cf49ebf3a49b44b839e7ea3a5670bdb9e3baafe09f6b",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "NVIDIA-NeMo/Nemotron",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -385,30 +349,6 @@
       "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron"
     },
     "id": "dc9b95b3f47fd8358ef86e37bfaaf6c4fb9455b9024c3acc954c9021d4dfc7cd",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Smart-Paocai/VioletToolBox",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "一款面向安卓开发的多功能玩机工具箱",
-      "sourceUrl": "https://github.com/Smart-Paocai/VioletToolBox"
-    },
-    "id": "b8d18a655ce90f4eb92ed8073202721287990e55eb389a1f1ecc85793b15ef8e",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "luolangaga/tubatools",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。",
-      "sourceUrl": "https://github.com/luolangaga/tubatools"
-    },
-    "id": "993cceef221fdb12b6c96ca5477be03f2af7b2bad9637e7e68d965b31b2e802a",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -469,42 +409,6 @@
       "sourceUrl": "https://github.com/filamentphp/filament"
     },
     "id": "dc678e9d7ac1d18f6665558acdc5a2fcde585efa75dc0070045ecfc460b5575a",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "grokability/snipe-it",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A free open source IT asset/license management system",
-      "sourceUrl": "https://github.com/grokability/snipe-it"
-    },
-    "id": "112f1afba99d6cf125a19da6be2d0c7bbc733d5aeb46a998ce26919cba580a7b",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "MISP/MISP",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
-      "sourceUrl": "https://github.com/MISP/MISP"
-    },
-    "id": "eb9a99fe8038a69ae643dc5576f3e663246892e991f4c34f87021d0c7d0e5544",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "elixir-lang/elixir",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Simple from zero to scale",
-      "sourceUrl": "https://github.com/elixir-lang/elixir"
-    },
-    "id": "8e79c8f2112342f1bb2ebe30304e84ecfdb1818b0c37465dd899383089b4d8cc",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -678,18 +582,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "symfony/symfony",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Symfony PHP framework",
-      "sourceUrl": "https://github.com/symfony/symfony"
-    },
-    "id": "ae05209f1df07b1dd690b3764a667cdb49686b6113ad5adfb28b2f7df0d1ac09",
-    "status": "pending",
-    "createdAt": "2026-12-07T13:41:14Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "bagisto/bagisto",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -709,18 +601,6 @@
       "sourceUrl": "https://github.com/k3s-io/k3s"
     },
     "id": "dcb97ddd461a02151ffe525d54ed78866d3439446eadfc22a4e007695be885e2",
-    "status": "pending",
-    "createdAt": "2026-12-08T14:35:01Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "greensock/GSAP",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "sourceUrl": "https://github.com/greensock/GSAP"
-    },
-    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
     "status": "pending",
     "createdAt": "2026-12-08T14:35:01Z"
   },
@@ -750,18 +630,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "meta/astryx",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open source design system that's fully customizable and agent ready",
-      "sourceUrl": "https://github.com/meta/astryx"
-    },
-    "id": "94e90321eee181fe168b8f705c4b0ff6ffb3f1d0e7d9c14ff6a08d6214ebf307",
-    "status": "pending",
-    "createdAt": "2026-12-08T14:35:01Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "yt-dlp/yt-dlp",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -769,18 +637,6 @@
       "sourceUrl": "https://github.com/yt-dlp/yt-dlp"
     },
     "id": "36b56a8f95945009f0e161f63cd31b33e5feb5f1f3ddc6a511fab2e4721992d1",
-    "status": "pending",
-    "createdAt": "2026-12-08T14:35:01Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "mg-chao/snow-shot",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
-      "sourceUrl": "https://github.com/mg-chao/snow-shot"
-    },
-    "id": "dc709ea2a90844abbeb005b2bf0f2a8cff776b010f41aa360cd97cb6d6207bb6",
     "status": "pending",
     "createdAt": "2026-12-08T14:35:01Z"
   },
@@ -853,18 +709,6 @@
       "sourceUrl": "https://github.com/fluxcd/flux2"
     },
     "id": "459e03b1974dce0426c5dea4f15b1363fd609e40c1542cdfb32612e420d54e0c",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "istio/istio",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Connect, secure, control, and observe services.",
-      "sourceUrl": "https://github.com/istio/istio"
-    },
-    "id": "90876963a467e0f14aa302d892c8cc90e715dba4b478cc38b0f384af1695a885",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -966,18 +810,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "beemdevelopment/Aegis",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
-      "sourceUrl": "https://github.com/beemdevelopment/Aegis"
-    },
-    "id": "7a83e7ac845a6077ec03b38ed4d2a3e24135605017d9461598b9ee9ee3be6393",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "lizhipay/acg-faka",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -985,18 +817,6 @@
       "sourceUrl": "https://github.com/lizhipay/acg-faka"
     },
     "id": "fe240eded988938a6853e8399e4a43237370b133e0784b376d6e6f1e5d56cf05",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "harmont-dev/hyper",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Distributed Firecracker VM Orchestrator written in Elixir",
-      "sourceUrl": "https://github.com/harmont-dev/hyper"
-    },
-    "id": "60b750dd220c6e643d08195c988190d742eeff959509869f711482454240498e",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -1074,30 +894,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "dotnet/runtime",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
-      "sourceUrl": "https://github.com/dotnet/runtime"
-    },
-    "id": "5023748c28c3d3e8ccbdfaa4e651516becd325284d42e4c72262ef2f25c3a18c",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "vectordotdev/vector",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A high-performance observability data pipeline.",
-      "sourceUrl": "https://github.com/vectordotdev/vector"
-    },
-    "id": "de171d393d94b30b735cea33a652c99613141b240978270ee53339eed6a405b5",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "steelbrain/reims-vgpu",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1128,17 +924,6 @@
       "source": "字节 Seed"
     },
     "id": "ac667b6ebb1198ad15acb006855b61de5554ec5c6251c66ebf254e5b6208c7f0",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "ddcbda59e5408a91b095e059d1b9af9e314efe101f27a3cc4ef1f1d1280f5812",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "728a8924deb9c413b79ec11169a4ece78c568585733bd6e280d45c3c68982555",
     "status": "pending",
     "createdAt": "2026-12-11T19:44:33Z"
   },
@@ -1211,18 +996,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "anthropics/defending-code-reference-harness",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
-      "sourceUrl": "https://github.com/anthropics/defending-code-reference-harness"
-    },
-    "id": "eeb8f32274d5ff6b0c739ec9b48a0fabe1446037aadff56bde3e38bb097ffed5",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "Wan-Video/Wan2.2",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1259,42 +1032,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "facebookresearch/dinov3",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Reference PyTorch implementation and models for DINOv3",
-      "sourceUrl": "https://github.com/facebookresearch/dinov3"
-    },
-    "id": "67655af4504ab42e985f2dcf948dcab1c6882e2948e88b1947c736556b35ece5",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "is-a-dev/register",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
-      "sourceUrl": "https://github.com/is-a-dev/register"
-    },
-    "id": "304dec9aa0ad2da05cedc57d35701d27f54565212b303b7bc48434b49455d970",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "guoyue2010/lxmusic-",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "lxmusic(洛雪音乐)全网最新最全音源",
-      "sourceUrl": "https://github.com/guoyue2010/lxmusic-"
-    },
-    "id": "3c34a9de4dea442bc815f1de397a3f7a512403f95b1ae29ec228741954ba6921",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "1848639272/AzurAssistant",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1302,18 +1039,6 @@
       "sourceUrl": "https://github.com/1848639272/AzurAssistant"
     },
     "id": "40acb297a9eebd5de6496e727a94b318c1e0ac67bd0c68cea8aa10eb159796d3",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "selvoxel/corestrap",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)",
-      "sourceUrl": "https://github.com/selvoxel/corestrap"
-    },
-    "id": "07a986d1ec954db2cab63fa56306ff1f3dc7144aaa1d3af1006cee08a8c79c22",
     "status": "pending",
     "createdAt": "2026-12-12T18:25:30Z"
   },
@@ -1355,30 +1080,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "bazelbuild/bazel",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "a fast, scalable, multi-language and extensible build system",
-      "sourceUrl": "https://github.com/bazelbuild/bazel"
-    },
-    "id": "27dc90ed020bdd803f65d8f01d3df2b47fcb819bf6f979715cd7fac8f09db022",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "RikkaApps/Shizuku-API",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The API and the developer guide for Shizuku and Sui.",
-      "sourceUrl": "https://github.com/RikkaApps/Shizuku-API"
-    },
-    "id": "3d245323cc6f09947ee509ec0f710fd95b7476df30c1961a0e634b6bd447583e",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "aureuserp/aureuserp",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1403,38 +1104,133 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "teslamate-org/teslamate",
+    "objectId": "bookorbit/bookorbit",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer= @JakobLichterfeld ]",
-      "sourceUrl": "https://github.com/teslamate-org/teslamate"
+      "description": "BookOrbit: Your Reading Space",
+      "sourceUrl": "https://github.com/bookorbit/bookorbit"
     },
-    "id": "6cfc86cfd0793c1854e226b0342d14d38c75904c1368520112bbc7b89a9cdcb7",
+    "id": "9f16f2716558cf06b4b89a46ee2c0b9e351789cf5250cbbb94f670dd6d2fd665",
     "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
+    "createdAt": "2026-12-13T17:55:12Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "microsoft/markitdown",
+    "objectId": "NousResearch/hermes-agent",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Python tool for converting files and office documents to Markdown.",
-      "sourceUrl": "https://github.com/microsoft/markitdown"
+      "description": "The agent that grows with you",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent"
     },
-    "id": "3f51d3da8280a860f9e5e93cc0e57c0e345186587bd319362c7c46692620e7e7",
+    "id": "9d7c8a0729151bf567d68cbc58ab7865fc81395a71b0640b9a8f74125ba2e42d",
     "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
+    "createdAt": "2026-12-13T17:55:12Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "yuaotian/antigravity-proxy",
+    "objectId": "MaryCache/imozuru",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
-      "sourceUrl": "https://github.com/yuaotian/antigravity-proxy"
+      "description": "知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル",
+      "sourceUrl": "https://github.com/MaryCache/imozuru"
     },
-    "id": "edde20a55aebd41a52d310da1f411e874c5405a10bd7c3db2842cd9ed74faa0f",
+    "id": "d3452d8864b792122cfb6d19268b484b814b5ceba8c7e8b5e7adebf76179a6e3",
     "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "google-gemini/gemini-skills",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills"
+    },
+    "id": "a7f1cb040f041bedec22292becb3c27c24273c9db37d02de0795a3f85e267dd2",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "grafana/grafana",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "sourceUrl": "https://github.com/grafana/grafana"
+    },
+    "id": "f06e1bcb447ea2447332c0877fa547b4d095fe6a1458ae1c34cadc11a9148a0b",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "pocket-id/pocket-id",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "sourceUrl": "https://github.com/pocket-id/pocket-id"
+    },
+    "id": "3798d1e0d3e1283fa96e621147b4e48aa85604c111ca13d1f9975dbed4b1b408",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "jimmgreen/pulse",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | QQ Group 1043250162",
+      "sourceUrl": "https://github.com/jimmgreen/pulse"
+    },
+    "id": "d9da777975ea5721eeb151551f1db204e2e6977516b192a26d826084332dfcbb",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "xai-org/x-algorithm",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Algorithm powering the For You feed on X",
+      "sourceUrl": "https://github.com/xai-org/x-algorithm"
+    },
+    "id": "7975b45668fd12e7ba7a78d728499dabd5decf3340a307df8df4c95379a03eec",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "invoiceninja/invoiceninja",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
+      "sourceUrl": "https://github.com/invoiceninja/invoiceninja"
+    },
+    "id": "688a80592918f7d4cacc4d0a473645091f14469d1cbfa28e937bd808353ab3cc",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "krayin/laravel-crm",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
+      "sourceUrl": "https://github.com/krayin/laravel-crm"
+    },
+    "id": "65c46f14d2431c89003ed80929faaecab325ea978d21714d0ca1c6140bc77b6a",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "zhipu-news",
+    "reason": "network error: URLError",
+    "evidence": {
+      "url": "https://www.zhipuai.cn/zh/news"
+    },
+    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
+    "status": "pending",
+    "createdAt": "2026-12-13T17:55:12Z"
   }
 ]

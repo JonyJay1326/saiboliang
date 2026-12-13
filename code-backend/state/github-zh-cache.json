@@ -39,20 +39,10 @@
     "source": "deepseek-flash",
     "at": "2026-11-16T11:34:02Z"
   },
-  "microsoft/BitNet": {
-    "text": "1-bit LLM 官方推理框架",
-    "source": "deepseek-flash",
-    "at": "2026-11-19T01:14:48Z"
-  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "text": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。",
     "source": "deepseek-flash",
     "at": "2026-11-30T13:52:34Z"
-  },
-  "Vincentwei1021/video-shotcraft": {
-    "text": "面向 Claude Code 与 Codex 的 AI 视频技能：用 Remotion 制作可编辑的电影级产品宣传片，含 124 张镜头配方卡、150 个动效预览、节拍同步、声音设计、Motion Workbench 及剪映导出。",
-    "source": "deepseek-flash",
-    "at": "2026-12-01T21:20:47Z"
   },
   "jiwoochris/artex-global": {
     "text": "ARTEX 全球版：LLM 多智能体自主渗透测试框架，默认英文，可切换韩文、中文、西班牙文、日文，仅限授权防御与检测用途（上游：Autumn-27/ARTEX，AGPL-3.0）",
@@ -144,11 +134,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-11T03:47:32Z"
   },
-  "evidentlyai/evidently": {
-    "text": "Evidently 是开源 ML 与 LLM 可观测性框架。评估、测试并监控任何 AI 系统或数据管道。从表格数据到生成式 AI。100+ 指标。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
-  },
   "BaaRai/ARTEX": {
     "text": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
     "source": "deepseek-flash",
@@ -174,11 +159,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-11T19:44:33Z"
   },
-  "microsoft/semantic-kernel": {
-    "text": "快速轻松地将前沿 LLM 技术集成到你的应用中",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
-  },
   "garrytan/gstack": {
     "text": "交付可信的智能体编写代码：审查、QA、破坏性命令防护及自带证据的 PR，适用于 Claude Code 等编码智能体。",
     "source": "deepseek-flash",
@@ -189,28 +169,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-12T18:25:30Z"
   },
-  "MiniMax-AI/minimax-code": {
-    "text": "MiniMax Code：在成本与注意力约束下交付智能",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
-  },
-  "avenoxai/avenoxbeyin": {
-    "text": "一条命令打造你的 AI 第二大脑——开源 Obsidian + Claude Code 系统，具备跨会话持久记忆。avenox.lol/beyin.md",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
-  },
-  "googlecolab/colab-mcp": {
-    "text": "用于与 Google Colab 交互的 MCP 服务器",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
-  },
   "GoogleCloudPlatform/generative-ai": {
     "text": "Google Cloud 上生成式 AI 的示例代码与笔记本，基于 Gemini 平台",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
-  },
-  "CompVis/stable-diffusion": {
-    "text": "潜在文本到图像扩散模型",
     "source": "deepseek-flash",
     "at": "2026-12-12T18:25:30Z"
   },
@@ -228,5 +188,50 @@
     "text": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
     "source": "deepseek-flash",
     "at": "2026-12-12T18:25:30Z"
+  },
+  "charmbracelet/crush": {
+    "text": "面向所有人的魅力型智能体编程 💘",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "MervinPraison/PraisonAI": {
+    "text": "面向高度监管团队及希望在自有电脑上使用 AI 者的私有 AI 智能体。开源 Python 智能体框架，可完全离线运行。",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "TecharoHQ/anubis": {
+    "text": "衡量传入 HTTP 请求的灵魂，以阻止 AI 爬虫",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "Bennettxai/FounderOS": {
+    "text": "开源单人企业指挥中心：在一个实时仪表盘中，以 AI 辅助部门（通信、漏斗、社交、财务、智能体与知识图谱）运营一人公司。",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "chiphuyen/aie-book": {
+    "text": "[WIP] AI 工程师资源。亦包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "comet-ml/opik": {
+    "text": "调试、评估并监控你的 LLM 应用、RAG 系统与智能体工作流，提供全面追踪、自动评估与生产级仪表盘。",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "GoogleChrome/modern-web-guidance-src": {
+    "text": "让你的编程智能体及时掌握最新 Web 最佳实践",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "Tencent/LoopForge": {
+    "text": "面向编程智能体交付的自托管工作流。通过脚本与人工审批关卡编排 CodeBuddy、Codex 与 Claude Code。包含面向编程助手的本地工作流。",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
+  },
+  "n8n-io/n8n": {
+    "text": "具备原生 AI 能力的公平代码工作流自动化平台。融合可视化搭建与自定义代码，支持自托管或云端，400+ 集成。",
+    "source": "deepseek-flash",
+    "at": "2026-12-13T17:55:12Z"
   }
 }
