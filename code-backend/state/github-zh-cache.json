@@ -34,11 +34,6 @@
     "source": "deepseek-flash",
     "at": "2026-11-15T17:47:02Z"
   },
-  "metadist/synaplan": {
-    "text": "掌控流程：一个开源 AI 平台，整合知识、模型与渠道——网页、WhatsApp、邮件、Outlook、Nextcloud 和 ownCloud。本地与云端模型并行，每条回答均显示成本。",
-    "source": "deepseek-flash",
-    "at": "2026-11-16T11:34:02Z"
-  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "text": "一项 AI 技能，为跨多个平台构建专业 UI/UX 提供设计智能。",
     "source": "deepseek-flash",
@@ -89,16 +84,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
-  "croffasia/itsaplan": {
-    "text": "开源、自托管的 Linear 与 Plane 替代方案，支持团队与 AI 代理协作进行项目管理和问题跟踪，共同规划并交付产品。",
-    "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
-  },
-  "facebookresearch/segment-anything": {
-    "text": "该仓库提供运行 SegmentAnything 模型（SAM）推理的代码、预训练模型检查点下载链接，以及展示如何使用该模型的示例 notebook。",
-    "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
-  },
   "AgriciDaniel/claude-seo": {
     "text": "Claude Code 的通用 SEO 技能，含 29 个子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告。",
     "source": "deepseek-flash",
@@ -126,11 +111,6 @@
   },
   "ghorbelhamdi/buddy-android": {
     "text": "悬浮气泡中的 Android AI 助手：Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 替你操作手机——读屏、点击、输入。使用自己的套餐，开源，无需 root、adb 或电脑。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
-  },
-  "facebookresearch/sam2": {
-    "text": "该仓库提供运行 Meta Segment Anything Model 2（SAM 2）推理的代码、预训练模型检查点下载链接及使用示例笔记本。",
     "source": "deepseek-flash",
     "at": "2026-12-11T03:47:32Z"
   },
@@ -199,11 +179,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-13T17:55:12Z"
   },
-  "TecharoHQ/anubis": {
-    "text": "衡量传入 HTTP 请求的灵魂，以阻止 AI 爬虫",
-    "source": "deepseek-flash",
-    "at": "2026-12-13T17:55:12Z"
-  },
   "Bennettxai/FounderOS": {
     "text": "开源单人企业指挥中心：在一个实时仪表盘中，以 AI 辅助部门（通信、漏斗、社交、财务、智能体与知识图谱）运营一人公司。",
     "source": "deepseek-flash",
@@ -211,11 +186,6 @@
   },
   "chiphuyen/aie-book": {
     "text": "[WIP] AI 工程师资源。亦包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
-    "source": "deepseek-flash",
-    "at": "2026-12-13T17:55:12Z"
-  },
-  "comet-ml/opik": {
-    "text": "调试、评估并监控你的 LLM 应用、RAG 系统与智能体工作流，提供全面追踪、自动评估与生产级仪表盘。",
     "source": "deepseek-flash",
     "at": "2026-12-13T17:55:12Z"
   },
@@ -233,5 +203,40 @@
     "text": "具备原生 AI 能力的公平代码工作流自动化平台。融合可视化搭建与自定义代码，支持自托管或云端，400+ 集成。",
     "source": "deepseek-flash",
     "at": "2026-12-13T17:55:12Z"
+  },
+  "heygen-com/hyperframes": {
+    "text": "开源 AI 视频编辑器：编辑自己的素材，或用 Claude Code、Codex 或免费 Studio 应用创建和重制任意视频。编写 HTML，渲染 MP4。由 HeyGen 出品。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "KeygraphHQ/shannon": {
+    "text": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具。它分析源代码，识别攻击向量，并执行真实利用以在上线前证明漏洞。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "jamiepine/voicebox": {
+    "text": "开源 AI 语音工作室。克隆、听写、创作。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "weave-os/router": {
+    "text": "面向智能体系统的模型路由器。在 50ms 内将每个提示路由到合适的模型。仅需更改端点即可降低成本 40-70%。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "future-agi/future-agi": {
+    "text": "开源端到端平台，用于评估、观测和改进 LLM 与 AI 智能体应用。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "kvcache-ai/Mooncake": {
+    "text": "Mooncake 是 Kimi 的服务平台，Kimi 是 Moonshot AI 提供的领先 LLM 服务。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "NVIDIA/SkillEvaluator": {
+    "text": "多层级框架，用于评估 AI 智能体技能和插件，包含质量门禁、安全扫描、测试框架兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量技能如何影响智能体行为的实时智能体评估。提供可复用的 CI 模板，将每项检查带入任意仓库。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
   }
 }

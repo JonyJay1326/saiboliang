@@ -1,38 +1,32 @@
 {
-  "20826cff8d151180676906b47665f4342d99ccfe62be923dde47c34313f55ff5": {
-    "title": "议题状态与仓库看板预览版改进",
-    "summary": "自推出议题状态与仓库看板公开预览版以来，我们根据你的反馈做出了多项改进。文章《议题状态与仓库看板预览版改进》首发于 The GitHub Blog。",
+  "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e": {
+    "title": "认识 Skydive",
+    "summary": "Skydive 让 ChatGPT 实时查看并操作你的 Mac。你可以输入文字或语音指令，并在它工作时进行引导。",
     "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
+    "at": "2026-12-14T19:29:35Z"
   },
-  "58ebb1f8099ddd958f99b08cfe3d32050a94ca55c809779b9de96854f1933b88": {
-    "title": "议题产物现已正式可用",
+  "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573": {
+    "title": "在 CodeRabbit，一位设计师用 Codex 将想法变成软件",
+    "summary": "从第一个 pull request 到客户喜爱的动画，Isabella Wang 使用 Codex 将设计一路推进到生产环境。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "4261e1d82f344623a81627520c57045626932be3be0eda7dea137b37ea98a5aa": {
+    "title": "Package firewall 现已支持 Python 包",
+    "summary": "GitHub package firewall 现可依据企业策略检查从 PyPI 拉取的 Python 包，将此前仅覆盖 npm 包的保护扩展至 Python。",
+    "source": "deepseek-flash",
+    "at": "2026-12-14T19:29:35Z"
+  },
+  "90b5f5f7e33b8e94bffd0c5aa36c64011a645c0c7a8273dc65dafaa5dc043e8b": {
+    "title": "用于已完成 SARIF 上传的代码扫描 webhook",
     "summary": null,
     "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
+    "at": "2026-12-14T19:29:35Z"
   },
-  "8f7aa77710cbcb6436b5c53ee77706662111a0a173829908b550a5472ef7242f": {
-    "title": "查看并移除组织对你 npm 包的访问权限",
-    "summary": null,
+  "753f06bdc4db4339fd31cbc01a838cda9df98bc84a778e5e7dc584691c123a8d": {
+    "title": "当 AI 模型不断变强时，公司应该投资什么？",
+    "summary": "编者按：本文是 Nemotron Labs 博客系列的一部分，探讨最新开放模型、数据集和训练技术如何帮助企业在 NVIDIA 平台上构建专用 AI 系统与应用。",
     "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
-  },
-  "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5": {
-    "title": "Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
-    "summary": "Mozilla 称用 GPT-6 Cyber 测试约三周发现 146 个 Firefox 漏洞，浏览器工程师评估并审查修复后才推送给用户。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
-  },
-  "34c9d7b5e73b0d86ce3013ff2bff6d21fb4e6e80a4049ab40be3e87b43b0c630": {
-    "title": "缓解电网拥堵",
-    "summary": "CANOS-PST 与 CANOS-Switch 帮助电网运营商在毫秒级缓解电网拥堵。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
-  },
-  "b3a2a4699990e58c6491dd788af0504607c923605c9af5a0c9254c1a19c67a20": {
-    "title": "GitHub Copilot 中的决策模型",
-    "summary": "现在可在 Copilot SDK 及所有客户端中以编程方式使用决策模型（公开预览）。",
-    "source": "deepseek-flash",
-    "at": "2026-12-13T17:55:12Z"
+    "at": "2026-12-14T19:29:35Z"
   }
 }
