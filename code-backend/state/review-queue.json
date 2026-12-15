@@ -114,30 +114,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "a2ui-project/a2ui",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
-      "sourceUrl": "https://github.com/a2ui-project/a2ui"
-    },
-    "id": "4bdf6edda70a6858ddec533b7fcb929538136e8ed1a3e7961b7e1ee584fac3a7",
-    "status": "pending",
-    "createdAt": "2026-11-15T17:47:02Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ag-ui-protocol/ag-ui",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "sourceUrl": "https://github.com/ag-ui-protocol/ag-ui"
-    },
-    "id": "9ae327c969f576c952d4e623adcf947247fa7e9da90da108d9e02324f823b1e4",
-    "status": "pending",
-    "createdAt": "2026-11-19T01:14:48Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "getarcaneapp/arcane",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -159,18 +135,6 @@
     "id": "522f84650360b38294ddff9498567f21c2e2ab877e087328b6367d3ff3d40095",
     "status": "pending",
     "createdAt": "2026-11-21T11:15:17Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "DeanChensj/jiangshan-map",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
-      "sourceUrl": "https://github.com/DeanChensj/jiangshan-map"
-    },
-    "id": "aabf43e9f3ecf6add223b77533d2c0d62ecbb7f65da2672a1f478493f0f5d722",
-    "status": "pending",
-    "createdAt": "2026-11-25T13:04:57Z"
   },
   {
     "kind": "github-classification",
@@ -318,18 +282,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "NVIDIA-NeMo/Nemotron",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
-      "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron"
-    },
-    "id": "dc9b95b3f47fd8358ef86e37bfaaf6c4fb9455b9024c3acc954c9021d4dfc7cd",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "LadybirdBrowser/ladybird",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -337,30 +289,6 @@
       "sourceUrl": "https://github.com/LadybirdBrowser/ladybird"
     },
     "id": "b33dd6a08d66451735cc69f2c58cc40f24fbc313178773d4114cde9f4b4b054f",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "apache/kafka",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Apache Kafka - A distributed event streaming platform",
-      "sourceUrl": "https://github.com/apache/kafka"
-    },
-    "id": "a87e3b0b983b23c4f57978e65c0387555be803581f942e8d6f80d97bcc306067",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "nextcloud/server",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "☁️ Nextcloud server, a safe home for all your data",
-      "sourceUrl": "https://github.com/nextcloud/server"
-    },
-    "id": "9d97d35e2bff60b8c5e21ebded9ad79bb58816c8658001e30d8e9908a2f24fdd",
     "status": "pending",
     "createdAt": "2026-12-04T16:00:34Z"
   },
@@ -414,30 +342,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "Facepunch/sbox-public",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games",
-      "sourceUrl": "https://github.com/Facepunch/sbox-public"
-    },
-    "id": "d74df9e592c0afef5192d5a88f34904b7be69f59cfc082585c47a5d2cb797d75",
-    "status": "pending",
-    "createdAt": "2026-12-05T12:07:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "FreeTubeApp/FreeTube",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An Open Source YouTube app for privacy",
-      "sourceUrl": "https://github.com/FreeTubeApp/FreeTube"
-    },
-    "id": "a948dda44957e02a942fc23e65feb2a6b856c4aa3dff1b56db2a878016a735b7",
-    "status": "pending",
-    "createdAt": "2026-12-05T12:07:33Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ArnasDon/wacrm",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -469,18 +373,6 @@
       "sourceUrl": "https://github.com/hellzerg/optimizer"
     },
     "id": "19d5b125d44b1d431ab37519ee352636b46a59778ad61bc0afe0a80b459f0572",
-    "status": "pending",
-    "createdAt": "2026-12-06T12:04:18Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "docmirror/dev-sidecar",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
-      "sourceUrl": "https://github.com/docmirror/dev-sidecar"
-    },
-    "id": "65dc4911aee291d65c8cafaba72e974893140e771241d255b80d6e73af49307b",
     "status": "pending",
     "createdAt": "2026-12-06T12:04:18Z"
   },
@@ -522,18 +414,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "honojs/hono",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Web framework built on Web Standards",
-      "sourceUrl": "https://github.com/honojs/hono"
-    },
-    "id": "5358290b47eb85805d205197f923055d4dd1d5da770368eff7e2a64d596535e7",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ahmedkhaleel2004/gitdiagram",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -553,42 +433,6 @@
       "sourceUrl": "https://github.com/fluxcd/flux2"
     },
     "id": "459e03b1974dce0426c5dea4f15b1363fd609e40c1542cdfb32612e420d54e0c",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "helm/helm",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Kubernetes Package Manager",
-      "sourceUrl": "https://github.com/helm/helm"
-    },
-    "id": "9e1d7ee13b6a3223bfec1d4e1e3a59497b391eff7f62719818b860f8dfc2e74a",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "goharbor/harbor",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "sourceUrl": "https://github.com/goharbor/harbor"
-    },
-    "id": "bbec6aa135546d095e209f003da9848d8b77a212ab5dc5656fb293aaad01d13c",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "d2lang/d2",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-      "sourceUrl": "https://github.com/d2lang/d2"
-    },
-    "id": "a6824d23ad37030269278e26c90dcb422c886463a3c09baa9700c0287fb3e4cd",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -642,18 +486,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "lizhipay/acg-faka",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
-      "sourceUrl": "https://github.com/lizhipay/acg-faka"
-    },
-    "id": "fe240eded988938a6853e8399e4a43237370b133e0784b376d6e6f1e5d56cf05",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "twobirdsfly/Hentai-Park",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -673,18 +505,6 @@
       "sourceUrl": "https://github.com/hindsightai/hindsight"
     },
     "id": "9b629d8d8681180e046963902a313e9af80e28c127cd2ba64edd47adcdd5a950",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "dragonflydb/dragonfly",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A modern replacement for Redis and Memcached",
-      "sourceUrl": "https://github.com/dragonflydb/dragonfly"
-    },
-    "id": "5b44aac7384fba53d3f73595f54c2f31b2730e301a2a493d3ed97539b8c2d5c3",
     "status": "pending",
     "createdAt": "2026-12-11T19:44:33Z"
   },
@@ -759,18 +579,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "Wan-Video/Wan2.2",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "sourceUrl": "https://github.com/Wan-Video/Wan2.2"
-    },
-    "id": "9b4dacaadeab6be3409e04d9377d8b138faeaf964b1badff2a1c4f2d83f74899",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "prometheus/prometheus",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -819,18 +627,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "aureuserp/aureuserp",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Free and Open Source ERP software",
-      "sourceUrl": "https://github.com/aureuserp/aureuserp"
-    },
-    "id": "99a1ce430a8165db3267fd1c271dbfb27ac3f219b8ddd3072b08795a2ccc4638",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "bookorbit/bookorbit",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -850,18 +646,6 @@
       "sourceUrl": "https://github.com/NousResearch/hermes-agent"
     },
     "id": "9d7c8a0729151bf567d68cbc58ab7865fc81395a71b0640b9a8f74125ba2e42d",
-    "status": "pending",
-    "createdAt": "2026-12-13T17:55:12Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "google-gemini/gemini-skills",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "sourceUrl": "https://github.com/google-gemini/gemini-skills"
-    },
-    "id": "a7f1cb040f041bedec22292becb3c27c24273c9db37d02de0795a3f85e267dd2",
     "status": "pending",
     "createdAt": "2026-12-13T17:55:12Z"
   },
@@ -891,30 +675,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "krayin/laravel-crm",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
-      "sourceUrl": "https://github.com/krayin/laravel-crm"
-    },
-    "id": "65c46f14d2431c89003ed80929faaecab325ea978d21714d0ca1c6140bc77b6a",
-    "status": "pending",
-    "createdAt": "2026-12-13T17:55:12Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "xtool-org/xtool",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "sourceUrl": "https://github.com/xtool-org/xtool"
-    },
-    "id": "2efcbc183ef16f44494d85c447e191b652d9388ccec2f1a111f86ed63b6b92a0",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "Marker-Inc-Korea/AutoRAG",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -927,18 +687,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "ClickHouse/ClickHouse",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "sourceUrl": "https://github.com/ClickHouse/ClickHouse"
-    },
-    "id": "f96c7aec21888dd7261732e4c1e9dc81ce1854f946e3ebfc17b79d1c67876921",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "openai/openai-cookbook",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -946,30 +694,6 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook"
     },
     "id": "5b88966468540323efd3417bebf60ea6fc6f9e964eededdef0ab5c090f5f9801",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "anthropics/courses",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Anthropic's educational courses",
-      "sourceUrl": "https://github.com/anthropics/courses"
-    },
-    "id": "24f461c5300ba76bd045ebfcf3fc9c47b5e07fb1e893a14fe0ba19741843bbdd",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "google-gemini/cookbook",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Examples and guides for using the Gemini API",
-      "sourceUrl": "https://github.com/google-gemini/cookbook"
-    },
-    "id": "82d2bc36be90563588f1cf49ebf3a49b44b839e7ea3a5670bdb9e3baafe09f6b",
     "status": "pending",
     "createdAt": "2026-12-14T19:29:35Z"
   },
@@ -999,30 +723,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "slint-ui/slint",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
-      "sourceUrl": "https://github.com/slint-ui/slint"
-    },
-    "id": "b537aa9a1ec3433b499578c45fdca65d8f8bc58096766ded5c47c236c4fd25f8",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "microg/GmsCore",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Free implementation of Play Services",
-      "sourceUrl": "https://github.com/microg/GmsCore"
-    },
-    "id": "0e98f7cd54dae523939db9076d083310121613e2b9e69045bf7a3edb02b87670",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "halo-dev/halo",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1045,21 +745,6 @@
     "createdAt": "2026-12-14T19:29:35Z"
   },
   {
-    "kind": "news-future",
-    "objectId": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
-    "reason": "publication is in the future",
-    "evidence": {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
-      "publishedAt": "2026-12-14T20:00:00Z",
-      "source": "OpenAI",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    "id": "e9f81a72566b5ca791049782cb7b300b688e9073a408bb1a94b6b15118997e38",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
     "kind": "news-source",
     "objectId": "microsoft-ai",
     "reason": "HTTP 301",
@@ -1069,5 +754,221 @@
     "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
     "status": "pending",
     "createdAt": "2026-12-14T19:29:35Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "HelixDB/helix-foundry",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "sourceUrl": "https://github.com/HelixDB/helix-foundry"
+    },
+    "id": "31cd71d60f3916b28c60c3d94419d3e416337e96039fa38a71fe29a6ca7f1e54",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "simdjson/simdjson",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+      "sourceUrl": "https://github.com/simdjson/simdjson"
+    },
+    "id": "e66a0c443fabfaf82f8bdb575b14722ebbc99d671d115c08e5db81d2aea502fc",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "recastnavigation/recastnavigation",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Industry-standard navigation-mesh toolset for games",
+      "sourceUrl": "https://github.com/recastnavigation/recastnavigation"
+    },
+    "id": "12698468c819561f6950e7deb9c3bc83bb5d32276b483107c69134aa970253e7",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "InukaAsith/TwinDesk",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "sourceUrl": "https://github.com/InukaAsith/TwinDesk"
+    },
+    "id": "02393b5e3e5317070ddf15f6ae90f7e6d51b8cddb0d0862be378a037ef2e1482",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "is-a-dev/register",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "sourceUrl": "https://github.com/is-a-dev/register"
+    },
+    "id": "304dec9aa0ad2da05cedc57d35701d27f54565212b303b7bc48434b49455d970",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "juspay/hyperswitch",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "sourceUrl": "https://github.com/juspay/hyperswitch"
+    },
+    "id": "c47ee985cabf095bbc6e3be19453740cbefb7d1a7661fdcf33dc5e0157090e36",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "longbridge/gpui-kit",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "sourceUrl": "https://github.com/longbridge/gpui-kit"
+    },
+    "id": "6fd761aca05276d26bc1339ff83f23abb318920f936b5da65c3e21e5600979d9",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "steelbrain/reims-vgpu",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
+      "sourceUrl": "https://github.com/steelbrain/reims-vgpu"
+    },
+    "id": "daa47a7b8660b5005dda59789ddc00518bbd43b1062582c5d7567bbd2d1a8470",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "openai/skills",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Skills Catalog for Codex",
+      "sourceUrl": "https://github.com/openai/skills"
+    },
+    "id": "39a0354e4f9adce9599975b6183368c5df98f7c2f92ca2de54557bc8af8ed402",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Jakeschincariol/instagram-agent-skill",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "sourceUrl": "https://github.com/Jakeschincariol/instagram-agent-skill"
+    },
+    "id": "fbf173dacca9353fb2d80bab4e21261096ea28218f29e2c3dd849b0f246e2348",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "tailscale/tailscale",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "sourceUrl": "https://github.com/tailscale/tailscale"
+    },
+    "id": "add85ae44027d407285d42e981250e733bbe7f936e432cf5dfd13e77b0c8a35c",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "docker/compose",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Define and run multi-container applications with Docker",
+      "sourceUrl": "https://github.com/docker/compose"
+    },
+    "id": "76a0dc1e1d796534131c55d84cfb340dd95cf71bdbf741540b72e0f99e81da7f",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "SunshineStream/Sunshine",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Self-hosted game stream host for Moonlight.",
+      "sourceUrl": "https://github.com/SunshineStream/Sunshine"
+    },
+    "id": "b701a3db71139b30ede13db770239d4fd6abcf0dac4f0dc4b391faf313a30fc7",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "mg-chao/snow-shot",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
+      "sourceUrl": "https://github.com/mg-chao/snow-shot"
+    },
+    "id": "dc709ea2a90844abbeb005b2bf0f2a8cff776b010f41aa360cd97cb6d6207bb6",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "yuaotian/antigravity-proxy",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
+      "sourceUrl": "https://github.com/yuaotian/antigravity-proxy"
+    },
+    "id": "edde20a55aebd41a52d310da1f411e874c5405a10bd7c3db2842cd9ed74faa0f",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "greensock/GSAP",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "sourceUrl": "https://github.com/greensock/GSAP"
+    },
+    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Smart-Paocai/VioletToolBox",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "一款面向安卓开发的多功能玩机工具箱",
+      "sourceUrl": "https://github.com/Smart-Paocai/VioletToolBox"
+    },
+    "id": "b8d18a655ce90f4eb92ed8073202721287990e55eb389a1f1ecc85793b15ef8e",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "FortoGraphy/prism-download-manager",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "sourceUrl": "https://github.com/FortoGraphy/prism-download-manager"
+    },
+    "id": "b4b51fcc47a6141807fd1815e0111c7ac5e328deb72fbc18eef644de13ddcc17",
+    "status": "pending",
+    "createdAt": "2026-12-15T23:19:31Z"
   }
 ]

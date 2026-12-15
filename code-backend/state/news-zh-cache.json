@@ -11,22 +11,178 @@
     "source": "deepseek-flash",
     "at": "2026-12-14T19:29:35Z"
   },
-  "4261e1d82f344623a81627520c57045626932be3be0eda7dea137b37ea98a5aa": {
-    "title": "Package firewall 现已支持 Python 包",
-    "summary": "GitHub package firewall 现可依据企业策略检查从 PyPI 拉取的 Python 包，将此前仅覆盖 npm 包的保护扩展至 Python。",
-    "source": "deepseek-flash",
-    "at": "2026-12-14T19:29:35Z"
-  },
-  "90b5f5f7e33b8e94bffd0c5aa36c64011a645c0c7a8273dc65dafaa5dc043e8b": {
-    "title": "用于已完成 SARIF 上传的代码扫描 webhook",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-14T19:29:35Z"
-  },
   "753f06bdc4db4339fd31cbc01a838cda9df98bc84a778e5e7dc584691c123a8d": {
     "title": "当 AI 模型不断变强时，公司应该投资什么？",
     "summary": "编者按：本文是 Nemotron Labs 博客系列的一部分，探讨最新开放模型、数据集和训练技术如何帮助企业在 NVIDIA 平台上构建专用 AI 系统与应用。",
     "source": "deepseek-flash",
     "at": "2026-12-14T19:29:35Z"
+  },
+  "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0": {
+    "title": "判断力泡沫",
+    "summary": "Hemanth Asirvatham 与 Elliott Mokski 探讨为何即便有超级智能 AI，获取建议的成本仍为人类判断力留出空间。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7": {
+    "title": "动态怪异机器编程",
+    "summary": "OpenAI 使用 GPT-6 Cyber 与动态怪异机器编程评估 NGINX HTTP/2 漏洞。部分缺陷的可利用性可能比此前认为的更可靠。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
+    "title": "AI 应用正在加速，企业间的差距也在扩大",
+    "summary": "2026 年企业 AI 使用量翻倍以上，智能体在各行业扩散。了解前沿企业如何运用 AI，以及如何为 2027 年的智能体企业做准备。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c": {
+    "title": "Meesho 如何让 AI 清理低风险拉取请求",
+    "summary": "Meesho 的代码审查系统基于 GPT‑6.1 Sol 与 Codex SDK 构建，检查已证实的缺陷，并将高风险变更标记给人工审查。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a": {
+    "title": "OpenAI 与 NORAD 为“NORAD Tracks Santa”带来更多节日魔力",
+    "summary": "探索 OpenAI 与 NORAD 在 Holiday Workshop 中的三项节日活动：装扮精灵、设计玩具，或为经典节日故事加入自己的创意。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813": {
+    "title": "在超级智能时代保留人类理解",
+    "summary": "OpenAI 阐述其如何计划让 AI 研究保持在人类指导下，以及为何不会追求完全递归式自我改进。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d": {
+    "title": "保险是答案吗？",
+    "summary": "Dean Ball 探讨保险公司如何利用独立评估，为研究实验室内部前沿 AI 智能体失控的风险定价。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850": {
+    "title": "Ollive AI 借助 Decisions API 与 Codex 约束智能体",
+    "summary": "Ollive AI 正在构建 AI 责任保险层，使用 Decisions API 标记潜在违规，并用 Codex 测试修复方案。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "be7dd943d58146611d41c5ec13034d24e628432e1a6fc6d8c5c54dccf60a589b": {
+    "title": "MIXI 各团队如何用 Codex 构建软件",
+    "summary": "MIXI 使用 Codex 测试手机游戏并跨团队构建工具。一名从未编程的员工约一周内将机器人连接到传感器进行试验。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "472a13cd5b8ace52619ddef56bca7bb4c10159ed1d996028aae67ac8b618baa7": {
+    "title": "Google Flow 中更有帮助的创意智能体",
+    "summary": "一段展示 Flow 发布影片的视频",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "d479c9a88cf521215d7ca1567778c02e66530929d0e4325af4877df22f5d3eb7": {
+    "title": "Gemini 4 如何帮助科学家加速研究",
+    "summary": "抽象 3D 数字艺术：半透明磨砂玻璃带、蓝色分子几何晶格、细金杆与光滑球体置于石质基座上，背景为蓝色渐变。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "3681d10be0013ba113feb00d1cf2e6074720b6ea91237425d9e0d27b01bee1bf": {
+    "title": "新数据显示科学家实际如何使用 AI",
+    "summary": "深蓝色图形，带有发光连接点网格，文字为“Google AI & Economy. AI in Science: Early insights.”",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "c5aed2515ead2fc7092c451c6090e6f043c2401bda821ff636ecf9265ba4827e": {
+    "title": "从 6000 万次 AI 交互中学到的 3 件事",
+    "summary": "文字“AI & Economy ATLAS v2.0 2026”叠加在线框地球图形上，右上角为 Google G 标志。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "6b2e7b3a5c370fec9ac52ac45c6243a68cdb5fe98edd2202a1b4e3822d364a21": {
+    "title": "Lyria 4：将音乐生成演进为共同创作",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "eae2e5f8a61966bbe6cb3756e70338c976cc0078ac5a5ca32b65365afa128e07": {
+    "title": "Gemini 4 如何帮助科学家加速研究",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "5efddc4eda891ef0d9d48ba75edd277a4468f9b0757ba173654059e3673b3cd5": {
+    "title": "Gemini Decision 2：前沿决策模型",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "d71259c76250b9ee142fe17edad0acb4f01aca38c19801a997045dd05b0f5199": {
+    "title": "GitHub Copilot 模型将于 2026 年 12 月 14 日弃用",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "628fd5e50f67be4d60f19c35e7ac70aeefef10aaf81adf4b47d4e2800a9e56d4": {
+    "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中可用",
+    "summary": "Kimi K3.1 Pro 是 Moonshot AI 面向多步骤编码任务的开放权重模型，现已在 GitHub Copilot 中正式可用。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "77c3c283318ab9d476bdf5772af11937f59326083f338f0f69a0fdbd81936b94": {
+    "title": "GitHub Enterprise Cloud 在印度和巴西的数据驻留功能正式可用",
+    "summary": "GitHub Enterprise Cloud 在巴西和印度的数据驻留功能现已正式可用，让客户在选择代码和仓库存储位置时拥有更大灵活性…",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "ceff02a730a655343afde814151290f96c4db49b11b650bebba7a7fcfa6e4904": {
+    "title": "GitHub Enterprise Server 3.23 正式可用",
+    "summary": "GitHub Enterprise Server（GHES）3.23 现已可用，并在整个平台引入新功能。以下是 3.23 版本的一些亮点：",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "bf6b1659f65c7861c90cea875e1b2a9435628bcb634e9b934de88b23d9c5a610": {
+    "title": "GitHub Copilot 云会话现已支持计算机使用",
+    "summary": "现在可以让 GitHub Copilot 在云端运行、测试和调试应用，无需在本地机器上进行设置。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "2887519e3c9f418e0dda8d329b12b425dc4a1173af68477c27cb7f482c53cbbd": {
+    "title": "拉取请求产物现已进入公开预览",
+    "summary": "拉取请求现在新增 Artifacts 标签页，为人员、应用和代理提供专门位置，用于附加分析、演示及其他关于变更的交互式证据。拉取请求产物现…",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "02fd53cd50909177d984571ce910093095dcead295020f8ccedba9f38dbadf0d": {
+    "title": "云端 Agent Merge 新增审查修复并简化推广",
+    "summary": "借助 Agent Merge，Copilot 会监视你的拉取请求并自动修复阻碍合并的问题，从而加快拉取请求合并。Agent Merge 已在云端可用，并…",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "2c869848a53dcf22a1ea2df0a6c24343642958af4c85139d81a32067a4381602": {
+    "title": "Copilot Automations：更轻松的共享与新工具",
+    "summary": "现在可以在仓库之间复制自动化，并通过链接与他人共享。自动化还可与 issue 和拉取请求产物配合使用，并可在分支之间切换。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "02f8a2c0a3452ab0df45d84444360499e6f605e2e21e679d025c13e0bf7fd29d": {
+    "title": "Copilot 代码审查：Max、Adaptive、安全扫描正式可用，新增 30% 折扣",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "8ad938bbb2dacf354fc5126ae4c60372789b92abbb852dcf728122026e171ef3": {
+    "title": "GitHub Noodles 进入技术预览",
+    "summary": "GitHub 通过提交、拉取请求、审查和检查成为代码的记录系统。这些基础机制为团队提供了一种共同信任软件的方式。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "43cf792f1251276460521c12e2e51a47a8f9923c5bbf5b99629adb92d1e88844": {
+    "title": "从 AI 支出到 AI 价值的路径贯穿你的基础设施",
+    "summary": "在 Ignite 上，Microsoft 推出了覆盖整个技术栈的功能，帮助组织管理 AI 投资。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
+  },
+  "2854b45cc41e43d2e1a08042c06a55471a623a20d875f783f5c042cef95a7fe7": {
+    "title": "OpenRouter Decisions API v1：决策与提取，一个端点",
+    "summary": "Decisions API v1 将校准判断和类型化提取统一到单个端点：一个带键的问题映射、十六种问题类型、一次生成和一张账单。",
+    "source": "deepseek-flash",
+    "at": "2026-12-15T23:19:31Z"
   }
 }
