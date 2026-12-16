@@ -102,18 +102,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "agent-substrate/substrate",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Agent Substrate: the core system",
-      "sourceUrl": "https://github.com/agent-substrate/substrate"
-    },
-    "id": "3d1e8126636a1b3b3ed066e60654b7ed283f0f4d19ce1d32143c956d83a2ad8b",
-    "status": "pending",
-    "createdAt": "2026-11-13T11:08:04Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "getarcaneapp/arcane",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -438,30 +426,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "rancher/rancher",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Complete container management platform",
-      "sourceUrl": "https://github.com/rancher/rancher"
-    },
-    "id": "054e5b0609024c46ce550d336fdb621abe3b22528f1c399ce3936046a0e250d6",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "grafana/loki",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Like Prometheus, but for logs.",
-      "sourceUrl": "https://github.com/grafana/loki"
-    },
-    "id": "a64a75dbedd9e6fce16283d15f5661a460dcbeccdb00b7d5bb039a140ff27ec2",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "files-community/Files",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -469,18 +433,6 @@
       "sourceUrl": "https://github.com/files-community/Files"
     },
     "id": "d688a96acd03b1524b73482af0633b09294193e141905ed3885fead8bc61f935",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "grapedjuice/ytm-rs",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "sourceUrl": "https://github.com/grapedjuice/ytm-rs"
-    },
-    "id": "94a53aceec48bd3070876c150e6d5efc8f860aa2917ac41d33aca541c0308b97",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -663,30 +615,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "jimmgreen/pulse",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | QQ Group 1043250162",
-      "sourceUrl": "https://github.com/jimmgreen/pulse"
-    },
-    "id": "d9da777975ea5721eeb151551f1db204e2e6977516b192a26d826084332dfcbb",
-    "status": "pending",
-    "createdAt": "2026-12-13T17:55:12Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Marker-Inc-Korea/AutoRAG",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
-      "sourceUrl": "https://github.com/Marker-Inc-Korea/AutoRAG"
-    },
-    "id": "7af343e17b5241d933a94567bb8eac92afc4f1c8e2f91da4867a8b069ad74803",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "openai/openai-cookbook",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -817,18 +745,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "juspay/hyperswitch",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
-      "sourceUrl": "https://github.com/juspay/hyperswitch"
-    },
-    "id": "c47ee985cabf095bbc6e3be19453740cbefb7d1a7661fdcf33dc5e0157090e36",
-    "status": "pending",
-    "createdAt": "2026-12-15T23:19:31Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "longbridge/gpui-kit",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -889,18 +805,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "docker/compose",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Define and run multi-container applications with Docker",
-      "sourceUrl": "https://github.com/docker/compose"
-    },
-    "id": "76a0dc1e1d796534131c55d84cfb340dd95cf71bdbf741540b72e0f99e81da7f",
-    "status": "pending",
-    "createdAt": "2026-12-15T23:19:31Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "SunshineStream/Sunshine",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -920,30 +824,6 @@
       "sourceUrl": "https://github.com/mg-chao/snow-shot"
     },
     "id": "dc709ea2a90844abbeb005b2bf0f2a8cff776b010f41aa360cd97cb6d6207bb6",
-    "status": "pending",
-    "createdAt": "2026-12-15T23:19:31Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "yuaotian/antigravity-proxy",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
-      "sourceUrl": "https://github.com/yuaotian/antigravity-proxy"
-    },
-    "id": "edde20a55aebd41a52d310da1f411e874c5405a10bd7c3db2842cd9ed74faa0f",
-    "status": "pending",
-    "createdAt": "2026-12-15T23:19:31Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "greensock/GSAP",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "sourceUrl": "https://github.com/greensock/GSAP"
-    },
-    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
     "status": "pending",
     "createdAt": "2026-12-15T23:19:31Z"
   },
@@ -970,5 +850,502 @@
     "id": "b4b51fcc47a6141807fd1815e0111c7ac5e328deb72fbc18eef644de13ddcc17",
     "status": "pending",
     "createdAt": "2026-12-15T23:19:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "openai/plugins",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "OpenAI Plugins",
+      "sourceUrl": "https://github.com/openai/plugins"
+    },
+    "id": "2e53828fcb2898d142667d3ab8654c2ffb2568234e1a1a70dd872da7865ff106",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "honojs/hono",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Web framework built on Web Standards",
+      "sourceUrl": "https://github.com/honojs/hono"
+    },
+    "id": "5358290b47eb85805d205197f923055d4dd1d5da770368eff7e2a64d596535e7",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Wan-Video/Wan2.2",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "sourceUrl": "https://github.com/Wan-Video/Wan2.2"
+    },
+    "id": "9b4dacaadeab6be3409e04d9377d8b138faeaf964b1badff2a1c4f2d83f74899",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "d2lang/d2",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+      "sourceUrl": "https://github.com/d2lang/d2"
+    },
+    "id": "a6824d23ad37030269278e26c90dcb422c886463a3c09baa9700c0287fb3e4cd",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "superplanehq/superplane",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open Source workflow engine for building your own software factory.",
+      "sourceUrl": "https://github.com/superplanehq/superplane"
+    },
+    "id": "34b01e50dd7919bc3283722417e60fe2e8ce11b3328cfa6fd076ff1f02bbea4e",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ClickHouse/ClickHouse",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "sourceUrl": "https://github.com/ClickHouse/ClickHouse"
+    },
+    "id": "f96c7aec21888dd7261732e4c1e9dc81ce1854f946e3ebfc17b79d1c67876921",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "NVIDIA-NeMo/Nemotron",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
+      "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron"
+    },
+    "id": "dc9b95b3f47fd8358ef86e37bfaaf6c4fb9455b9024c3acc954c9021d4dfc7cd",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "anthropics/courses",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Anthropic's educational courses",
+      "sourceUrl": "https://github.com/anthropics/courses"
+    },
+    "id": "24f461c5300ba76bd045ebfcf3fc9c47b5e07fb1e893a14fe0ba19741843bbdd",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ruvnet/RuView",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "sourceUrl": "https://github.com/ruvnet/RuView"
+    },
+    "id": "0fadb702a3fe7d042012de26c1ca81c9ee6e15f68a8194797b735c27304da6e6",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "microg/GmsCore",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free implementation of Play Services",
+      "sourceUrl": "https://github.com/microg/GmsCore"
+    },
+    "id": "0e98f7cd54dae523939db9076d083310121613e2b9e69045bf7a3edb02b87670",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "zalexdev/strykerapp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Magic tool for pentest from your android device!",
+      "sourceUrl": "https://github.com/zalexdev/strykerapp"
+    },
+    "id": "e39d0224c0ed1e0027316f92dc5363ca5d3beb39c4c292ec214ab6b02f7309d9",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "TelegramMessenger/Telegram-Android",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Telegram for Android source",
+      "sourceUrl": "https://github.com/TelegramMessenger/Telegram-Android"
+    },
+    "id": "e43dfdeb80eb13d9cd38b9cd24147a45b15bc766cc9cfa07f021d57e0d80e16c",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "nextcloud/server",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "☁️ Nextcloud server, a safe home for all your data",
+      "sourceUrl": "https://github.com/nextcloud/server"
+    },
+    "id": "9d97d35e2bff60b8c5e21ebded9ad79bb58816c8658001e30d8e9908a2f24fdd",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "docmirror/dev-sidecar",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
+      "sourceUrl": "https://github.com/docmirror/dev-sidecar"
+    },
+    "id": "65dc4911aee291d65c8cafaba72e974893140e771241d255b80d6e73af49307b",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "a2ui-project/a2ui",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "sourceUrl": "https://github.com/a2ui-project/a2ui"
+    },
+    "id": "4bdf6edda70a6858ddec533b7fcb929538136e8ed1a3e7961b7e1ee584fac3a7",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "yt-dlp/yt-dlp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A feature-rich command-line audio/video downloader",
+      "sourceUrl": "https://github.com/yt-dlp/yt-dlp"
+    },
+    "id": "36b56a8f95945009f0e161f63cd31b33e5feb5f1f3ddc6a511fab2e4721992d1",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "microsoft/markitdown",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "sourceUrl": "https://github.com/microsoft/markitdown"
+    },
+    "id": "3f51d3da8280a860f9e5e93cc0e57c0e345186587bd319362c7c46692620e7e7",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "grafana/grafana",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "sourceUrl": "https://github.com/grafana/grafana"
+    },
+    "id": "f06e1bcb447ea2447332c0877fa547b4d095fe6a1458ae1c34cadc11a9148a0b",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "juanfont/headscale",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "sourceUrl": "https://github.com/juanfont/headscale"
+    },
+    "id": "1f500a9726c5bdb479d45153206a11a7adf0ce7765f7e4ab8d201485c103ac9d",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ggml-org/whisper.cpp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Port of OpenAI's Whisper model in C/C++",
+      "sourceUrl": "https://github.com/ggml-org/whisper.cpp"
+    },
+    "id": "c30be1d1c46e73ea8a39d73f02387778a19eaca25e3dbe81eaff141e5d5719ee",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "throneproj/Throne",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
+      "sourceUrl": "https://github.com/throneproj/Throne"
+    },
+    "id": "7768d51bf9dd4a63a0e64d1e68b24180e11b79440c7f11e74b5e9c474f0b0e0a",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "builtbybel/FluentCleaner",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.",
+      "sourceUrl": "https://github.com/builtbybel/FluentCleaner"
+    },
+    "id": "16d78b0feb5d91777aad6718679ee80afe640d7e0b0e07d4f22f06fb0b48b9db",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "jellyfin/jellyfin",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The Free Software Media System - Server Backend & API",
+      "sourceUrl": "https://github.com/jellyfin/jellyfin"
+    },
+    "id": "1463911a487eb1a1f3d5e5a63297f0fe24419e11b49b7474822fc5afb32a6c66",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ViceVerse-cz/Serein",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
+      "sourceUrl": "https://github.com/ViceVerse-cz/Serein"
+    },
+    "id": "6e07ee0651c34b74c9439c0e99ee9650bff98fcda64c83aca111e2c72de70d47",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "4199fd02471d87c54b07cfccb2f4cc4c518a53e36a3885b075cbd3e02420a06d",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "ac667b6ebb1198ad15acb006855b61de5554ec5c6251c66ebf254e5b6208c7f0",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "5aba59bd568bc3316812e4f311ded435cac8fb41cae6095478927c069794232a",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "22ed3741ccfa62030b53d24ccfb05bb039ed4289e2c77293b514862068078bed",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "ddcbda59e5408a91b095e059d1b9af9e314efe101f27a3cc4ef1f1d1280f5812",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "728a8924deb9c413b79ec11169a4ece78c568585733bd6e280d45c3c68982555",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "acd980a01e567980308cb96dff142885ddc8c236d836423b783f71c48b84edfa",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "14f38874e43b07c3fedf15a1666bebb678de5bea7f4b5a39828149fa66dbc177",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "cbc814f1a6ffe09b3f42be65255375aa9bd7fc26a8f571b8e28a708671364e20",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "aaa27eaa8977ea7ed683edffa08a8d85bae982ce39c0649148b25ebb4c298510",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "f58d44a1f0031867aa291875eeaffcdc86f3f5daa2621d59c1eb2d563b057f3b",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "321744cafe828b5070019b4fe307fa8e29f6168e12a0d03fc250753ebc906702",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "417a043a8e658cf7c8f2337d3c4912d9b50f3dfd152927926781a8f6dfbd695a",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "2f5c0f9081d73194e4d8e0870756085240ebf70c008a27096840a9b5ddfb1af5",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "878f74e951982553b0e2d10435f2a4366c341def68119058c9ca249848d20a31",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "fc3ac4b4b3202292097e9500d27b96a7ab2e3b7a162f4180317f56e5274edfd8",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "0f4f1f1a24df315a9ef8c26baf2d578a3cdc746f236e11740995894d86d3ccd0",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "046a3954f669d721fc3d4bbff7d1a02ac1be4e216be80dbeec3283c904af3163",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "d3343dbbf45a9997c16dae1b8dd66d37c68947b16eb364c4d4dbb8cb5a990f35",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "10d5ea45d4e532023460262081d1d0c5a7e90ac080a4c36525b3968ece4aa41a",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "5ff0756a9c29f1b0f42cde124db6b71e40c82d6a3c89cac32224fa67936fd9e5",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "91e69ea0ebb5a9262f8c7e697141fa756450bf4d9b7dc6e7e39fa42fdfab8c6d",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "94c1f1888c40feb9386d91f15684f6402bc3ac79f45b31f827c9a1ba36871c1a",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "882d83761bf6f33ed6336abd9d7df3700959d7622f6fae1f2f57aae5c035b9df",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "237056f30703d03c6d9973884099883ed1efd2dda2fb9886360074a6c87fb04e",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "fb9e0cdb3ba38e912d81524ba341379e8703aa35e2b16a42a8295cd0be247e4c",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "d20115088f574e43f529cfb91a49cce26ea32d27911b867e10792d4afe70359a",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "9ab0598336eb5b8e32ac56623e0b648fff999710d2352b33c461a5400eba3330",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "4c0929bd246ddb8dfc3c2e37c8414f619222292cca8434574203fcf110f80aa8",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "9c9124f3730da5ceaf568ca79cf7ac47af16892f0a16ac00967ec802cbf2253a",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "79b13e5cea0895bcb5d0301eb54b897e4f29a3d93974583631101c14201bbf15",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "7598d4a8d97b6bdd4e3dc35a0c2cced29d598d4adc23c0b52451175f24e25439",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "def2329ab558cb4d7b49e00d0d2e25bbad697a8d86b2ea27de7026115cebbd30",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "a40585e45a42993d9ca30ec32ef3a3601bc09c8858a4eeaab426ece53d510abb",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "8299e74a1d3b451cda56a9dd7434503b739f64efc35eb9301dd7344cbd474088",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "f27b6744d8d5894398a02590e6815327a18fb75d720cf7ef2ee6c4b4444294e5",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "73a4ff9bb0c9bd4c38d00bca76b60101dada6097203ef2679e671b1894c1a696",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "c9d8efc158a1fe8325d607114bff1ad0efed1e42227edb2b7b6b521115ede9a5",
+    "status": "pending",
+    "createdAt": "2026-12-16T14:30:55Z"
   }
 ]

@@ -64,16 +64,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-07T13:41:14Z"
   },
-  "AgriciDaniel/claude-seo": {
-    "text": "Claude Code 的通用 SEO 技能，含 29 个子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、代理就绪、外链、本地 SEO、电商、国际 SEO、Google API 及报告。",
-    "source": "deepseek-flash",
-    "at": "2026-12-08T14:35:01Z"
-  },
-  "ruvnet/ruflo": {
-    "text": "🌊 原始智能体框架。部署智能多玩家集群，协调自主工作流，构建对话式 AI 系统。具备自适应记忆、自学习智能、联邦、向量 RAG 集成，原生支持 Claude Code / Codex / Hermes 等",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
-  },
   "koala73/worldmonitor": {
     "text": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——实时地缘政治、冲突、航运咽喉点、市场与国家风险。",
     "source": "deepseek-flash",
@@ -134,18 +124,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-13T17:55:12Z"
   },
-  "MervinPraison/PraisonAI": {
-    "text": "面向高度监管团队及希望在自有电脑上使用 AI 者的私有 AI 智能体。开源 Python 智能体框架，可完全离线运行。",
-    "source": "deepseek-flash",
-    "at": "2026-12-13T17:55:12Z"
-  },
   "Tencent/LoopForge": {
     "text": "面向编程智能体交付的自托管工作流。通过脚本与人工审批关卡编排 CodeBuddy、Codex 与 Claude Code。包含面向编程助手的本地工作流。",
-    "source": "deepseek-flash",
-    "at": "2026-12-13T17:55:12Z"
-  },
-  "n8n-io/n8n": {
-    "text": "具备原生 AI 能力的公平代码工作流自动化平台。融合可视化搭建与自定义代码，支持自托管或云端，400+ 集成。",
     "source": "deepseek-flash",
     "at": "2026-12-13T17:55:12Z"
   },
@@ -164,16 +144,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-14T19:29:35Z"
   },
-  "future-agi/future-agi": {
-    "text": "开源端到端平台，用于评估、观测和改进 LLM 与 AI 智能体应用。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。",
-    "source": "deepseek-flash",
-    "at": "2026-12-14T19:29:35Z"
-  },
-  "NVIDIA/SkillEvaluator": {
-    "text": "多层级框架，用于评估 AI 智能体技能和插件，包含质量门禁、安全扫描、测试框架兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量技能如何影响智能体行为的实时智能体评估。提供可复用的 CI 模板，将每项检查带入任意仓库。",
-    "source": "deepseek-flash",
-    "at": "2026-12-14T19:29:35Z"
-  },
   "cloudflare/security-audit-skill": {
     "text": "用于多阶段安全审计的编码代理技能，提供经独立验证、机器可读的发现结果",
     "source": "deepseek-flash",
@@ -186,11 +156,6 @@
   },
   "shiyu-coder/Kronos": {
     "text": "Kronos：金融市场语言的基础模型",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "OpenWhispr/openwhispr": {
-    "text": "语音转文字听写应用，支持本地（Nvidia Parakeet/Whisper）与云端模型（BYOK）。隐私优先，跨平台可用。",
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
@@ -208,5 +173,50 @@
     "text": "1-bit 大语言模型的官方推理框架",
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
+  },
+  "Zaneris/passenger": {
+    "text": "基于 Avalonia 的开源 C# 与 .NET IDE，支持 Windows、macOS 和 Linux：Roslyn 编辑器、自带调试器与热重载、CPU 和内存分析器、Avalonia 与 WPF 的 XAML 工具，以及面向编码代理的 MCP 服务器。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "Marker-Inc-Korea/AutoRAG": {
+    "text": "开源（Apache-2.0）本地优先、无需 Docker 的个人图书管理员代理，提供 CLI 与 MCP 服务器，可在 PDF、Office 文档、邮件、聊天和编码会话中进行本地语义文件搜索。为 Dazzi（Mac 与 Windows）提供支持",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "netease-youdao/LobsterAI": {
+    "text": "开源、本地优先的桌面 AI 代理，由 DeepSeek Harness（DSH）驱动——原生 Office 编辑、浏览器与计算机操作、多代理、MCP、插件与定时任务，可通过微信、企业微信、飞书、钉钉、QQ、Telegram 和 Discord 控制。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "googlecolab/colab-mcp": {
+    "text": "用于与 Google Colab 交互的 MCP 服务器",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "bex-co/bex": {
+    "text": "开源的 Render 替代方案——AI 原生。Git push → 构建 → 部署到自有基础设施；代理是一等用户。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "Bennettxai/FounderOS": {
+    "text": "开源的单人运营业务指挥中心：在一个实时仪表盘中，以 AI 辅助部门（沟通、漏斗、社交、财务、代理和知识图谱）运营一人公司。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "ghorbelhamdi/buddy-android": {
+    "text": "悬浮气泡中的 Android AI 助手：Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 替你操作手机——读取屏幕、点击、输入。使用你自己的套餐，开源，无需 root、adb 或电脑。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "MengTo/Skills": {
+    "text": "面向使用 Codex、Claude、Cursor 及其他 AI 编码代理的设计师和构建者的代理技能",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "metadist/synaplan": {
+    "text": "掌控流程：面向你的知识、模型和渠道的开源 AI 平台！可通过网页、WhatsApp、邮件、Outlook、Nextcloud 和 ownCloud 访问。本地与云端模型并排使用。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
   }
 }

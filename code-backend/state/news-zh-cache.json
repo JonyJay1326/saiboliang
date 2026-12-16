@@ -71,12 +71,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
-  "472a13cd5b8ace52619ddef56bca7bb4c10159ed1d996028aae67ac8b618baa7": {
-    "title": "Google Flow 中更有帮助的创意智能体",
-    "summary": "一段展示 Flow 发布影片的视频",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
   "d479c9a88cf521215d7ca1567778c02e66530929d0e4325af4877df22f5d3eb7": {
     "title": "Gemini 4 如何帮助科学家加速研究",
     "summary": "抽象 3D 数字艺术：半透明磨砂玻璃带、蓝色分子几何晶格、细金杆与光滑球体置于石质基座上，背景为蓝色渐变。",
@@ -101,27 +95,9 @@
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
-  "eae2e5f8a61966bbe6cb3756e70338c976cc0078ac5a5ca32b65365afa128e07": {
-    "title": "Gemini 4 如何帮助科学家加速研究",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
   "5efddc4eda891ef0d9d48ba75edd277a4468f9b0757ba173654059e3673b3cd5": {
     "title": "Gemini Decision 2：前沿决策模型",
     "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "d71259c76250b9ee142fe17edad0acb4f01aca38c19801a997045dd05b0f5199": {
-    "title": "GitHub Copilot 模型将于 2026 年 12 月 14 日弃用",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "628fd5e50f67be4d60f19c35e7ac70aeefef10aaf81adf4b47d4e2800a9e56d4": {
-    "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中可用",
-    "summary": "Kimi K3.1 Pro 是 Moonshot AI 面向多步骤编码任务的开放权重模型，现已在 GitHub Copilot 中正式可用。",
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
@@ -149,30 +125,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
-  "02fd53cd50909177d984571ce910093095dcead295020f8ccedba9f38dbadf0d": {
-    "title": "云端 Agent Merge 新增审查修复并简化推广",
-    "summary": "借助 Agent Merge，Copilot 会监视你的拉取请求并自动修复阻碍合并的问题，从而加快拉取请求合并。Agent Merge 已在云端可用，并…",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "2c869848a53dcf22a1ea2df0a6c24343642958af4c85139d81a32067a4381602": {
-    "title": "Copilot Automations：更轻松的共享与新工具",
-    "summary": "现在可以在仓库之间复制自动化，并通过链接与他人共享。自动化还可与 issue 和拉取请求产物配合使用，并可在分支之间切换。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "02f8a2c0a3452ab0df45d84444360499e6f605e2e21e679d025c13e0bf7fd29d": {
-    "title": "Copilot 代码审查：Max、Adaptive、安全扫描正式可用，新增 30% 折扣",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "8ad938bbb2dacf354fc5126ae4c60372789b92abbb852dcf728122026e171ef3": {
-    "title": "GitHub Noodles 进入技术预览",
-    "summary": "GitHub 通过提交、拉取请求、审查和检查成为代码的记录系统。这些基础机制为团队提供了一种共同信任软件的方式。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
   "43cf792f1251276460521c12e2e51a47a8f9923c5bbf5b99629adb92d1e88844": {
     "title": "从 AI 支出到 AI 价值的路径贯穿你的基础设施",
     "summary": "在 Ignite 上，Microsoft 推出了覆盖整个技术栈的功能，帮助组织管理 AI 投资。",
@@ -184,5 +136,29 @@
     "summary": "Decisions API v1 将校准判断和类型化提取统一到单个端点：一个带键的问题映射、十六种问题类型、一次生成和一张账单。",
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
+  },
+  "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035": {
+    "title": "Deutsche Telekom 如何将对话转化为连接",
+    "summary": "了解 Deutsche Telekom 如何利用 OpenAI 模型和 Codex 在电话通话中构建实时 AI 翻译，打破语言障碍并加速创新。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "dd31dade8a2b66d0160b4cb90c204fbcb6edae1a47c36aa6dbe27ecc8a8a82f3": {
+    "title": "为仓库提供每周定时 AI 扫描",
+    "summary": "现在可以安排 AI Scan 每周在默认分支上运行，无需手动启动每次扫描。可在仓库设置中启用每周扫描。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "196ece09f07075b6589655d0d0653125b08d2b03d131420cc7cdee6e8dbc192e": {
+    "title": "Secret scanning 新增 Datadog 和 Siemens 检测器",
+    "summary": "Secret scanning 现在会在仓库中检测到 Datadog v2 应用密钥或 Siemens 代码令牌时发出警报。",
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
+  },
+  "b4d984e4568a0dca69ba95c6d320b0311e14e1e3b6a506fa2e1f7260121a74bf": {
+    "title": "按需 secret scanning 扩展至 VS Code Chat",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-16T14:30:55Z"
   }
 }
