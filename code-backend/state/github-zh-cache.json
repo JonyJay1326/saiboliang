@@ -69,11 +69,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-11T03:47:32Z"
   },
-  "microsoft/agent-framework": {
-    "text": "用于构建、编排和部署 AI 智能体及多智能体工作流的框架，支持 Python 和 .NET。",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T03:47:32Z"
-  },
   "BaaRai/ARTEX": {
     "text": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
     "source": "deepseek-flash",
@@ -164,16 +159,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
-  "vshulcz/deja-vu": {
-    "text": "面向 53 个编码代理的零云端本地记忆。在磁盘上索引会话日志，590 token 的 MCP schema，亚毫秒级搜索。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "microsoft/BitNet": {
-    "text": "1-bit 大语言模型的官方推理框架",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
   "Zaneris/passenger": {
     "text": "基于 Avalonia 的开源 C# 与 .NET IDE，支持 Windows、macOS 和 Linux：Roslyn 编辑器、自带调试器与热重载、CPU 和内存分析器、Avalonia 与 WPF 的 XAML 工具，以及面向编码代理的 MCP 服务器。",
     "source": "deepseek-flash",
@@ -189,34 +174,29 @@
     "source": "deepseek-flash",
     "at": "2026-12-16T14:30:55Z"
   },
-  "googlecolab/colab-mcp": {
-    "text": "用于与 Google Colab 交互的 MCP 服务器",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
-  "bex-co/bex": {
-    "text": "开源的 Render 替代方案——AI 原生。Git push → 构建 → 部署到自有基础设施；代理是一等用户。",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
-  "Bennettxai/FounderOS": {
-    "text": "开源的单人运营业务指挥中心：在一个实时仪表盘中，以 AI 辅助部门（沟通、漏斗、社交、财务、代理和知识图谱）运营一人公司。",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
-  "ghorbelhamdi/buddy-android": {
-    "text": "悬浮气泡中的 Android AI 助手：Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 替你操作手机——读取屏幕、点击、输入。使用你自己的套餐，开源，无需 root、adb 或电脑。",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
-  "MengTo/Skills": {
-    "text": "面向使用 Codex、Claude、Cursor 及其他 AI 编码代理的设计师和构建者的代理技能",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
   "metadist/synaplan": {
     "text": "掌控流程：面向你的知识、模型和渠道的开源 AI 平台！可通过网页、WhatsApp、邮件、Outlook、Nextcloud 和 ownCloud 访问。本地与云端模型并排使用。",
     "source": "deepseek-flash",
     "at": "2026-12-16T14:30:55Z"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "text": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 更完美",
+    "source": "deepseek-flash",
+    "at": "2026-12-17T17:14:16Z"
+  },
+  "future-agi/future-agi": {
+    "text": "开源端到端平台，用于评估、观测和改进 LLM 与 AI agent 应用。追踪·评估·模拟·数据集·网关·护栏。可自托管。Apache 2.0。",
+    "source": "deepseek-flash",
+    "at": "2026-12-17T17:14:16Z"
+  },
+  "MervinPraison/PraisonAI": {
+    "text": "开源 Python 框架，用于 AI agent 团队。可在 Telegram、Discord、Slack 或 WhatsApp 中运行，可按计划运行并设支出上限，也可在本地完全离线运行。",
+    "source": "deepseek-flash",
+    "at": "2026-12-17T17:14:16Z"
+  },
+  "monid-ai/monid": {
+    "text": "Monid——面向 agent 工具的 OpenRouter。加入社区：https://discord.gg/rQzztcgJV8",
+    "source": "deepseek-flash",
+    "at": "2026-12-17T17:14:16Z"
   }
 }
