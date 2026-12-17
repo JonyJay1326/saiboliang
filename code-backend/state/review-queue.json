@@ -66,17 +66,6 @@
     "createdAt": "2026-09-25T06:59:08Z"
   },
   {
-    "kind": "news-item",
-    "objectId": "8844055d4f3ec016ca85274412a85f5b11f94389afab5fb16b741e375f9a2a01",
-    "reason": "invalid feed item: unexpected news host",
-    "evidence": {
-      "source": "Microsoft Azure"
-    },
-    "id": "7cf70305375abf3f38eab7aa2f230706b13cc6854d6e02fb9de1c3b2e7ddcaff",
-    "status": "pending",
-    "createdAt": "2026-11-10T11:19:31Z"
-  },
-  {
     "kind": "github-classification",
     "objectId": "pingdotgg/t3code",
     "reason": "AI applicability uncertain",
@@ -409,18 +398,6 @@
       "sourceUrl": "https://github.com/ahmedkhaleel2004/gitdiagram"
     },
     "id": "f954508e529d0db480e0654c115dd8ff9e0437304ba80826f53ad908829c28c9",
-    "status": "pending",
-    "createdAt": "2026-12-11T03:47:32Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "fluxcd/flux2",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "sourceUrl": "https://github.com/fluxcd/flux2"
-    },
-    "id": "459e03b1974dce0426c5dea4f15b1363fd609e40c1542cdfb32612e420d54e0c",
     "status": "pending",
     "createdAt": "2026-12-11T03:47:32Z"
   },
@@ -1057,18 +1034,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "grafana/grafana",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "sourceUrl": "https://github.com/grafana/grafana"
-    },
-    "id": "f06e1bcb447ea2447332c0877fa547b4d095fe6a1458ae1c34cadc11a9148a0b",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "juanfont/headscale",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1124,18 +1089,6 @@
       "sourceUrl": "https://github.com/jellyfin/jellyfin"
     },
     "id": "1463911a487eb1a1f3d5e5a63297f0fe24419e11b49b7474822fc5afb32a6c66",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ViceVerse-cz/Serein",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
-      "sourceUrl": "https://github.com/ViceVerse-cz/Serein"
-    },
-    "id": "6e07ee0651c34b74c9439c0e99ee9650bff98fcda64c83aca111e2c72de70d47",
     "status": "pending",
     "createdAt": "2026-12-16T14:30:55Z"
   },
@@ -1347,5 +1300,65 @@
     "id": "c9d8efc158a1fe8325d607114bff1ad0efed1e42227edb2b7b6b521115ede9a5",
     "status": "pending",
     "createdAt": "2026-12-16T14:30:55Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ikawrakow/ik_llama.cpp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "llama.cpp fork with additional SOTA quants and improved performance",
+      "sourceUrl": "https://github.com/ikawrakow/ik_llama.cpp"
+    },
+    "id": "36e5fbd6184ccd205889d472a9027746c51436fbcdbd1372d7e6ae3ea5184cee",
+    "status": "pending",
+    "createdAt": "2026-12-17T09:58:52Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Facepunch/sbox-public",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games",
+      "sourceUrl": "https://github.com/Facepunch/sbox-public"
+    },
+    "id": "d74df9e592c0afef5192d5a88f34904b7be69f59cfc082585c47a5d2cb797d75",
+    "status": "pending",
+    "createdAt": "2026-12-17T09:58:52Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "VlcekM/MeitouClient",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
+      "sourceUrl": "https://github.com/VlcekM/MeitouClient"
+    },
+    "id": "5b666a43a0c03b7e469e66b954438e8eba8f2513ab692400a90402bcbcdf6b72",
+    "status": "pending",
+    "createdAt": "2026-12-17T09:58:52Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "duplicati/duplicati",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Store securely encrypted backups in the cloud!",
+      "sourceUrl": "https://github.com/duplicati/duplicati"
+    },
+    "id": "c6254be464f8d158d0bc1f9aacf497caa4c7fa20b3629614f4965f4127e0ec0b",
+    "status": "pending",
+    "createdAt": "2026-12-17T09:58:52Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "hxreborn/morphe-patches",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+      "sourceUrl": "https://github.com/hxreborn/morphe-patches"
+    },
+    "id": "569b92d5ef5fdddd22c9c1981619f63a104f3057d9b790f6c4364c61bcf689af",
+    "status": "pending",
+    "createdAt": "2026-12-17T09:58:52Z"
   }
 ]
