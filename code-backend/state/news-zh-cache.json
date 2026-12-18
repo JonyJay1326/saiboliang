@@ -1,10 +1,4 @@
 {
-  "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e": {
-    "title": "认识 Skydive",
-    "summary": "Skydive 让 ChatGPT 实时查看并操作你的 Mac。你可以输入文字或语音指令，并在它工作时进行引导。",
-    "source": "deepseek-flash",
-    "at": "2026-12-14T19:29:35Z"
-  },
   "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0": {
     "title": "判断力泡沫",
     "summary": "Hemanth Asirvatham 与 Elliott Mokski 探讨为何即便有超级智能 AI，获取建议的成本仍为人类判断力留出空间。",
@@ -14,30 +8,6 @@
   "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7": {
     "title": "动态怪异机器编程",
     "summary": "OpenAI 使用 GPT-6 Cyber 与动态怪异机器编程评估 NGINX HTTP/2 漏洞。部分缺陷的可利用性可能比此前认为的更可靠。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
-    "title": "AI 应用正在加速，企业间的差距也在扩大",
-    "summary": "2026 年企业 AI 使用量翻倍以上，智能体在各行业扩散。了解前沿企业如何运用 AI，以及如何为 2027 年的智能体企业做准备。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c": {
-    "title": "Meesho 如何让 AI 清理低风险拉取请求",
-    "summary": "Meesho 的代码审查系统基于 GPT‑6.1 Sol 与 Codex SDK 构建，检查已证实的缺陷，并将高风险变更标记给人工审查。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a": {
-    "title": "OpenAI 与 NORAD 为“NORAD Tracks Santa”带来更多节日魔力",
-    "summary": "探索 OpenAI 与 NORAD 在 Holiday Workshop 中的三项节日活动：装扮精灵、设计玩具，或为经典节日故事加入自己的创意。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
-  "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d": {
-    "title": "保险是答案吗？",
-    "summary": "Dean Ball 探讨保险公司如何利用独立评估，为研究实验室内部前沿 AI 智能体失控的风险定价。",
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
@@ -71,21 +41,9 @@
     "source": "deepseek-flash",
     "at": "2026-12-15T23:19:31Z"
   },
-  "2854b45cc41e43d2e1a08042c06a55471a623a20d875f783f5c042cef95a7fe7": {
-    "title": "OpenRouter Decisions API v1：决策与提取，一个端点",
-    "summary": "Decisions API v1 将校准判断和类型化提取统一到单个端点：一个带键的问题映射、十六种问题类型、一次生成和一张账单。",
-    "source": "deepseek-flash",
-    "at": "2026-12-15T23:19:31Z"
-  },
   "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035": {
     "title": "Deutsche Telekom 如何将对话转化为连接",
     "summary": "了解 Deutsche Telekom 如何利用 OpenAI 模型和 Codex 在电话通话中构建实时 AI 翻译，打破语言障碍并加速创新。",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
-  "dd31dade8a2b66d0160b4cb90c204fbcb6edae1a47c36aa6dbe27ecc8a8a82f3": {
-    "title": "为仓库提供每周定时 AI 扫描",
-    "summary": "现在可以安排 AI Scan 每周在默认分支上运行，无需手动启动每次扫描。可在仓库设置中启用每周扫描。",
     "source": "deepseek-flash",
     "at": "2026-12-16T14:30:55Z"
   },
@@ -125,12 +83,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-17T09:58:52Z"
   },
-  "0593a1cc366451255eb3e8f14d2b5a9e1ad4740c2d6dced30e2a243c772bd110": {
-    "title": "GitHub Copilot 现已在 Xcode 中正式可用",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-17T09:58:52Z"
-  },
   "e00047b08f5ec22d2e86932aa8e9e28517f6150eaa2f3f0bb12d55f80de1eea4": {
     "title": "GitHub CLI：新登录默认使用会过期的令牌",
     "summary": null,
@@ -139,36 +91,6 @@
   },
   "5183f82fbc2169a973fdf400b330008b02855d90eb6a59291a708a40480b6ff8": {
     "title": "企业团队现支持最多 15,000 名成员",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-17T09:58:52Z"
-  },
-  "19508bb1e087e48272bd41f1e0fead58c5950438365c271d5be2a7b4618351f8": {
-    "title": "通过 REST API 将代码扫描警报分配给智能体自动修复",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-17T09:58:52Z"
-  },
-  "7e782466285d6271740bed345481f23445e942be37bf04f59905eeb0661294ff": {
-    "title": "GitHub Copilot 应用中的 MCP Apps",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-17T09:58:52Z"
-  },
-  "50d42373b66ad04adf9d64f63b52ab424156b2c461f2834a8de10da7fd471aa9": {
-    "title": "GitHub Enterprise Importer 的新 IP 范围",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-17T09:58:52Z"
-  },
-  "4227f905ace00767d3479b4d0a6d3d8e1d655301bd1dfee5ae98b2b8b19834d5": {
-    "title": "通过 REST API 下载 GitHub Enterprise Server 许可证",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-17T09:58:52Z"
-  },
-  "c42cf22a4ccb7f53df94a1c281c5d1d15ee640d95db4c9c89c5fe8810e839952": {
-    "title": "可验证的主权：Microsoft 与 Intel® 如何将信任构建到每一层",
     "summary": null,
     "source": "deepseek-flash",
     "at": "2026-12-17T09:58:52Z"
@@ -214,5 +136,47 @@
     "summary": "开发者将前沿 AI 模型与 NVIDIA Omniverse 库结合，构建用于探索场景、排查故障和改进设计的应用。",
     "source": "deepseek-flash",
     "at": "2026-12-17T17:14:16Z"
+  },
+  "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9": {
+    "title": "全球选举后报告",
+    "summary": "OpenAI 回顾 ChatGPT 如何在 2026 年帮助选民查找可靠信息。报告涵盖遏制 AI 滥用和保护选举系统的努力。",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T09:45:31Z"
+  },
+  "f7984861a185681ca2f3fc795a3a5ce07f2b7192466bfa5851ce53ac5c6b9c59": {
+    "title": "修正 Copilot 使用指标中的 VS Code 代理计数",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-18T09:45:31Z"
+  },
+  "757af6d81012d1a5f3bc2decd83737d51f2f57f65f536effdab9dd1f03821888": {
+    "title": "GitHub Copilot 应用版本现已在使用指标 API 中提供",
+    "summary": "现在，你可以在按用户统计的 Copilot 使用指标报告中查看每位用户记录的最新 Copilot 应用版本。",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T09:45:31Z"
+  },
+  "5537dc015911f3698f4f43e7c300c35267c5e527866df01e43773273f35e1c7f": {
+    "title": "使用 GitHub MCP 服务器列出 GitHub Code Quality 发现项",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-18T09:45:31Z"
+  },
+  "871133923398b959fefab14f230a6e0d098e6702af7261ea478317cb76088f75": {
+    "title": "从拉取请求概览重新运行检查并管理审查",
+    "summary": "现在，你可以通过新的拉取请求概览页面更轻松地重新运行失败的检查并管理审查。",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T09:45:31Z"
+  },
+  "f4c4a9a78fcbc3948a13efe1839d2d641424bff24832c1b81b7c4d82511f4252": {
+    "title": "使用 dotfiles 自定义云端 GitHub Copilot",
+    "summary": "现在，你可以将个人技能、自定义代理和自定义指令推送到 dotfiles 仓库，从而将其引入云端 Copilot。你的自定义配置会跟随你跨云端会话使用……",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T09:45:31Z"
+  },
+  "d2c5683a0005f2549e5fdba8f255d8894d2ddf995ec7ab9d553f3866298675aa": {
+    "title": "Mistral 5. Nano 与 Flash",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-18T09:45:31Z"
   }
 }

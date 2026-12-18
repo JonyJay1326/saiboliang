@@ -319,18 +319,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "elastic/elasticsearch",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "sourceUrl": "https://github.com/elastic/elasticsearch"
-    },
-    "id": "8e40842a26edf6e558794b2506e4a35a8fd353e5b072ef847c91fddd523431f2",
-    "status": "pending",
-    "createdAt": "2026-12-08T14:35:01Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ahmedkhaleel2004/gitdiagram",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -503,28 +491,6 @@
       "sourceUrl": "https://github.com/longbridge/nsh"
     },
     "id": "9cf2239d4a09c0516f568b30dc321f0f31148b3d633cc9fbf3260448aba0b3a1",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "2496b04d798c4b7a56b24ab224ce11ad4db9245970b0833c821650605c24f8d3",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "2fa02bb0366e58630569d8b735a76d0a41557b71b85a8051b545bbcbf0b1fcae",
-    "status": "pending",
-    "createdAt": "2026-12-14T19:29:35Z"
-  },
-  {
-    "kind": "news-source",
-    "objectId": "microsoft-ai",
-    "reason": "HTTP 301",
-    "evidence": {
-      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
-    },
-    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
     "status": "pending",
     "createdAt": "2026-12-14T19:29:35Z"
   },
@@ -1026,14 +992,49 @@
     "createdAt": "2026-12-17T17:14:16Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "zhipu-news",
-    "reason": "network error: URLError",
+    "kind": "plans",
+    "objectId": "claude-plans",
+    "reason": "official terms changed; retaining prior record",
     "evidence": {
-      "url": "https://www.zhipuai.cn/zh/news"
+      "sourceUrl": "https://claude.com/pricing"
     },
-    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
+    "id": "b1d8ef7f9e820137b1aa04bb71c6c9cd8ea388f8b18873ab00b2262a04549bee",
     "status": "pending",
-    "createdAt": "2026-12-17T17:14:16Z"
+    "createdAt": "2026-12-18T09:45:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "google-gemini/gemini-skills",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills"
+    },
+    "id": "a7f1cb040f041bedec22292becb3c27c24273c9db37d02de0795a3f85e267dd2",
+    "status": "pending",
+    "createdAt": "2026-12-18T09:45:31Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "pocket-id/pocket-id",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "sourceUrl": "https://github.com/pocket-id/pocket-id"
+    },
+    "id": "3798d1e0d3e1283fa96e621147b4e48aa85604c111ca13d1f9975dbed4b1b408",
+    "status": "pending",
+    "createdAt": "2026-12-18T09:45:31Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "8844055d4f3ec016ca85274412a85f5b11f94389afab5fb16b741e375f9a2a01",
+    "reason": "invalid feed item: unexpected news host",
+    "evidence": {
+      "source": "Microsoft Azure"
+    },
+    "id": "7cf70305375abf3f38eab7aa2f230706b13cc6854d6e02fb9de1c3b2e7ddcaff",
+    "status": "pending",
+    "createdAt": "2026-12-18T09:45:31Z"
   }
 ]
