@@ -34,11 +34,6 @@
     "source": "deepseek-flash",
     "at": "2026-11-30T13:52:34Z"
   },
-  "jiwoochris/artex-global": {
-    "text": "ARTEX 全球版：LLM 多智能体自主渗透测试框架，默认英文，可切换韩文、中文、西班牙文、日文，仅限授权防御与检测用途（上游：Autumn-27/ARTEX，AGPL-3.0）",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T04:27:21Z"
-  },
   "magnitudedev/magnitude": {
     "text": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
     "source": "deepseek-flash",
@@ -84,18 +79,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-11T19:44:33Z"
   },
-  "karpathy/autoresearch": {
-    "text": "AI 智能体在单 GPU nanochat 训练上自动开展研究",
-    "source": "deepseek-flash",
-    "at": "2026-12-11T19:44:33Z"
-  },
   "garrytan/gstack": {
     "text": "交付可信的智能体编写代码：审查、QA、破坏性命令防护及自带证据的 PR，适用于 Claude Code 等编码智能体。",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
-  },
-  "genspark-ai/genoffice": {
-    "text": "免费开源 AI Office 套件：Docs、Sheets、Slides、PDF、Markdown 与 HTML 编辑器，内置 AI 智能体，并提供 genoffice CLI 与智能体技能，让 Claude Code、Codex 和 Cursor 在本地创建和编辑真实 .docx/.xlsx/.pptx 文件。自带密钥。支持 macOS、Windows 和 Linux。",
     "source": "deepseek-flash",
     "at": "2026-12-12T18:25:30Z"
   },
@@ -198,5 +183,35 @@
     "text": "Monid——面向 agent 工具的 OpenRouter。加入社区：https://discord.gg/rQzztcgJV8",
     "source": "deepseek-flash",
     "at": "2026-12-17T17:14:16Z"
+  },
+  "yuan278501381/Tools3000": {
+    "text": "原生 C++20/Rust 28 工具 Windows 套件（空闲约 7.6 MB，无 Electron）：即时 NTFS 与内容搜索（+350 KB MCP）、SnapZones 与工作区、CapsLayer、持久剪贴板、文本扩展、8 语离线 OCR 与 1:1 翻译、自动缩放 Studio 录制、空格预览、手势与 <2 MB 查看器。",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T16:48:49Z"
+  },
+  "Bennettxai/FounderOS": {
+    "text": "开源单人企业指挥中心：以 AI 辅助部门（沟通、漏斗、社交、财务、代理与知识图谱）在一个实时仪表盘中运营一人公司。",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T16:48:49Z"
+  },
+  "GTAI-1/flow-mcp": {
+    "text": "在 Mac 或 Windows 上通过 Claude、Codex 或本地控制面板驱动 Google Flow，使用 Google AI 订阅额度而非按次计费的视频 API，无需浏览器扩展。",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T16:48:49Z"
+  },
+  "googlecolab/colab-mcp": {
+    "text": "用于与 Google Colab 交互的 MCP 服务器",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T16:48:49Z"
+  },
+  "jub0t/Concat": {
+    "text": "开源 CapCut 替代品（含 MCP）。",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T16:48:49Z"
+  },
+  "MengTo/Skills": {
+    "text": "面向使用 Codex、Claude、Cursor 等 AI 编程代理的设计师与构建者的代理技能",
+    "source": "deepseek-flash",
+    "at": "2026-12-18T16:48:49Z"
   }
 }
