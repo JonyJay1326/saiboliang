@@ -628,18 +628,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "builtbybel/FluentCleaner",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.",
-      "sourceUrl": "https://github.com/builtbybel/FluentCleaner"
-    },
-    "id": "16d78b0feb5d91777aad6718679ee80afe640d7e0b0e07d4f22f06fb0b48b9db",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "jellyfin/jellyfin",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -652,144 +640,12 @@
   },
   {
     "kind": "news-item",
-    "objectId": "4199fd02471d87c54b07cfccb2f4cc4c518a53e36a3885b075cbd3e02420a06d",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "ac667b6ebb1198ad15acb006855b61de5554ec5c6251c66ebf254e5b6208c7f0",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "5aba59bd568bc3316812e4f311ded435cac8fb41cae6095478927c069794232a",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "22ed3741ccfa62030b53d24ccfb05bb039ed4289e2c77293b514862068078bed",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "ddcbda59e5408a91b095e059d1b9af9e314efe101f27a3cc4ef1f1d1280f5812",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "728a8924deb9c413b79ec11169a4ece78c568585733bd6e280d45c3c68982555",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "acd980a01e567980308cb96dff142885ddc8c236d836423b783f71c48b84edfa",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "14f38874e43b07c3fedf15a1666bebb678de5bea7f4b5a39828149fa66dbc177",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "cbc814f1a6ffe09b3f42be65255375aa9bd7fc26a8f571b8e28a708671364e20",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "aaa27eaa8977ea7ed683edffa08a8d85bae982ce39c0649148b25ebb4c298510",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "f58d44a1f0031867aa291875eeaffcdc86f3f5daa2621d59c1eb2d563b057f3b",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "321744cafe828b5070019b4fe307fa8e29f6168e12a0d03fc250753ebc906702",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "417a043a8e658cf7c8f2337d3c4912d9b50f3dfd152927926781a8f6dfbd695a",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "2f5c0f9081d73194e4d8e0870756085240ebf70c008a27096840a9b5ddfb1af5",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "878f74e951982553b0e2d10435f2a4366c341def68119058c9ca249848d20a31",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "fc3ac4b4b3202292097e9500d27b96a7ab2e3b7a162f4180317f56e5274edfd8",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "0f4f1f1a24df315a9ef8c26baf2d578a3cdc746f236e11740995894d86d3ccd0",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "046a3954f669d721fc3d4bbff7d1a02ac1be4e216be80dbeec3283c904af3163",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "d3343dbbf45a9997c16dae1b8dd66d37c68947b16eb364c4d4dbb8cb5a990f35",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "10d5ea45d4e532023460262081d1d0c5a7e90ac080a4c36525b3968ece4aa41a",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "5ff0756a9c29f1b0f42cde124db6b71e40c82d6a3c89cac32224fa67936fd9e5",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "91e69ea0ebb5a9262f8c7e697141fa756450bf4d9b7dc6e7e39fa42fdfab8c6d",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
     "objectId": "94c1f1888c40feb9386d91f15684f6402bc3ac79f45b31f827c9a1ba36871c1a",
     "reason": "Seed article structure changed",
     "evidence": {
       "source": "字节 Seed"
     },
     "id": "882d83761bf6f33ed6336abd9d7df3700959d7622f6fae1f2f57aae5c035b9df",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "237056f30703d03c6d9973884099883ed1efd2dda2fb9886360074a6c87fb04e",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "fb9e0cdb3ba38e912d81524ba341379e8703aa35e2b16a42a8295cd0be247e4c",
     "status": "pending",
     "createdAt": "2026-12-16T14:30:55Z"
   },
@@ -1004,42 +860,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "HelixDB/helix-foundry",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-      "sourceUrl": "https://github.com/HelixDB/helix-foundry"
-    },
-    "id": "31cd71d60f3916b28c60c3d94419d3e416337e96039fa38a71fe29a6ca7f1e54",
-    "status": "pending",
-    "createdAt": "2026-12-18T16:48:49Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "superplanehq/superplane",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open Source workflow engine for building your own software factory.",
-      "sourceUrl": "https://github.com/superplanehq/superplane"
-    },
-    "id": "34b01e50dd7919bc3283722417e60fe2e8ce11b3328cfa6fd076ff1f02bbea4e",
-    "status": "pending",
-    "createdAt": "2026-12-18T16:48:49Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "jrouwe/JoltPhysics",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "sourceUrl": "https://github.com/jrouwe/JoltPhysics"
-    },
-    "id": "d1df2a039d23cc694cf8ebcb780b700e77d33ff7f7a3556f782b44b9191ba3e6",
-    "status": "pending",
-    "createdAt": "2026-12-18T16:48:49Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "maboloshi/github-chinese",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1071,30 +891,6 @@
       "sourceUrl": "https://github.com/T-Auto/dsh-ops"
     },
     "id": "2bb55c5d0d631c4148f7c433ab136ffbf22d37b2b1d6d77226e502a2da0e75c0",
-    "status": "pending",
-    "createdAt": "2026-12-18T16:48:49Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "files-community/Files",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A modern file manager that helps users organize their files and folders.",
-      "sourceUrl": "https://github.com/files-community/Files"
-    },
-    "id": "d688a96acd03b1524b73482af0633b09294193e141905ed3885fead8bc61f935",
-    "status": "pending",
-    "createdAt": "2026-12-18T16:48:49Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "hellzerg/optimizer",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The finest Windows Optimizer",
-      "sourceUrl": "https://github.com/hellzerg/optimizer"
-    },
-    "id": "19d5b125d44b1d431ab37519ee352636b46a59778ad61bc0afe0a80b459f0572",
     "status": "pending",
     "createdAt": "2026-12-18T16:48:49Z"
   },
@@ -1143,17 +939,6 @@
       "sourceUrl": "https://github.com/ardia-browser/ardia"
     },
     "id": "c74c82db4b2776c5f264d320bfb843aa675ce95bfa4e2a9dae1986506c193fc0",
-    "status": "pending",
-    "createdAt": "2026-12-18T16:48:49Z"
-  },
-  {
-    "kind": "news-source",
-    "objectId": "microsoft-ai",
-    "reason": "HTTP 301",
-    "evidence": {
-      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
-    },
-    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
     "status": "pending",
     "createdAt": "2026-12-18T16:48:49Z"
   }
