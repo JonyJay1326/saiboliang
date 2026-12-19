@@ -94,11 +94,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-12T18:25:30Z"
   },
-  "openvinotoolkit/openvino": {
-    "text": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
-  },
   "charmbracelet/crush": {
     "text": "面向所有人的魅力型智能体编程 💘",
     "source": "deepseek-flash",
@@ -149,11 +144,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-16T14:30:55Z"
   },
-  "Marker-Inc-Korea/AutoRAG": {
-    "text": "开源（Apache-2.0）本地优先、无需 Docker 的个人图书管理员代理，提供 CLI 与 MCP 服务器，可在 PDF、Office 文档、邮件、聊天和编码会话中进行本地语义文件搜索。为 Dazzi（Mac 与 Windows）提供支持",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
   "netease-youdao/LobsterAI": {
     "text": "开源、本地优先的桌面 AI 代理，由 DeepSeek Harness（DSH）驱动——原生 Office 编辑、浏览器与计算机操作、多代理、MCP、插件与定时任务，可通过微信、企业微信、飞书、钉钉、QQ、Telegram 和 Discord 控制。",
     "source": "deepseek-flash",
@@ -174,11 +164,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-17T17:14:16Z"
   },
-  "MervinPraison/PraisonAI": {
-    "text": "开源 Python 框架，用于 AI agent 团队。可在 Telegram、Discord、Slack 或 WhatsApp 中运行，可按计划运行并设支出上限，也可在本地完全离线运行。",
-    "source": "deepseek-flash",
-    "at": "2026-12-17T17:14:16Z"
-  },
   "monid-ai/monid": {
     "text": "Monid——面向 agent 工具的 OpenRouter。加入社区：https://discord.gg/rQzztcgJV8",
     "source": "deepseek-flash",
@@ -186,16 +171,6 @@
   },
   "yuan278501381/Tools3000": {
     "text": "原生 C++20/Rust 28 工具 Windows 套件（空闲约 7.6 MB，无 Electron）：即时 NTFS 与内容搜索（+350 KB MCP）、SnapZones 与工作区、CapsLayer、持久剪贴板、文本扩展、8 语离线 OCR 与 1:1 翻译、自动缩放 Studio 录制、空格预览、手势与 <2 MB 查看器。",
-    "source": "deepseek-flash",
-    "at": "2026-12-18T16:48:49Z"
-  },
-  "Bennettxai/FounderOS": {
-    "text": "开源单人企业指挥中心：以 AI 辅助部门（沟通、漏斗、社交、财务、代理与知识图谱）在一个实时仪表盘中运营一人公司。",
-    "source": "deepseek-flash",
-    "at": "2026-12-18T16:48:49Z"
-  },
-  "GTAI-1/flow-mcp": {
-    "text": "在 Mac 或 Windows 上通过 Claude、Codex 或本地控制面板驱动 Google Flow，使用 Google AI 订阅额度而非按次计费的视频 API，无需浏览器扩展。",
     "source": "deepseek-flash",
     "at": "2026-12-18T16:48:49Z"
   },
@@ -213,5 +188,35 @@
     "text": "面向数据与 AI 的开放多模态目录",
     "source": "deepseek-flash",
     "at": "2026-12-19T09:20:58Z"
+  },
+  "yikart/AiToEarn": {
+    "text": "让我们用 AI 赚钱！",
+    "source": "deepseek-flash",
+    "at": "2026-12-19T15:56:10Z"
+  },
+  "0x4m4/hexstrike-ai": {
+    "text": "HexStrike AI MCP Agents 是高级 MCP 服务器，让 AI 代理（Claude、GPT、Copilot 等）自主运行 150+ 网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。无缝连接 LLM 与真实攻击性安全能力。",
+    "source": "deepseek-flash",
+    "at": "2026-12-19T15:56:10Z"
+  },
+  "deepseek-ai/3FS": {
+    "text": "高性能分布式文件系统，旨在应对 AI 训练和推理工作负载的挑战。",
+    "source": "deepseek-flash",
+    "at": "2026-12-19T15:56:10Z"
+  },
+  "CodebuffAI/freebuff": {
+    "text": "免费无限 AI 编程代理，支持桌面、终端（CLI）、浏览器和全栈应用部署，另有 Buffy 个人 AI 助手。超过 100 万开发者使用。",
+    "source": "deepseek-flash",
+    "at": "2026-12-19T15:56:10Z"
+  },
+  "CherryHQ/cherry-studio": {
+    "text": "用于模型、代理和生产力提升的 AI 工作空间。",
+    "source": "deepseek-flash",
+    "at": "2026-12-19T15:56:10Z"
+  },
+  "alirezadir/AIMLInterviews": {
+    "text": "生成式 AI、代理式 AI、多模态 AI、物理 AI 面试综合指南。经证实可获多个 FAANG offer 等的公式。",
+    "source": "deepseek-flash",
+    "at": "2026-12-19T15:56:10Z"
   }
 }
