@@ -615,61 +615,6 @@
     "createdAt": "2026-12-16T14:30:55Z"
   },
   {
-    "kind": "news-item",
-    "objectId": "4c0929bd246ddb8dfc3c2e37c8414f619222292cca8434574203fcf110f80aa8",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "9c9124f3730da5ceaf568ca79cf7ac47af16892f0a16ac00967ec802cbf2253a",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "79b13e5cea0895bcb5d0301eb54b897e4f29a3d93974583631101c14201bbf15",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "7598d4a8d97b6bdd4e3dc35a0c2cced29d598d4adc23c0b52451175f24e25439",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "def2329ab558cb4d7b49e00d0d2e25bbad697a8d86b2ea27de7026115cebbd30",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "a40585e45a42993d9ca30ec32ef3a3601bc09c8858a4eeaab426ece53d510abb",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "8299e74a1d3b451cda56a9dd7434503b739f64efc35eb9301dd7344cbd474088",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "f27b6744d8d5894398a02590e6815327a18fb75d720cf7ef2ee6c4b4444294e5",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "news-item",
-    "objectId": "73a4ff9bb0c9bd4c38d00bca76b60101dada6097203ef2679e671b1894c1a696",
-    "reason": "Seed article structure changed",
-    "evidence": {
-      "source": "字节 Seed"
-    },
-    "id": "c9d8efc158a1fe8325d607114bff1ad0efed1e42227edb2b7b6b521115ede9a5",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
     "kind": "github-classification",
     "objectId": "RuoJi6/ARTEX",
     "reason": "AI applicability uncertain",
@@ -969,14 +914,39 @@
     "createdAt": "2026-12-19T15:56:10Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "microsoft-ai",
-    "reason": "HTTP 301",
+    "kind": "github-classification",
+    "objectId": "HelixDB/helix-foundry",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
+      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "sourceUrl": "https://github.com/HelixDB/helix-foundry"
     },
-    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
+    "id": "31cd71d60f3916b28c60c3d94419d3e416337e96039fa38a71fe29a6ca7f1e54",
     "status": "pending",
-    "createdAt": "2026-12-19T15:56:10Z"
+    "createdAt": "2026-12-20T09:29:23Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "files-community/Files",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A modern file manager that helps users organize their files and folders.",
+      "sourceUrl": "https://github.com/files-community/Files"
+    },
+    "id": "d688a96acd03b1524b73482af0633b09294193e141905ed3885fead8bc61f935",
+    "status": "pending",
+    "createdAt": "2026-12-20T09:29:23Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "hxreborn/morphe-patches",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+      "sourceUrl": "https://github.com/hxreborn/morphe-patches"
+    },
+    "id": "569b92d5ef5fdddd22c9c1981619f63a104f3057d9b790f6c4364c61bcf689af",
+    "status": "pending",
+    "createdAt": "2026-12-20T09:29:23Z"
   }
 ]

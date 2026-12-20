@@ -94,11 +94,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-12T18:25:30Z"
   },
-  "charmbracelet/crush": {
-    "text": "面向所有人的魅力型智能体编程 💘",
-    "source": "deepseek-flash",
-    "at": "2026-12-13T17:55:12Z"
-  },
   "Tencent/LoopForge": {
     "text": "面向编程智能体交付的自托管工作流。通过脚本与人工审批关卡编排 CodeBuddy、Codex 与 Claude Code。包含面向编程助手的本地工作流。",
     "source": "deepseek-flash",
@@ -141,11 +136,6 @@
   },
   "Zaneris/passenger": {
     "text": "基于 Avalonia 的开源 C# 与 .NET IDE，支持 Windows、macOS 和 Linux：Roslyn 编辑器、自带调试器与热重载、CPU 和内存分析器、Avalonia 与 WPF 的 XAML 工具，以及面向编码代理的 MCP 服务器。",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
-  "netease-youdao/LobsterAI": {
-    "text": "开源、本地优先的桌面 AI 代理，由 DeepSeek Harness（DSH）驱动——原生 Office 编辑、浏览器与计算机操作、多代理、MCP、插件与定时任务，可通过微信、企业微信、飞书、钉钉、QQ、Telegram 和 Discord 控制。",
     "source": "deepseek-flash",
     "at": "2026-12-16T14:30:55Z"
   },
@@ -218,5 +208,15 @@
     "text": "生成式 AI、代理式 AI、多模态 AI、物理 AI 面试综合指南。经证实可获多个 FAANG offer 等的公式。",
     "source": "deepseek-flash",
     "at": "2026-12-19T15:56:10Z"
+  },
+  "Armur-Ai/Pentest-Swarm-AI": {
+    "text": "开源自主 AI 渗透测试工具（开源版 XBOW 替代品）。由侦察、利用与报告智能体组成的集群测试 Web 应用及 REST/GraphQL API，用非 LLM 验证预言机核验发现，支持 Claude、Gemini、OpenAI 兼容或本地 Ollama 模型。Go 语言，AGPL-3.0，alpha 阶段。",
+    "source": "deepseek-flash",
+    "at": "2026-12-20T09:29:23Z"
+  },
+  "googlecolab/colab-mcp": {
+    "text": "用于与 Google Colab 交互的 MCP 服务器",
+    "source": "deepseek-flash",
+    "at": "2026-12-20T09:29:23Z"
   }
 }
