@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-12-20T09:29:23Z",
+  "dataUpdatedAt": "2026-12-20T16:11:51Z",
   "items": [
     {
       "title": "即梦首发“六边形战士”Seedance 2.6！死磕动作、画面和镜头控制",
@@ -154,6 +154,25 @@
       "featured": true
     },
     {
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "sourceUrl": "https://www.qbitai.com/2026/12/517972.html",
+      "publishedAt": "2026-12-18T13:33:17Z",
+      "source": "量子位",
+      "summary": "大Bench理论是对的",
+      "id": "8efcf5fc555348bbd21cdf62262568201a293126abe67604d591e5b41dbd72e4",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-20T16:11:51Z",
+      "featured": null
+    },
+    {
       "title": "GitHub Mobile 中 Copilot 的独立策略",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
       "publishedAt": "2026-12-18T13:32:36Z",
@@ -171,6 +190,25 @@
       "eventType": "major-update",
       "addedAt": "2026-12-18T16:48:49Z",
       "featured": null
+    },
+    {
+      "title": "保持知情：衡量人类对智能体介导的 AI 研究的监督",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI 衡量 AI 研究中的人类监督，追踪 Codex 在设计实验时所做的决策，以及研究人员识别这些决策的频率。",
+      "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
+      "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "translatedAt": "2026-12-20T16:11:51Z",
+      "lang": "en",
+      "originalSource": "OpenAI",
+      "originalUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "originalVerifiedAt": "2026-12-20T16:11:51Z",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-20T16:11:51Z",
+      "featured": true
     },
     {
       "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
@@ -228,6 +266,63 @@
       "eventType": "major-update",
       "addedAt": "2026-12-18T16:48:49Z",
       "featured": null
+    },
+    {
+      "title": "推出支持全双工视频的 GPT-Live-1.2",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "source": "OpenAI",
+      "summary": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来全双工视频。它能在实时聆听并回应你的同时，看到你分享的内容。",
+      "id": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "translatedAt": "2026-12-20T16:11:51Z",
+      "lang": "en",
+      "originalSource": "OpenAI",
+      "originalUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "originalVerifiedAt": "2026-12-20T16:11:51Z",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-20T16:11:51Z",
+      "featured": true
+    },
+    {
+      "title": "我们如何构建 ChatGPT 中的 Intelligent UI",
+      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "source": "OpenAI",
+      "summary": "了解 OpenAI 如何利用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器构建 ChatGPT 中的 Intelligent UI。",
+      "id": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+      "originalTitle": "How we built Intelligent UI in ChatGPT",
+      "translatedAt": "2026-12-20T16:11:51Z",
+      "lang": "en",
+      "originalSource": "OpenAI",
+      "originalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "originalVerifiedAt": "2026-12-20T16:11:51Z",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-20T16:11:51Z",
+      "featured": null
+    },
+    {
+      "title": "马斯克披露 Grok 路线图:Grok4.8下周发布，Grok4.9约三至四周后推出",
+      "sourceUrl": "https://www.aibase.com/zh/news/32983",
+      "source": "AIBase",
+      "summary": "据外媒消息，12月18日，埃隆·马斯克披露了 Grok 系列模型的最新迭代与发布节奏:参数规模为1.7T 的 Grok1.7T 正在推进强化学习",
+      "publishedAt": "2026-12-18T06:57:42Z",
+      "id": "dec9ce681f6837004004861c4b7fe12ff73ee8346a20c5b61f64fc614f664eb2",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.aibase.com/zh/news/32983",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-20T16:11:51Z",
+      "featured": true
     },
     {
       "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
@@ -12865,6 +12960,6 @@
       "featured": true
     }
   ],
-  "version": "2026-12-20T09:29:23Z",
-  "generatedAt": "2026-12-20T09:29:23Z"
+  "version": "2026-12-20T16:11:51Z",
+  "generatedAt": "2026-12-20T16:11:51Z"
 }
