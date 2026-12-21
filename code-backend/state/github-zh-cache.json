@@ -14,11 +14,6 @@
     "source": "deepseek-flash",
     "at": "2026-10-30T17:02:06Z"
   },
-  "Likely7/Veyra-NRVideo": {
-    "text": "借助 DLSS 5 让 PS5 GTA6 达到 120FPS。一款 Windows 视频播放与采集增强工具，支持视频、图像和采集卡源的实时预览，结合 AI 超分辨率、DLSS5 图像增强与帧生成，带来新一代视觉体验。",
-    "source": "deepseek-flash",
-    "at": "2026-11-14T17:11:03Z"
-  },
   "mvanhorn/last30days-skill": {
     "text": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
     "source": "deepseek-flash",
@@ -179,18 +174,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-20T09:29:23Z"
   },
-  "NVIDIA/physicsnemo": {
-    "text": "PhysicsNeMo 是用于研究、实现、训练和部署前沿 Physics-AI 模型的开源框架",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
   "opendataloader-project/opendataloader-pdf": {
     "text": "面向 AI 就绪数据的 PDF 解析器。开源。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
-  "netease-youdao/LobsterAI": {
-    "text": "开源、本地优先的桌面 AI 智能体，由 DeepSeek Harness（DSH）驱动，支持原生 Office 编辑、浏览器与电脑操作、多智能体、MCP、插件与定时任务，可通过微信、企业微信、飞书、钉钉、QQ、Telegram 与 Discord 控制。",
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
   },
@@ -219,11 +204,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
   },
-  "GoogleCloudPlatform/generative-ai": {
-    "text": "Google Cloud 上生成式 AI 的示例代码和笔记本，基于 Gemini 平台",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
   "Anil-matcha/Open-Generative-AI": {
     "text": "无审查 AI 图像与视频生成器——免费 AI 图像与视频生成工作室，支持 800 多个模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤。可自托管，MIT 许可。",
     "source": "deepseek-flash",
@@ -233,5 +213,35 @@
     "text": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具包",
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
+  },
+  "RinDig/icm-architect": {
+    "text": "Agent 技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 agent 架构），或将现有文件夹重构为 ICM 工作区",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T10:45:34Z"
+  },
+  "pascalorg/editor": {
+    "text": "面向 AECO 与 scan-to-BIM 的开源 3D 建筑软件。对 agent 友好，浏览器优先，支持 MCP 与 CLI。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T10:45:34Z"
+  },
+  "CherryHQ/cherry-studio": {
+    "text": "用于模型、agent 与生产力的 AI 工作区。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T10:45:34Z"
+  },
+  "elder-plinius/T3MP3ST": {
+    "text": "自主红队平台；多 agent 攻击性安全元框架",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T10:45:34Z"
+  },
+  "alirezadir/AIMLInterviews": {
+    "text": "生成式 AI、Agentic AI、多模态 AI、物理 AI 面试综合指南。经证实可获多个 FAANG offer 的公式",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T10:45:34Z"
+  },
+  "k2-fsa/sherpa-onnx": {
+    "text": "基于下一代 Kaldi 与 onnxruntime 的语音转文本、文本转语音、说话人分离、语音增强、声源分离与 VAD，无需联网。支持嵌入式系统、Android、iOS、HarmonyOS、Raspberry Pi、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、websocket 服务端/客户端，支持 12 种编程语言",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T10:45:34Z"
   }
 }

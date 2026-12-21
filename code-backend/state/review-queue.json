@@ -271,18 +271,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "GeorgeXie2333/usque-app",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
-      "sourceUrl": "https://github.com/GeorgeXie2333/usque-app"
-    },
-    "id": "194b2dc1a27ce932110b9d81cb78bbb1eede0e045818048b54b3884b6bc6187c",
-    "status": "pending",
-    "createdAt": "2026-12-08T14:35:01Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "twobirdsfly/Hentai-Park",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -290,18 +278,6 @@
       "sourceUrl": "https://github.com/twobirdsfly/Hentai-Park"
     },
     "id": "870ef7fe0eda3efa8dcb84a6725c286a140f31011f6a4e5b9b929df47b6c28b6",
-    "status": "pending",
-    "createdAt": "2026-12-11T19:44:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "hindsightai/hindsight",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Hindsight: Agent Memory That Learns",
-      "sourceUrl": "https://github.com/hindsightai/hindsight"
-    },
-    "id": "9b629d8d8681180e046963902a313e9af80e28c127cd2ba64edd47adcdd5a950",
     "status": "pending",
     "createdAt": "2026-12-11T19:44:33Z"
   },
@@ -532,18 +508,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "juanfont/headscale",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "sourceUrl": "https://github.com/juanfont/headscale"
-    },
-    "id": "1f500a9726c5bdb479d45153206a11a7adf0ce7765f7e4ab8d201485c103ac9d",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ggml-org/whisper.cpp",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -604,18 +568,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "qbittorrent/qBittorrent",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "qBittorrent BitTorrent client",
-      "sourceUrl": "https://github.com/qbittorrent/qBittorrent"
-    },
-    "id": "c99cc9a760ee99bca3a477e2d1fde53b192f2602abd7c641fe10b7dbd03801ff",
-    "status": "pending",
-    "createdAt": "2026-12-17T17:14:16Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "horizon-rust/horizon",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -646,18 +598,6 @@
       "sourceUrl": "https://github.com/google-gemini/gemini-skills"
     },
     "id": "a7f1cb040f041bedec22292becb3c27c24273c9db37d02de0795a3f85e267dd2",
-    "status": "pending",
-    "createdAt": "2026-12-18T09:45:31Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "pocket-id/pocket-id",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
-      "sourceUrl": "https://github.com/pocket-id/pocket-id"
-    },
-    "id": "3798d1e0d3e1283fa96e621147b4e48aa85604c111ca13d1f9975dbed4b1b408",
     "status": "pending",
     "createdAt": "2026-12-18T09:45:31Z"
   },
@@ -694,18 +634,6 @@
       "sourceUrl": "https://github.com/maboloshi/github-chinese"
     },
     "id": "d540ba5b6d19c2e90e145a7c9a85c612edd562fea68a419a286b8749d54d7c88",
-    "status": "pending",
-    "createdAt": "2026-12-18T16:48:49Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "NORMAL-EX/LetRecovery",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "一款免费开源的 Windows 系统重装工具",
-      "sourceUrl": "https://github.com/NORMAL-EX/LetRecovery"
-    },
-    "id": "2e45b9841e7951c30b124bc3fe1dfc7f50c98e32aa8b84a4493f37b0f2468bd5",
     "status": "pending",
     "createdAt": "2026-12-18T16:48:49Z"
   },
@@ -771,30 +699,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "yt-dlp/yt-dlp",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A feature-rich command-line audio/video downloader",
-      "sourceUrl": "https://github.com/yt-dlp/yt-dlp"
-    },
-    "id": "36b56a8f95945009f0e161f63cd31b33e5feb5f1f3ddc6a511fab2e4721992d1",
-    "status": "pending",
-    "createdAt": "2026-12-19T15:56:10Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "yuaotian/antigravity-proxy",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
-      "sourceUrl": "https://github.com/yuaotian/antigravity-proxy"
-    },
-    "id": "edde20a55aebd41a52d310da1f411e874c5405a10bd7c3db2842cd9ed74faa0f",
-    "status": "pending",
-    "createdAt": "2026-12-19T15:56:10Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "HelixDB/helix-foundry",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -855,18 +759,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "NousResearch/hermes-agent-self-evolution",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.",
-      "sourceUrl": "https://github.com/NousResearch/hermes-agent-self-evolution"
-    },
-    "id": "783523e39c67dc06cfcea5856d4f064481e0b38bc74985aa3087d18f80362f4d",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "google-research/harness2",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -874,18 +766,6 @@
       "sourceUrl": "https://github.com/google-research/harness2"
     },
     "id": "d1c8ef3f9dd8753e48c29724679c2b857a8b5c3b59322ef1867600fcf720dc35",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "antoniaci/blackbird",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "sourceUrl": "https://github.com/antoniaci/blackbird"
-    },
-    "id": "5cbb4a8ceb02a1b01e8897f67136be8dd9c0ba4582002e070e26147dec407a3b",
     "status": "pending",
     "createdAt": "2026-12-20T16:11:51Z"
   },
@@ -946,18 +826,6 @@
       "sourceUrl": "https://github.com/recastnavigation/recastnavigation"
     },
     "id": "12698468c819561f6950e7deb9c3bc83bb5d32276b483107c69134aa970253e7",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ikawrakow/ik_llama.cpp",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "llama.cpp fork with additional SOTA quants and improved performance",
-      "sourceUrl": "https://github.com/ikawrakow/ik_llama.cpp"
-    },
-    "id": "36e5fbd6184ccd205889d472a9027746c51436fbcdbd1372d7e6ae3ea5184cee",
     "status": "pending",
     "createdAt": "2026-12-20T16:11:51Z"
   },
@@ -1199,5 +1067,293 @@
     "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
     "status": "pending",
     "createdAt": "2026-12-20T16:11:51Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "kalil0321/reverse-api-engineer",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "sourceUrl": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    "id": "5cdca76281757722c0e62ad9334b4fe67b6592cb8eaf6bfa929d59a6b10529f5",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "HKUDS/Vibe-Trading",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "sourceUrl": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    "id": "660337566e20b0fa99a20331f452f5775257c2273af9b7b3e148f5013bc01488",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "experientiallabs/experiential",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
+      "sourceUrl": "https://github.com/experientiallabs/experiential"
+    },
+    "id": "4a13303498df8979745b9570963eeb907e91f2f0adbc38f707c4e8446f552417",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "misakano7545/workbuddy2api-panel",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "sourceUrl": "https://github.com/misakano7545/workbuddy2api-panel"
+    },
+    "id": "bbb218ba2048cf32e86023610abe51451b3751e754e3a4634099057934c5fd2a",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "eugenioenko/ttt",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+      "sourceUrl": "https://github.com/eugenioenko/ttt"
+    },
+    "id": "ae4c92e03ad88c2822f717da093bffe22c3b122ffe36230a9a03f6e72eae6f84",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "meshery/meshery",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Meshery, the cloud native manager",
+      "sourceUrl": "https://github.com/meshery/meshery"
+    },
+    "id": "ed4f83a88f7b8583a17e17e959ed34333f524ee5b2cc7531f723a10c1691db12",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "JakeATX/llamAmpere",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth",
+      "sourceUrl": "https://github.com/JakeATX/llamAmpere"
+    },
+    "id": "b3b94afbfa5964c40bd140b4bc9eb140ad9af95dea0f11a4afe882da1d4778ec",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "InukaAsith/TwinDesk",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "sourceUrl": "https://github.com/InukaAsith/TwinDesk"
+    },
+    "id": "02393b5e3e5317070ddf15f6ae90f7e6d51b8cddb0d0862be378a037ef2e1482",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "AbdurazaaqMohammed/MP-Manager",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Dual pane Android file manager with focus on APKs",
+      "sourceUrl": "https://github.com/AbdurazaaqMohammed/MP-Manager"
+    },
+    "id": "e197a7de4eb90058f4c54e2492dadf7907475233a1e7c5770abaa85a786db11b",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "tlaplus/tlaplus",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
+      "sourceUrl": "https://github.com/tlaplus/tlaplus"
+    },
+    "id": "ddff1a141c4d9dbbbf847a88cb59d728ab40c3cc9a0ec8cc5c03d076755b4be2",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "dbeaver/dbeaver",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Free universal database tool and SQL client",
+      "sourceUrl": "https://github.com/dbeaver/dbeaver"
+    },
+    "id": "04340b3a6730acaf5072444cfd1e9cb7863b76e222b1f9079c05662c2a089b57",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "yc-software/qm",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Multiplayer agent harness for teams",
+      "sourceUrl": "https://github.com/yc-software/qm"
+    },
+    "id": "16a4a23cff1093be757409cba2ab77fb5eef4a22c408d4d657495c37175e551a",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "honojs/hono",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Web framework built on Web Standards",
+      "sourceUrl": "https://github.com/honojs/hono"
+    },
+    "id": "5358290b47eb85805d205197f923055d4dd1d5da770368eff7e2a64d596535e7",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "grafana/grafana",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "sourceUrl": "https://github.com/grafana/grafana"
+    },
+    "id": "f06e1bcb447ea2447332c0877fa547b4d095fe6a1458ae1c34cadc11a9148a0b",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "cli/cli",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "GitHub’s official command line tool",
+      "sourceUrl": "https://github.com/cli/cli"
+    },
+    "id": "bfaa344f796e8d99ab4a269cd53abfaff5511c9b709d1f84ee2ae2b7c6bf1762",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "zeux/meshoptimizer",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "sourceUrl": "https://github.com/zeux/meshoptimizer"
+    },
+    "id": "442862b1032d5f575285341439fcec5828e2c3716e98248642805b105345792d",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "hypery11/flipper-tesla-fsd",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
+      "sourceUrl": "https://github.com/hypery11/flipper-tesla-fsd"
+    },
+    "id": "b2fd25475847d65e05f86b233b51fa69521371f54e57228f98cba64271a1d733",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "anthropics/courses",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Anthropic's educational courses",
+      "sourceUrl": "https://github.com/anthropics/courses"
+    },
+    "id": "24f461c5300ba76bd045ebfcf3fc9c47b5e07fb1e893a14fe0ba19741843bbdd",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Devolutions/UniGetUI",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+      "sourceUrl": "https://github.com/Devolutions/UniGetUI"
+    },
+    "id": "522f84650360b38294ddff9498567f21c2e2ab877e087328b6367d3ff3d40095",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "builtbybel/FluentCleaner",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.",
+      "sourceUrl": "https://github.com/builtbybel/FluentCleaner"
+    },
+    "id": "16d78b0feb5d91777aad6718679ee80afe640d7e0b0e07d4f22f06fb0b48b9db",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "RayrenSX/iPhoneMirror",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.",
+      "sourceUrl": "https://github.com/RayrenSX/iPhoneMirror"
+    },
+    "id": "de06690f00c6b34b7e290de95a74021c1ea8653f2c442dec72babc62d159dcfb",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "bevyengine/bevy",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A refreshingly simple data-driven game engine built in Rust",
+      "sourceUrl": "https://github.com/bevyengine/bevy"
+    },
+    "id": "ebfbc47518e30db4ab721822994db75827d65d01ff29141c40138928b55eea7d",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "MorpheApp/morphe-patches",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Morphe Patches",
+      "sourceUrl": "https://github.com/MorpheApp/morphe-patches"
+    },
+    "id": "ddd086ba343c9713c80f807372268c2845b4e23a8504b999950fda65eef20d74",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "TeamNewPipe/NewPipe",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A libre lightweight streaming front-end for Android.",
+      "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
+    },
+    "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
+    "status": "pending",
+    "createdAt": "2026-12-21T10:45:34Z"
   }
 ]
