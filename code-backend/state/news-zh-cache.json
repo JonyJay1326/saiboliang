@@ -1,26 +1,80 @@
 {
-  "9de54abae847f41131685ee0439030983740304618029f9299a6b3624992d032": {
-    "title": "Meta 2026 年亮点：Muse、AI 眼镜与构建积极的 AI 未来",
-    "summary": "今年，我们推出了全球首个个人 AI 智能体 Muse，发布了新款 AI 眼镜与新功能，持续推进 AI 基础设施，并加强了对青少年的保护。",
-    "source": "deepseek-flash",
-    "at": "2026-12-19T09:20:58Z"
-  },
-  "8e8fbe7ca882a307d1fc11f77d1d8165d63f564ff58048fda7a65a032a010609": {
-    "title": "GitHub Apps 现将 Actions 工作流视为凭据",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-19T09:20:58Z"
-  },
-  "868601475200d324b20e409174d96bbf001497ae17bc9f669d1b175f84bd7046": {
-    "title": "通过现代化加强安全",
-    "summary": "Microsoft 正在加快产品和服务向后量子密码学（PQC）的过渡，并与业界合作制定保护所有人的标准。",
-    "source": "deepseek-flash",
-    "at": "2026-12-19T09:20:58Z"
-  },
   "54dbed3434b0807885daf858162bd59a5d781d877ad73b879be2f65b519b11f2": {
     "title": "GitHub 代码扫描新增 SARIF 上传完成 webhook",
     "summary": null,
     "source": "deepseek-flash",
     "at": "2026-12-21T10:45:34Z"
+  },
+  "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1": {
+    "title": "推出 OpenAI Voyager",
+    "summary": "OpenAI Voyager 是一项新计划，让公司和研究人员获得 AI 能力的下一次重大飞跃，以解决长期存在的问题并取得此前不可能的结果。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3": {
+    "title": "GPT-Ada 帮助物理学家在数十年难题上取得进展",
+    "summary": "在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们模拟加速膨胀的宇宙，并更接近实时模拟标准模型。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2": {
+    "title": "下一代游戏开发",
+    "summary": "OpenAI 使用 GPT-Ada 在两周内打造了两款游戏。我们与电影制作人改编了 CRITTERZ，并从零构建了 Bite Size Town。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "12be8caadfda849e242d8b35273b3d1afe8279f0c897c48ebcfcefa71ff2fcb9": {
+    "title": "Issue 时间线预览默认开启及草稿 Issue 状态",
+    "summary": "聚焦式 Issue 时间线公开预览将在 github.com 上对所有套餐默认启用，并将在未来一周内逐步向所有用户推出。它加载更多评论和关键更新……",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "73c4a70be09a06ebdc51f17bacf4b87cda8f5a2d3d16d02999b736c6d9b46144": {
+    "title": "GPT-Ada 现已在 GitHub Copilot 中开启私有预览",
+    "summary": "OpenAI 的 GPT-Ada 现已在 GitHub Copilot 中面向有限客户群体开启私有预览。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "aac28601f5be19b9897b9fb92a49f2c021a8fa5ac5293b5575188ca5578a5fd1": {
+    "title": "GPT-Ada 加入 Microsoft Foundry 中的 6.3 Astra：为全球最难题提供前沿智能",
+    "summary": "OpenAI 的 GPT-Ada 现已在 Microsoft Foundry 中面向部分客户开启私有预览。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "84023ad888d550df56fbbe0c30978de31aa32880153b9ac71368ae4a8edd4b94": {
+    "title": "我们如何管理 ZDR 提示词的生命周期",
+    "summary": "我们认为推理平台应让用户控制发送给模型和从模型返回的数据。因此，我们的推理端点提供零数据保留支持。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "eda34e58711c44dfcc088f7475f4d5ddb32f8b17f5f877493f9cfc960f307cb5": {
+    "title": "保障推理供应链安全：OpenRouter 如何测试和审计提供商",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "483ad74ac7ae85adbd1fb9b7d7ffd6d9e3f14dfd180eafc36b13bd7542c36174": {
+    "title": "OpenRouter 提供商金丝雀测试",
+    "summary": "零数据保留和数据政策已写入我们的提供商协议。我们还通过金丝雀探测和指纹识别测试提供商是否遵守这些规定，覆盖每个端点，无论是否启用 ZDR。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "6430b4e538dfdfabbdd689c32a202016b3ae5f3fcb5365630cbb1a5819af20ca": {
+    "title": "OpenRouter 上的提供商安全透明度",
+    "summary": "在路由到任何提供商之前查看其安全态势。提供商页面现在以一张表显示每个提供商的子处理者区域、数据中心区域、最近渗透测试日期和安全审计。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "34935646e34a7258d7a597e18326baef159ef567db23263cee50d3932155b01d": {
+    "title": "OpenRouter 加密推理：添加 :tee，提供商无法读取您的提示词",
+    "summary": null,
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
+  },
+  "0f2bafe3b2d017afed39bd071087bcce012e816c58b368b1d3ba9c0e41dadc2a": {
+    "title": "OpenRouter 推出 Verified ZDR",
+    "summary": "Verified ZDR 是零数据保留的新层级，面向达到高于我们标准 ZDR 要求的提供商。开启后，您的请求只会发送给这些提供商。",
+    "source": "deepseek-flash",
+    "at": "2026-12-21T20:17:44Z"
   }
 }

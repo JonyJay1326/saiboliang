@@ -1058,17 +1058,6 @@
     "createdAt": "2026-12-20T16:11:51Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "zhipu-news",
-    "reason": "network error: URLError",
-    "evidence": {
-      "url": "https://www.zhipuai.cn/zh/news"
-    },
-    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
     "kind": "github-classification",
     "objectId": "kalil0321/reverse-api-engineer",
     "reason": "AI applicability uncertain",
@@ -1214,18 +1203,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "honojs/hono",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Web framework built on Web Standards",
-      "sourceUrl": "https://github.com/honojs/hono"
-    },
-    "id": "5358290b47eb85805d205197f923055d4dd1d5da770368eff7e2a64d596535e7",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "grafana/grafana",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1245,42 +1222,6 @@
       "sourceUrl": "https://github.com/cli/cli"
     },
     "id": "bfaa344f796e8d99ab4a269cd53abfaff5511c9b709d1f84ee2ae2b7c6bf1762",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "zeux/meshoptimizer",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Mesh optimization library that makes meshes smaller and faster to render",
-      "sourceUrl": "https://github.com/zeux/meshoptimizer"
-    },
-    "id": "442862b1032d5f575285341439fcec5828e2c3716e98248642805b105345792d",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "hypery11/flipper-tesla-fsd",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
-      "sourceUrl": "https://github.com/hypery11/flipper-tesla-fsd"
-    },
-    "id": "b2fd25475847d65e05f86b233b51fa69521371f54e57228f98cba64271a1d733",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "anthropics/courses",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Anthropic's educational courses",
-      "sourceUrl": "https://github.com/anthropics/courses"
-    },
-    "id": "24f461c5300ba76bd045ebfcf3fc9c47b5e07fb1e893a14fe0ba19741843bbdd",
     "status": "pending",
     "createdAt": "2026-12-21T10:45:34Z"
   },
@@ -1329,30 +1270,6 @@
       "sourceUrl": "https://github.com/bevyengine/bevy"
     },
     "id": "ebfbc47518e30db4ab721822994db75827d65d01ff29141c40138928b55eea7d",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "MorpheApp/morphe-patches",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Morphe Patches",
-      "sourceUrl": "https://github.com/MorpheApp/morphe-patches"
-    },
-    "id": "ddd086ba343c9713c80f807372268c2845b4e23a8504b999950fda65eef20d74",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "TeamNewPipe/NewPipe",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A libre lightweight streaming front-end for Android.",
-      "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
-    },
-    "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
     "status": "pending",
     "createdAt": "2026-12-21T10:45:34Z"
   }
