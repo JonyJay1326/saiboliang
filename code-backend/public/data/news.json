@@ -1,6 +1,101 @@
 {
-  "dataUpdatedAt": "2026-12-21T20:17:44Z",
+  "dataUpdatedAt": "2026-12-22T10:23:36Z",
   "items": [
+    {
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518752.html",
+      "publishedAt": "2026-12-22T05:18:11Z",
+      "source": "量子位",
+      "summary": "本来只是查个小漏洞，结果一路追到了1996年",
+      "id": "eb66117cfee6c4852a59d56e47b9f9e60b0c9873fd93261455cd85128bb9cdd2",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "category": "industry",
+      "eventType": "security-risk",
+      "addedAt": "2026-12-22T10:23:36Z",
+      "featured": null
+    },
+    {
+      "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+      "sourceUrl": "https://www.aibase.com/zh/news/33036",
+      "source": "AIBase",
+      "summary": "月之暗面Kimi今日发布首个Flash模型Kimi K3.2Flash，定位速度、成本与性能的平衡，回应用户对更快、更便宜的高频模型需求。",
+      "publishedAt": "2026-12-22T02:46:34Z",
+      "id": "d0567541b7a9c992711015e3263d78007059558ba4f8890c5d3f2f850d8f29d2",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.aibase.com/zh/news/33036",
+      "category": "model",
+      "eventType": "model-release",
+      "addedAt": "2026-12-22T10:23:36Z",
+      "featured": true
+    },
+    {
+      "title": "Kimi首款Flash模型来了！华为昇腾、阿里平头哥芯片能跑，附一手实测",
+      "sourceUrl": "https://zhidx.com/p/622602.html",
+      "publishedAt": "2026-12-22T02:34:55Z",
+      "source": "智东西",
+      "summary": "智东西 作者 | 陈骏达 编辑 | 李水青 又一款能在国产卡上推理的国模，发布了！",
+      "id": "700213ea84c01f438019406ca69fca4c44323b1c3ee9212e5d6324a7bda7ffc9",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://zhidx.com/p/622602.html",
+      "category": "model",
+      "eventType": "model-review",
+      "addedAt": "2026-12-22T10:23:36Z",
+      "featured": null
+    },
+    {
+      "title": "GitHub Copilot 中的 Claude Opus 5.6 与 Claude Sonnet 5.6",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "publishedAt": "2026-12-21T22:00:36Z",
+      "source": "GitHub",
+      "summary": "GitHub Copilot 中提供 Claude Opus 5.6 与 Claude Sonnet 5.6，来自 Anthropic。",
+      "id": "f210ac39a3d175f1d3e4087415b1d329bc0bb336b80e36e66047c6513f07e660",
+      "originalTitle": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "translatedAt": "2026-12-22T10:23:36Z",
+      "lang": "en",
+      "originalSource": "GitHub",
+      "originalUrl": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "originalVerifiedAt": "2026-12-22T10:23:36Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "category": "model",
+      "eventType": "model-release",
+      "addedAt": "2026-12-22T10:23:36Z",
+      "featured": true
+    },
+    {
+      "title": "月之暗面发布 Kimi K3.2 Flash",
+      "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-21T16:00:00Z",
+      "source": "月之暗面",
+      "summary": "月之暗面发布 Kimi K3.2 Flash，首个日常办公 Flash 模型，1M 上下文，支持原生图像与视频输入。",
+      "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": "月之暗面",
+      "originalUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "originalVerifiedAt": "2026-12-22T10:23:36Z",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "category": "model",
+      "eventType": "model-release",
+      "addedAt": "2026-12-22T10:23:36Z",
+      "featured": null
+    },
     {
       "title": "GPT-Ada 现已在 GitHub Copilot 中开启私有预览",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
@@ -18,7 +113,7 @@
       "category": "industry",
       "eventType": "upcoming",
       "addedAt": "2026-12-21T20:17:44Z",
-      "featured": true
+      "featured": null
     },
     {
       "title": "美团王兴，杀入个人智能体！首发AI钱包",
@@ -37,7 +132,7 @@
       "category": "tool",
       "eventType": "major-update",
       "addedAt": "2026-12-21T20:17:44Z",
-      "featured": null
+      "featured": true
     },
     {
       "title": "GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量",
@@ -113,7 +208,7 @@
       "category": "model",
       "eventType": "model-review",
       "addedAt": "2026-12-21T20:17:44Z",
-      "featured": null
+      "featured": true
     },
     {
       "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
@@ -151,7 +246,7 @@
       "category": "tool",
       "eventType": "major-update",
       "addedAt": "2026-12-21T20:17:44Z",
-      "featured": true
+      "featured": null
     },
     {
       "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
@@ -13131,6 +13226,6 @@
       "featured": true
     }
   ],
-  "version": "2026-12-21T20:17:44Z",
-  "generatedAt": "2026-12-21T20:17:44Z"
+  "version": "2026-12-22T10:23:36Z",
+  "generatedAt": "2026-12-22T10:23:36Z"
 }

@@ -109,11 +109,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-16T14:30:55Z"
   },
-  "metadist/synaplan": {
-    "text": "掌控流程：面向你的知识、模型和渠道的开源 AI 平台！可通过网页、WhatsApp、邮件、Outlook、Nextcloud 和 ownCloud 访问。本地与云端模型并排使用。",
-    "source": "deepseek-flash",
-    "at": "2026-12-16T14:30:55Z"
-  },
   "shanraisshan/claude-code-best-practice": {
     "text": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 更完美",
     "source": "deepseek-flash",
@@ -128,11 +123,6 @@
     "text": "Monid——面向 agent 工具的 OpenRouter。加入社区：https://discord.gg/rQzztcgJV8",
     "source": "deepseek-flash",
     "at": "2026-12-17T17:14:16Z"
-  },
-  "yuan278501381/Tools3000": {
-    "text": "原生 C++20/Rust 28 工具 Windows 套件（空闲约 7.6 MB，无 Electron）：即时 NTFS 与内容搜索（+350 KB MCP）、SnapZones 与工作区、CapsLayer、持久剪贴板、文本扩展、8 语离线 OCR 与 1:1 翻译、自动缩放 Studio 录制、空格预览、手势与 <2 MB 查看器。",
-    "source": "deepseek-flash",
-    "at": "2026-12-18T16:48:49Z"
   },
   "jub0t/Concat": {
     "text": "开源 CapCut 替代品（含 MCP）。",
@@ -184,16 +174,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
   },
-  "amElnagdy/delegate-skills": {
-    "text": "将编码任务委派给独立的编码智能体 CLI，审查 diff，自行提交 commit——每个实现者一个。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
-  "vshulcz/deja-vu": {
-    "text": "面向 Claude Code、Codex、Cursor、OpenCode、Gemini CLI（及 50 多个）的零云端本地记忆。在磁盘上索引会话日志，本地 MCP 服务器，亚毫秒级搜索。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
   "comet-ml/opik": {
     "text": "通过全面追踪、自动评估和生产级仪表盘，调试、评估和监控 LLM 应用、RAG 系统与智能体工作流。",
     "source": "deepseek-flash",
@@ -214,16 +194,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
   },
-  "RinDig/icm-architect": {
-    "text": "Agent 技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为 agent 架构），或将现有文件夹重构为 ICM 工作区",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T10:45:34Z"
-  },
-  "pascalorg/editor": {
-    "text": "面向 AECO 与 scan-to-BIM 的开源 3D 建筑软件。对 agent 友好，浏览器优先，支持 MCP 与 CLI。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T10:45:34Z"
-  },
   "CherryHQ/cherry-studio": {
     "text": "用于模型、agent 与生产力的 AI 工作区。",
     "source": "deepseek-flash",
@@ -234,9 +204,39 @@
     "source": "deepseek-flash",
     "at": "2026-12-21T10:45:34Z"
   },
-  "alirezadir/AIMLInterviews": {
-    "text": "生成式 AI、Agentic AI、多模态 AI、物理 AI 面试综合指南。经证实可获多个 FAANG offer 的公式",
+  "NVIDIA/garak": {
+    "text": "LLM 漏洞扫描器",
     "source": "deepseek-flash",
-    "at": "2026-12-21T10:45:34Z"
+    "at": "2026-12-22T10:23:36Z"
+  },
+  "t8y2/motty": {
+    "text": "在一个原生窗口中集成 SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 的 Go 桌面应用，基于 Viva 构建，无 webview。",
+    "source": "deepseek-flash",
+    "at": "2026-12-22T10:23:36Z"
+  },
+  "livekit/agents": {
+    "text": "用于构建实时语音 AI 智能体的框架 🤖🎙️📹",
+    "source": "deepseek-flash",
+    "at": "2026-12-22T10:23:36Z"
+  },
+  "cube-js/cube": {
+    "text": "📊 Cube Core 是面向 AI、BI 与嵌入式分析的开源语义层",
+    "source": "deepseek-flash",
+    "at": "2026-12-22T10:23:36Z"
+  },
+  "cline/cline": {
+    "text": "可作为 SDK、IDE 扩展或 CLI 助手的自主编码智能体。",
+    "source": "deepseek-flash",
+    "at": "2026-12-22T10:23:36Z"
+  },
+  "The-Art-of-Hacking/h4cker": {
+    "text": "由 Omar Santos（@santosomar）维护，收录数千项资源，涉及道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。🔥 另见：https://hackertraining.org",
+    "source": "deepseek-flash",
+    "at": "2026-12-22T10:23:36Z"
+  },
+  "milvus-io/milvus": {
+    "text": "Milvus 是高性能、云原生的向量数据库，面向可扩展的向量 ANN 搜索",
+    "source": "deepseek-flash",
+    "at": "2026-12-22T10:23:36Z"
   }
 }

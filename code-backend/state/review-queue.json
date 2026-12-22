@@ -163,18 +163,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "tailscale/tailcat",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-      "sourceUrl": "https://github.com/tailscale/tailcat"
-    },
-    "id": "e7d412f54cc23340ebf88b6a7e127b7945a69d19a4225cc8fe7b071e3bf3dcec",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "google-gemini/gemini-api-cli",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -496,30 +484,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "a2ui-project/a2ui",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
-      "sourceUrl": "https://github.com/a2ui-project/a2ui"
-    },
-    "id": "4bdf6edda70a6858ddec533b7fcb929538136e8ed1a3e7961b7e1ee584fac3a7",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ggml-org/whisper.cpp",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Port of OpenAI's Whisper model in C/C++",
-      "sourceUrl": "https://github.com/ggml-org/whisper.cpp"
-    },
-    "id": "c30be1d1c46e73ea8a39d73f02387778a19eaca25e3dbe81eaff141e5d5719ee",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "throneproj/Throne",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -771,30 +735,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "d2lang/d2",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-      "sourceUrl": "https://github.com/d2lang/d2"
-    },
-    "id": "a6824d23ad37030269278e26c90dcb422c886463a3c09baa9700c0287fb3e4cd",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "superplanehq/superplane",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open Source workflow engine for building your own software factory.",
-      "sourceUrl": "https://github.com/superplanehq/superplane"
-    },
-    "id": "34b01e50dd7919bc3283722417e60fe2e8ce11b3328cfa6fd076ff1f02bbea4e",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "HuskerMinion/techo5",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -831,18 +771,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "hrydgard/ppsspp",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
-      "sourceUrl": "https://github.com/hrydgard/ppsspp"
-    },
-    "id": "a528ba68eab5c57005a32f0db51df61012c92861bbd1857eeb0a6f6dd26e7dac",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "NVIDIA-NeMo/Nemotron",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -850,30 +778,6 @@
       "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron"
     },
     "id": "dc9b95b3f47fd8358ef86e37bfaaf6c4fb9455b9024c3acc954c9021d4dfc7cd",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "dnshe/DNSHE-FreeDomains",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
-      "sourceUrl": "https://github.com/dnshe/DNSHE-FreeDomains"
-    },
-    "id": "bb8d836617bebf82bb3df29860d733fb07cbaef4dcacfbb3a58305d955454cf4",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "poteto/hiring-without-whiteboards",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "⭐️ Companies that don't have a broken hiring process",
-      "sourceUrl": "https://github.com/poteto/hiring-without-whiteboards"
-    },
-    "id": "b5d375a811b7a0603582be439ee08d2e331b4d9624b6ef7660ac801430b02114",
     "status": "pending",
     "createdAt": "2026-12-20T16:11:51Z"
   },
@@ -999,18 +903,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "nextcloud/server",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "☁️ Nextcloud server, a safe home for all your data",
-      "sourceUrl": "https://github.com/nextcloud/server"
-    },
-    "id": "9d97d35e2bff60b8c5e21ebded9ad79bb58816c8658001e30d8e9908a2f24fdd",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "docmirror/dev-sidecar",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1030,18 +922,6 @@
       "sourceUrl": "https://github.com/FreeTubeApp/FreeTube"
     },
     "id": "a948dda44957e02a942fc23e65feb2a6b856c4aa3dff1b56db2a878016a735b7",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "SagerNet/sing-box",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The universal proxy platform",
-      "sourceUrl": "https://github.com/SagerNet/sing-box"
-    },
-    "id": "9d33b846f5f10cefd1be4c2a0a670466b3d08574a5ae5a91dbbfa29fdce78c14",
     "status": "pending",
     "createdAt": "2026-12-20T16:11:51Z"
   },
@@ -1131,18 +1011,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "JakeATX/llamAmpere",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth",
-      "sourceUrl": "https://github.com/JakeATX/llamAmpere"
-    },
-    "id": "b3b94afbfa5964c40bd140b4bc9eb140ad9af95dea0f11a4afe882da1d4778ec",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "InukaAsith/TwinDesk",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1191,86 +1059,194 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "yc-software/qm",
+    "objectId": "immich-app/immich",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Multiplayer agent harness for teams",
-      "sourceUrl": "https://github.com/yc-software/qm"
+      "description": "High performance self-hosted photo and video management solution.",
+      "sourceUrl": "https://github.com/immich-app/immich"
     },
-    "id": "16a4a23cff1093be757409cba2ab77fb5eef4a22c408d4d657495c37175e551a",
+    "id": "99c01ab1ab9c8c5a497e708b59b82a36ce7c5dbe8c48f34cb2362d72b4eb5be6",
     "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
+    "createdAt": "2026-12-22T10:23:36Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "grafana/grafana",
+    "objectId": "pocket-id/pocket-id",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "sourceUrl": "https://github.com/grafana/grafana"
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "sourceUrl": "https://github.com/pocket-id/pocket-id"
     },
-    "id": "f06e1bcb447ea2447332c0877fa547b4d095fe6a1458ae1c34cadc11a9148a0b",
+    "id": "3798d1e0d3e1283fa96e621147b4e48aa85604c111ca13d1f9975dbed4b1b408",
     "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
+    "createdAt": "2026-12-22T10:23:36Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "cli/cli",
+    "objectId": "microsoft/onnxruntime",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "GitHub’s official command line tool",
-      "sourceUrl": "https://github.com/cli/cli"
+      "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+      "sourceUrl": "https://github.com/microsoft/onnxruntime"
     },
-    "id": "bfaa344f796e8d99ab4a269cd53abfaff5511c9b709d1f84ee2ae2b7c6bf1762",
+    "id": "a38aecf98cd28d20f9ff484a3a3a461d0b0b42bf33558f003ed43cd86cb5e640",
     "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
+    "createdAt": "2026-12-22T10:23:36Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "Devolutions/UniGetUI",
+    "objectId": "imputnet/helium",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
-      "sourceUrl": "https://github.com/Devolutions/UniGetUI"
+      "description": "Private, fast, and honest web browser",
+      "sourceUrl": "https://github.com/imputnet/helium"
     },
-    "id": "522f84650360b38294ddff9498567f21c2e2ab877e087328b6367d3ff3d40095",
+    "id": "5e70f9fcf593c2ba9304d921a31259f6eeb7ecb390cf23a6d5893f329dbaf4c3",
     "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
+    "createdAt": "2026-12-22T10:23:36Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "builtbybel/FluentCleaner",
+    "objectId": "tesseract-ocr/tesseract",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.",
-      "sourceUrl": "https://github.com/builtbybel/FluentCleaner"
+      "description": "Tesseract Open Source OCR Engine (main repository)",
+      "sourceUrl": "https://github.com/tesseract-ocr/tesseract"
     },
-    "id": "16d78b0feb5d91777aad6718679ee80afe640d7e0b0e07d4f22f06fb0b48b9db",
+    "id": "3d3b5afb87bb31ed329e34e39b00d7df4b85fed2bf2c4025cd04075d21c67bc3",
     "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
+    "createdAt": "2026-12-22T10:23:36Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "RayrenSX/iPhoneMirror",
+    "objectId": "ARMSX2/ARMSX3",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.",
-      "sourceUrl": "https://github.com/RayrenSX/iPhoneMirror"
+      "description": "Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224",
+      "sourceUrl": "https://github.com/ARMSX2/ARMSX3"
     },
-    "id": "de06690f00c6b34b7e290de95a74021c1ea8653f2c442dec72babc62d159dcfb",
+    "id": "b8a59e36489cc81c4c08632c8d64c569613070c1cb04d794b14ff5bcae596d5a",
     "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
+    "createdAt": "2026-12-22T10:23:36Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "bevyengine/bevy",
+    "objectId": "official-stockfish/Stockfish",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "A refreshingly simple data-driven game engine built in Rust",
-      "sourceUrl": "https://github.com/bevyengine/bevy"
+      "description": "A free and strong UCI chess engine",
+      "sourceUrl": "https://github.com/official-stockfish/Stockfish"
     },
-    "id": "ebfbc47518e30db4ab721822994db75827d65d01ff29141c40138928b55eea7d",
+    "id": "18a56f0522e749741e8a67609ed9a5c6dc7406065c6a6351ca45a0ecbf088805",
     "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "AI4Finance-Foundation/FinRL",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "FinRL®: Financial Reinforcement Learning. 🔥",
+      "sourceUrl": "https://github.com/AI4Finance-Foundation/FinRL"
+    },
+    "id": "dfdb1192aff861251021969502f591b4c004152ce131d778424c66bcc407c680",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "bloc97/Anime4K",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A High-Quality Real Time Upscaler for Anime Video",
+      "sourceUrl": "https://github.com/bloc97/Anime4K"
+    },
+    "id": "31ecedaa7915563e3fb33c30333f1a0bd5fb518ce68406394c118f91f5665e27",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Kareadita/Kavita",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family.",
+      "sourceUrl": "https://github.com/Kareadita/Kavita"
+    },
+    "id": "1111da4c5e326b5bb6087025e660c043a8aac5b40ed318eea12eedbd7d3ee33d",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "2dust/v2rayN",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+      "sourceUrl": "https://github.com/2dust/v2rayN"
+    },
+    "id": "abc30e2541590dc20bb11d7fafadfee310a86b4da3f07ba0f0e78af78b65842a",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "HMCL-dev/HMCL",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
+      "sourceUrl": "https://github.com/HMCL-dev/HMCL"
+    },
+    "id": "b2c349b20f895a33d56c53f485798b1e818664ee798742631e54a0199003dcf1",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "googlecolab/google-colab-cli",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A CLI for interacting with Google Colab runtimes",
+      "sourceUrl": "https://github.com/googlecolab/google-colab-cli"
+    },
+    "id": "3e463ef15f7172a6d5e76e579e8a6ed84c112040271c0e8f625acd1e35dd0569",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "GopeedLab/gopeed",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "sourceUrl": "https://github.com/GopeedLab/gopeed"
+    },
+    "id": "821cbd590f909f88fc98eb68358381be5fc7f9df41b217e5d16181af80e2e677",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "juanfont/headscale",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "sourceUrl": "https://github.com/juanfont/headscale"
+    },
+    "id": "1f500a9726c5bdb479d45153206a11a7adf0ce7765f7e4ab8d201485c103ac9d",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "greensock/GSAP",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "sourceUrl": "https://github.com/greensock/GSAP"
+    },
+    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:23:36Z"
   }
 ]
