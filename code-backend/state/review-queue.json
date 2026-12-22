@@ -304,18 +304,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "ShareX/ShareX",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
-      "sourceUrl": "https://github.com/ShareX/ShareX"
-    },
-    "id": "9cbee9e42167b945e2c4ee970e2fd66a622a75516d23380f1f4e0ffeef78b15b",
-    "status": "pending",
-    "createdAt": "2026-12-12T18:25:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "Ray-lea/Argus",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -412,18 +400,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "SunshineStream/Sunshine",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Self-hosted game stream host for Moonlight.",
-      "sourceUrl": "https://github.com/SunshineStream/Sunshine"
-    },
-    "id": "b701a3db71139b30ede13db770239d4fd6abcf0dac4f0dc4b391faf313a30fc7",
-    "status": "pending",
-    "createdAt": "2026-12-15T23:19:31Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "mg-chao/snow-shot",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -479,30 +455,6 @@
       "sourceUrl": "https://github.com/Wan-Video/Wan2.2"
     },
     "id": "9b4dacaadeab6be3409e04d9377d8b138faeaf964b1badff2a1c4f2d83f74899",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "throneproj/Throne",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-      "sourceUrl": "https://github.com/throneproj/Throne"
-    },
-    "id": "7768d51bf9dd4a63a0e64d1e68b24180e11b79440c7f11e74b5e9c474f0b0e0a",
-    "status": "pending",
-    "createdAt": "2026-12-16T14:30:55Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "jellyfin/jellyfin",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Free Software Media System - Server Backend & API",
-      "sourceUrl": "https://github.com/jellyfin/jellyfin"
-    },
-    "id": "1463911a487eb1a1f3d5e5a63297f0fe24419e11b49b7474822fc5afb32a6c66",
     "status": "pending",
     "createdAt": "2026-12-16T14:30:55Z"
   },
@@ -730,18 +682,6 @@
       "sourceUrl": "https://github.com/google-research/harness2"
     },
     "id": "d1c8ef3f9dd8753e48c29724679c2b857a8b5c3b59322ef1867600fcf720dc35",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "HuskerMinion/techo5",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "sourceUrl": "https://github.com/HuskerMinion/techo5"
-    },
-    "id": "8986c05630b466a53f04065ffa9d146c0e1ce3962b1b0db4c39ae02390efb8fa",
     "status": "pending",
     "createdAt": "2026-12-20T16:11:51Z"
   },
@@ -1143,18 +1083,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "AI4Finance-Foundation/FinRL",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "FinRL®: Financial Reinforcement Learning. 🔥",
-      "sourceUrl": "https://github.com/AI4Finance-Foundation/FinRL"
-    },
-    "id": "dfdb1192aff861251021969502f591b4c004152ce131d778424c66bcc407c680",
-    "status": "pending",
-    "createdAt": "2026-12-22T10:23:36Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "bloc97/Anime4K",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1227,18 +1155,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "juanfont/headscale",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "sourceUrl": "https://github.com/juanfont/headscale"
-    },
-    "id": "1f500a9726c5bdb479d45153206a11a7adf0ce7765f7e4ab8d201485c103ac9d",
-    "status": "pending",
-    "createdAt": "2026-12-22T10:23:36Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "greensock/GSAP",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1248,5 +1164,40 @@
     "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
     "status": "pending",
     "createdAt": "2026-12-22T10:23:36Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "HuskerMinion/techo5",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "sourceUrl": "https://github.com/HuskerMinion/techo5"
+    },
+    "id": "12a55ed3bcb038fca440c4690e8fc17564b44cfe3b834cfd0c16b0cf5103f060",
+    "status": "pending",
+    "createdAt": "2026-12-22T17:59:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Christ9038/Ydisks-Xianyu-Helper",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "sourceUrl": "https://github.com/Christ9038/Ydisks-Xianyu-Helper"
+    },
+    "id": "22143bc446672f784bc003e0a363f1c097b92bb578f239c5ef57f2e06443660f",
+    "status": "pending",
+    "createdAt": "2026-12-22T17:59:34Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "microsoft-ai",
+    "reason": "HTTP 301",
+    "evidence": {
+      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
+    },
+    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
+    "status": "pending",
+    "createdAt": "2026-12-22T17:59:34Z"
   }
 ]
