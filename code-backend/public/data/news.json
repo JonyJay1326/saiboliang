@@ -1,6 +1,44 @@
 {
-  "dataUpdatedAt": "2026-12-22T17:59:34Z",
+  "dataUpdatedAt": "2026-12-23T10:17:19Z",
   "items": [
+    {
+      "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+      "sourceUrl": "https://www.aibase.com/zh/news/33063",
+      "source": "AIBase",
+      "summary": "在 GPT-Ada 与 Claude Opus 5.6 扎堆亮相的同一天，李飞飞团队旗下 World Labs 推出生成式 3D 世界模型 Martel",
+      "publishedAt": "2026-12-23T06:07:53Z",
+      "id": "2bc823c32ee4b742d68120b5bfb264d28f9b70f3bb918b1bfc4a406c1174f0f2",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.aibase.com/zh/news/33063",
+      "category": "model",
+      "eventType": "model-release",
+      "addedAt": "2026-12-23T10:17:19Z",
+      "featured": true
+    },
+    {
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518952.html",
+      "publishedAt": "2026-12-23T05:21:23Z",
+      "source": "量子位",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "id": "79988871afb7219913b8ea00fdb56e2410908fff501af659cf7379d157f1fdb0",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "category": "model",
+      "eventType": "model-review",
+      "addedAt": "2026-12-23T10:17:19Z",
+      "featured": true
+    },
     {
       "title": "为 AI 智能体带来实时安全监督",
       "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -37,7 +75,7 @@
       "category": "tool",
       "eventType": "major-update",
       "addedAt": "2026-12-22T17:59:34Z",
-      "featured": true
+      "featured": null
     },
     {
       "title": "又一国产决策模型开源，游戏对战打赢OpenAI谷歌，支持1000万上下文",
@@ -75,7 +113,7 @@
       "category": "industry",
       "eventType": "deep-analysis",
       "addedAt": "2026-12-22T17:59:34Z",
-      "featured": true
+      "featured": null
     },
     {
       "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
@@ -113,7 +151,7 @@
       "category": "tool",
       "eventType": "major-update",
       "addedAt": "2026-12-22T17:59:34Z",
-      "featured": true
+      "featured": null
     },
     {
       "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -398,6 +436,25 @@
       "category": "model",
       "eventType": "model-release",
       "addedAt": "2026-12-21T10:45:34Z",
+      "featured": true
+    },
+    {
+      "title": "OpenRouter 扩展 Batch API：大规模可靠且半价推理",
+      "sourceUrl": "https://openrouter.ai/blog/announcements/batch-api-update/",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "OpenRouter",
+      "summary": "OpenRouter 扩展 Batch API，支持大规模可靠推理，价格减半。",
+      "id": "29605f2c3858d43f0e1a8c4b5862637a012fd391b840c6027ed3e8ac4ad879ff",
+      "originalTitle": "OpenRouter Scaling Batch API: reliable and half-price inference at scale",
+      "translatedAt": "2026-12-23T10:17:19Z",
+      "lang": "en",
+      "originalSource": "OpenRouter",
+      "originalUrl": "https://openrouter.ai/blog/announcements/batch-api-update/",
+      "originalVerifiedAt": "2026-12-23T10:17:19Z",
+      "url": "https://openrouter.ai/blog/announcements/batch-api-update/",
+      "category": "industry",
+      "eventType": "price-or-free",
+      "addedAt": "2026-12-23T10:17:19Z",
       "featured": true
     },
     {
@@ -13359,6 +13416,6 @@
       "featured": true
     }
   ],
-  "version": "2026-12-22T17:59:34Z",
-  "generatedAt": "2026-12-22T17:59:34Z"
+  "version": "2026-12-23T10:17:19Z",
+  "generatedAt": "2026-12-23T10:17:19Z"
 }
