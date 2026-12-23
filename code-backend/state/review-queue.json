@@ -400,18 +400,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "mg-chao/snow-shot",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
-      "sourceUrl": "https://github.com/mg-chao/snow-shot"
-    },
-    "id": "dc709ea2a90844abbeb005b2bf0f2a8cff776b010f41aa360cd97cb6d6207bb6",
-    "status": "pending",
-    "createdAt": "2026-12-15T23:19:31Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "Smart-Paocai/VioletToolBox",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -903,18 +891,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "misakano7545/workbuddy2api-panel",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "sourceUrl": "https://github.com/misakano7545/workbuddy2api-panel"
-    },
-    "id": "bbb218ba2048cf32e86023610abe51451b3751e754e3a4634099057934c5fd2a",
-    "status": "pending",
-    "createdAt": "2026-12-21T10:45:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "eugenioenko/ttt",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1176,5 +1152,17 @@
     "id": "22143bc446672f784bc003e0a363f1c097b92bb578f239c5ef57f2e06443660f",
     "status": "pending",
     "createdAt": "2026-12-22T17:59:34Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "mg-chao/snow-shot",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Snow Shot is a free, open-source screenshot tool and screen recorder for Windows and macOS. The software supports scrolling screen capture, annotation, pinning, offline OCR and GIF recording. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。",
+      "sourceUrl": "https://github.com/mg-chao/snow-shot"
+    },
+    "id": "18011e24be252ae923e08afb6e20b67807ccf2b72391e2546c85960c70a7d20e",
+    "status": "pending",
+    "createdAt": "2026-12-23T17:55:28Z"
   }
 ]
