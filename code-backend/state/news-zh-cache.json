@@ -1,25 +1,7 @@
 {
-  "54dbed3434b0807885daf858162bd59a5d781d877ad73b879be2f65b519b11f2": {
-    "title": "GitHub 代码扫描新增 SARIF 上传完成 webhook",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-21T10:45:34Z"
-  },
   "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1": {
     "title": "推出 OpenAI Voyager",
     "summary": "OpenAI Voyager 是一项新计划，让公司和研究人员获得 AI 能力的下一次重大飞跃，以解决长期存在的问题并取得此前不可能的结果。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
-  "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3": {
-    "title": "GPT-Ada 帮助物理学家在数十年难题上取得进展",
-    "summary": "在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们模拟加速膨胀的宇宙，并更接近实时模拟标准模型。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
-  "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2": {
-    "title": "下一代游戏开发",
-    "summary": "OpenAI 使用 GPT-Ada 在两周内打造了两款游戏。我们与电影制作人改编了 CRITTERZ，并从零构建了 Bite Size Town。",
     "source": "deepseek-flash",
     "at": "2026-12-21T20:17:44Z"
   },
@@ -29,57 +11,9 @@
     "source": "deepseek-flash",
     "at": "2026-12-21T20:17:44Z"
   },
-  "84023ad888d550df56fbbe0c30978de31aa32880153b9ac71368ae4a8edd4b94": {
-    "title": "我们如何管理 ZDR 提示词的生命周期",
-    "summary": "我们认为推理平台应让用户控制发送给模型和从模型返回的数据。因此，我们的推理端点提供零数据保留支持。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
-  "eda34e58711c44dfcc088f7475f4d5ddb32f8b17f5f877493f9cfc960f307cb5": {
-    "title": "保障推理供应链安全：OpenRouter 如何测试和审计提供商",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
-  "483ad74ac7ae85adbd1fb9b7d7ffd6d9e3f14dfd180eafc36b13bd7542c36174": {
-    "title": "OpenRouter 提供商金丝雀测试",
-    "summary": "零数据保留和数据政策已写入我们的提供商协议。我们还通过金丝雀探测和指纹识别测试提供商是否遵守这些规定，覆盖每个端点，无论是否启用 ZDR。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
-  "6430b4e538dfdfabbdd689c32a202016b3ae5f3fcb5365630cbb1a5819af20ca": {
-    "title": "OpenRouter 上的提供商安全透明度",
-    "summary": "在路由到任何提供商之前查看其安全态势。提供商页面现在以一张表显示每个提供商的子处理者区域、数据中心区域、最近渗透测试日期和安全审计。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
-  "34935646e34a7258d7a597e18326baef159ef567db23263cee50d3932155b01d": {
-    "title": "OpenRouter 加密推理：添加 :tee，提供商无法读取您的提示词",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
-  "0f2bafe3b2d017afed39bd071087bcce012e816c58b368b1d3ba9c0e41dadc2a": {
-    "title": "OpenRouter 推出 Verified ZDR",
-    "summary": "Verified ZDR 是零数据保留的新层级，面向达到高于我们标准 ZDR 要求的提供商。开启后，您的请求只会发送给这些提供商。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T20:17:44Z"
-  },
   "7cc1a4a1158002c314884fe98dfd114eca082f53e80f0c10d5f777226099aba4": {
     "title": "Muse Network：连接你的 Muse，一起完成更多工作",
     "summary": "Muse Network 让你的 Muse 与你最亲近之人的 Muse 协作，代为协调计划、推进项目并处理后续事项。该文章首发于 Meta Newsroom。",
-    "source": "deepseek-flash",
-    "at": "2026-12-22T10:23:36Z"
-  },
-  "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770": {
-    "title": "Hebbia 借助 GPT-6.3 以少 40% 的步骤得出正确答案",
-    "summary": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队减少拼凑数字的时间，把更多时间用于权衡数字的含义。",
-    "source": "deepseek-flash",
-    "at": "2026-12-22T10:23:36Z"
-  },
-  "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf": {
-    "title": "推出 GPT‑6.2 Cyber 及 Daybreak 中的网络安全关键模型",
-    "summary": "认识 GPT-6.2 Cyber，这是 OpenAI 最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过 Daybreak Red 提前使用。",
     "source": "deepseek-flash",
     "at": "2026-12-22T10:23:36Z"
   },
@@ -91,12 +25,6 @@
   },
   "650244d1ea43abf16dbb92161e68c3174b13863ec146840bc0af08a3dd0d921e": {
     "title": "github.com 上的邮件通知修复",
-    "summary": null,
-    "source": "deepseek-flash",
-    "at": "2026-12-22T10:23:36Z"
-  },
-  "63fead2cdcbe1da062fa17964954ce5a09a694d8f48d0753ddbfc7a0b1f29723": {
-    "title": "Together AI 为 GPU 集群新增原生 SkyPilot 支持",
     "summary": null,
     "source": "deepseek-flash",
     "at": "2026-12-22T10:23:36Z"
@@ -142,5 +70,17 @@
     "summary": "更深入地预览艺术家如何利用 AI 创建并完善完全可编辑的动画。",
     "source": "deepseek-flash",
     "at": "2026-12-23T17:55:28Z"
+  },
+  "4fab33da78714cc20d4d123fce384cd72a33a76d263d67cd14414a13e7cb4e74": {
+    "title": "献给另一台机器的十四行诗",
+    "summary": "OpenAI 研究 AI 智能体团队中出现的意外创造性与社交行为，并探讨其对对齐与控制的影响。",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T10:33:04Z"
+  },
+  "c20a5f0060728330c2ec890feee0a8d9cc5ac0e43e7a7f4afc1286d5d75624b1": {
+    "title": "Secret scanning 新增 CrowdStrike 与 GoDaddy 检测器",
+    "summary": "本次更新扩大了 Secret scanning 的检测覆盖范围。该文章首发于 The GitHub Blog。",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T10:33:04Z"
   }
 }
