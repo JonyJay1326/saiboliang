@@ -29,11 +29,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-04T16:00:34Z"
   },
-  "zarazhangrui/frontend-slides": {
-    "text": "使用编码代理的前端技能在 Web 上创建精美幻灯片",
-    "source": "deepseek-flash",
-    "at": "2026-12-04T16:00:34Z"
-  },
   "tt-a1i/archify": {
     "text": "将任意想法、计划或代码库转为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频与 PR 走查。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
     "source": "deepseek-flash",
@@ -63,11 +58,6 @@
     "text": "Open Multi-Agent Interactive Classroom — 一键获得沉浸式多智能体学习体验",
     "source": "deepseek-flash",
     "at": "2026-12-11T19:44:33Z"
-  },
-  "garrytan/gstack": {
-    "text": "交付可信的智能体编写代码：审查、QA、破坏性命令防护及自带证据的 PR，适用于 Claude Code 等编码智能体。",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
   },
   "citrolabs/ego-lite": {
     "text": "面向 AI 智能体运行浏览器自动化的最快浏览器，专为与 Codex 或 Claude Code 等 AI 智能体共享已登录浏览器状态而设计，不打扰你。零成本、零配置。",
@@ -104,11 +94,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-17T17:14:16Z"
   },
-  "future-agi/future-agi": {
-    "text": "开源端到端平台，用于评估、观测和改进 LLM 与 AI agent 应用。追踪·评估·模拟·数据集·网关·护栏。可自托管。Apache 2.0。",
-    "source": "deepseek-flash",
-    "at": "2026-12-17T17:14:16Z"
-  },
   "MengTo/Skills": {
     "text": "面向使用 Codex、Claude、Cursor 等 AI 编程代理的设计师与构建者的代理技能",
     "source": "deepseek-flash",
@@ -118,11 +103,6 @@
     "text": "面向数据与 AI 的开放多模态目录",
     "source": "deepseek-flash",
     "at": "2026-12-19T09:20:58Z"
-  },
-  "yikart/AiToEarn": {
-    "text": "让我们用 AI 赚钱！",
-    "source": "deepseek-flash",
-    "at": "2026-12-19T15:56:10Z"
   },
   "0x4m4/hexstrike-ai": {
     "text": "HexStrike AI MCP Agents 是高级 MCP 服务器，让 AI 代理（Claude、GPT、Copilot 等）自主运行 150+ 网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。无缝连接 LLM 与真实攻击性安全能力。",
@@ -154,11 +134,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
   },
-  "google-ai-edge/LiteRT": {
-    "text": "LiteRT 是 TensorFlow Lite 的继任者，是 Google 的端侧框架，通过高效转换、运行时和优化，在边缘平台部署高性能 ML 与 GenAI。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
   "Anil-matcha/Open-Generative-AI": {
     "text": "无审查 AI 图像与视频生成器——免费 AI 图像与视频生成工作室，支持 800 多个模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤。可自托管，MIT 许可。",
     "source": "deepseek-flash",
@@ -184,33 +159,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-22T10:23:36Z"
   },
-  "cline/cline": {
-    "text": "可作为 SDK、IDE 扩展或 CLI 助手的自主编码智能体。",
-    "source": "deepseek-flash",
-    "at": "2026-12-22T10:23:36Z"
-  },
-  "The-Art-of-Hacking/h4cker": {
-    "text": "由 Omar Santos（@santosomar）维护，收录数千项资源，涉及道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。🔥 另见：https://hackertraining.org",
-    "source": "deepseek-flash",
-    "at": "2026-12-22T10:23:36Z"
-  },
-  "NVIDIA/physicsnemo": {
-    "text": "PhysicsNeMo 是用于研究、实现、训练和部署前沿 Physics-AI 模型的开源框架",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T10:33:04Z"
-  },
   "pascalorg/editor": {
     "text": "面向 AECO 与 scan-to-BIM 的开源 3D 建筑软件，支持 Agent、浏览器优先、MCP、CLI。",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T10:33:04Z"
-  },
-  "vercel-labs/zerolang": {
-    "text": "用于 Agent 编写机器码的工具链",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T10:33:04Z"
-  },
-  "openai/openai-agents-python": {
-    "text": "轻量而强大的多 Agent 工作流框架",
     "source": "deepseek-flash",
     "at": "2026-12-24T10:33:04Z"
   },
@@ -219,14 +169,59 @@
     "source": "deepseek-flash",
     "at": "2026-12-24T10:33:04Z"
   },
-  "metadist/synaplan": {
-    "text": "开源 AI 平台，管理知识、模型与渠道，支持网页、WhatsApp、邮件、Outlook、Nextcloud 与 ownCloud，本地与云端模型并用。",
+  "earendil-works/pi": {
+    "text": "AI 智能体工具包：统一 LLM API、智能体循环、TUI、编码智能体 CLI",
     "source": "deepseek-flash",
-    "at": "2026-12-24T10:33:04Z"
+    "at": "2026-12-24T17:47:58Z"
   },
-  "charmbracelet/crush": {
-    "text": "面向所有人的炫酷 Agent 编程工具 💘",
+  "google/skills": {
+    "text": "适用于 Google 产品与技术的智能体技能",
     "source": "deepseek-flash",
-    "at": "2026-12-24T10:33:04Z"
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "awslabs/aidlc-workflows": {
+    "text": "面向 AI 编码智能体的 AI 驱动生命周期（AI-DLC）自适应工作流指导规则",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "lcy362/agnes-video-generator": {
+    "text": "免费 AI 视频生成器，开源且可自托管。文本/图像生成 4–12 秒 720P 片段及多镜头故事，含免费 TTS 旁白与字幕。无订阅、无水印、无需 GPU。由 Agnes AI 驱动。",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "tensorflow/tensorflow": {
+    "text": "面向所有人的开源机器学习框架",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "chiphuyen/aie-book": {
+    "text": "[进行中] AI 工程师资源，亦包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "comet-ml/opik": {
+    "text": "调试、评估并监控 LLM 应用、RAG 系统与智能体工作流，提供全面追踪、自动评估与生产级仪表盘。",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "facebookresearch/audiocraft": {
+    "text": "Audiocraft 是基于深度学习的音频处理与生成库，包含先进的 EnCodec 音频压缩器/分词器，以及支持文本与旋律条件的可控音乐生成模型 MusicGen。",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "GoogleCloudPlatform/generative-ai": {
+    "text": "Google Cloud 上基于 Gemini 平台的生成式 AI 示例代码与笔记本",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "bulaofen0036-coder/TIA_Portal_Openness_MCP": {
+    "text": "通过任意 MCP 客户端驱动西门子 TIA Portal V20/V21（STEP 7、WinCC Unified）：创建项目、生成 PLC 与 HMI、编译与诊断。预构建运行时，无需编写 Openness 代码。",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
+  },
+  "wondelai/skills": {
+    "text": "Wondel.ai 智能体技能：源自畅销书的商业、营销、UX 与编码框架。50 项技能 + 12 条引导路径，适用于 Claude Code、Codex、Cursor 等 agentskills.io 智能体。",
+    "source": "deepseek-flash",
+    "at": "2026-12-24T17:47:58Z"
   }
 }
