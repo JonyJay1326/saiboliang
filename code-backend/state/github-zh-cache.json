@@ -144,11 +144,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-21T10:45:34Z"
   },
-  "elder-plinius/T3MP3ST": {
-    "text": "自主红队平台；多 agent 攻击性安全元框架",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T10:45:34Z"
-  },
   "NVIDIA/garak": {
     "text": "LLM 漏洞扫描器",
     "source": "deepseek-flash",
@@ -184,16 +179,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-24T17:47:58Z"
   },
-  "lcy362/agnes-video-generator": {
-    "text": "免费 AI 视频生成器，开源且可自托管。文本/图像生成 4–12 秒 720P 片段及多镜头故事，含免费 TTS 旁白与字幕。无订阅、无水印、无需 GPU。由 Agnes AI 驱动。",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
-  "tensorflow/tensorflow": {
-    "text": "面向所有人的开源机器学习框架",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
   "chiphuyen/aie-book": {
     "text": "[进行中] AI 工程师资源，亦包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
     "source": "deepseek-flash",
@@ -209,11 +194,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-24T17:47:58Z"
   },
-  "GoogleCloudPlatform/generative-ai": {
-    "text": "Google Cloud 上基于 Gemini 平台的生成式 AI 示例代码与笔记本",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
   "bulaofen0036-coder/TIA_Portal_Openness_MCP": {
     "text": "通过任意 MCP 客户端驱动西门子 TIA Portal V20/V21（STEP 7、WinCC Unified）：创建项目、生成 PLC 与 HMI、编译与诊断。预构建运行时，无需编写 Openness 代码。",
     "source": "deepseek-flash",
@@ -223,5 +203,50 @@
     "text": "Wondel.ai 智能体技能：源自畅销书的商业、营销、UX 与编码框架。50 项技能 + 12 条引导路径，适用于 Claude Code、Codex、Cursor 等 agentskills.io 智能体。",
     "source": "deepseek-flash",
     "at": "2026-12-24T17:47:58Z"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "text": "为跨平台构建专业 UI/UX 提供设计智能的 AI 技能。",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "mlflow/mlflow": {
+    "text": "面向智能体、LLM 和 ML 模型的开源 AI 工程平台，支持调试、评估、监控和优化生产级 AI 应用，并控制成本、管理模型与数据访问。",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "cube-js/cube": {
+    "text": "📊 Cube Core 是面向 AI、BI 和嵌入式分析的开源语义层",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "pytorch/pytorch": {
+    "text": "Python 中的张量与动态神经网络，具备强大的 GPU 加速能力",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "The-Art-of-Hacking/h4cker": {
+    "text": "由 Omar Santos（@santosomar）维护，收录数千项资源，涵盖道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。🔥 另见：https://hackertraining.org",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "pingcap/tidb": {
+    "text": "TiDB 面向不可预测增长的智能体工作负载，提供 ACID 保证，原生支持事务、分析与向量搜索。无数据孤岛，无噪声邻居，无基础设施上限。",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "QwenLM/Qwen3-VL": {
+    "text": "Qwen3-VL 是阿里巴巴集团 Qwen 团队开发的多模态大语言模型系列。",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "facebookexperimental/Robyn": {
+    "text": "Robyn 是 Meta Marketing Science 推出的实验性、AI/ML 驱动的开源营销组合建模（MMM）包。其使命是普及建模知识、以创新启发行业、减少建模过程中的人为偏差，并建立强大的开源营销科学社区。",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
+  },
+  "gepa-ai/gepa": {
+    "text": "通过 AI 驱动的反思式优化来优化提示词、代码等。",
+    "source": "deepseek-flash",
+    "at": "2026-12-25T10:43:00Z"
   }
 }
