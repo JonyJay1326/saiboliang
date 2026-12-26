@@ -64,11 +64,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-12T18:25:30Z"
   },
-  "getpaseo/paseo": {
-    "text": "从桌面和移动端编排多个编码智能体",
-    "source": "deepseek-flash",
-    "at": "2026-12-12T18:25:30Z"
-  },
   "heygen-com/hyperframes": {
     "text": "开源 AI 视频编辑器：编辑自己的素材，或用 Claude Code、Codex 或免费 Studio 应用创建和重制任意视频。编写 HTML，渲染 MP4。由 HeyGen 出品。",
     "source": "deepseek-flash",
@@ -104,25 +99,10 @@
     "source": "deepseek-flash",
     "at": "2026-12-19T09:20:58Z"
   },
-  "0x4m4/hexstrike-ai": {
-    "text": "HexStrike AI MCP Agents 是高级 MCP 服务器，让 AI 代理（Claude、GPT、Copilot 等）自主运行 150+ 网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。无缝连接 LLM 与真实攻击性安全能力。",
-    "source": "deepseek-flash",
-    "at": "2026-12-19T15:56:10Z"
-  },
   "deepseek-ai/3FS": {
     "text": "高性能分布式文件系统，旨在应对 AI 训练和推理工作负载的挑战。",
     "source": "deepseek-flash",
     "at": "2026-12-19T15:56:10Z"
-  },
-  "CodebuffAI/freebuff": {
-    "text": "免费无限 AI 编程代理，支持桌面、终端（CLI）、浏览器和全栈应用部署，另有 Buffy 个人 AI 助手。超过 100 万开发者使用。",
-    "source": "deepseek-flash",
-    "at": "2026-12-19T15:56:10Z"
-  },
-  "Armur-Ai/Pentest-Swarm-AI": {
-    "text": "开源自主 AI 渗透测试工具（开源版 XBOW 替代品）。由侦察、利用与报告智能体组成的集群测试 Web 应用及 REST/GraphQL API，用非 LLM 验证预言机核验发现，支持 Claude、Gemini、OpenAI 兼容或本地 Ollama 模型。Go 语言，AGPL-3.0，alpha 阶段。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T09:29:23Z"
   },
   "opendataloader-project/opendataloader-pdf": {
     "text": "面向 AI 就绪数据的 PDF 解析器。开源。",
@@ -214,18 +194,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-25T10:43:00Z"
   },
-  "cube-js/cube": {
-    "text": "📊 Cube Core 是面向 AI、BI 和嵌入式分析的开源语义层",
-    "source": "deepseek-flash",
-    "at": "2026-12-25T10:43:00Z"
-  },
   "pytorch/pytorch": {
     "text": "Python 中的张量与动态神经网络，具备强大的 GPU 加速能力",
-    "source": "deepseek-flash",
-    "at": "2026-12-25T10:43:00Z"
-  },
-  "pingcap/tidb": {
-    "text": "TiDB 面向不可预测增长的智能体工作负载，提供 ACID 保证，原生支持事务、分析与向量搜索。无数据孤岛，无噪声邻居，无基础设施上限。",
     "source": "deepseek-flash",
     "at": "2026-12-25T10:43:00Z"
   },
@@ -248,5 +218,35 @@
     "text": "由 Omar Santos（@santosomar）维护，收录数千项资源，涵盖道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。",
     "source": "deepseek-flash",
     "at": "2026-12-26T10:11:37Z"
+  },
+  "ghorbelhamdi/buddy-android": {
+    "text": "Android AI 助手悬浮气泡：Claude Code、Codex、OpenCode、Hermes、Gemini（Antigravity CLI）或 Grok 替你操作手机：读屏、点击、输入。可用自有套餐或手机端模型。开源，无需 root，无需电脑。",
+    "source": "deepseek-flash",
+    "at": "2026-12-26T16:52:40Z"
+  },
+  "GoogleCloudPlatform/generative-ai": {
+    "text": "Google Cloud 上生成式 AI 的示例代码与笔记本，基于 Gemini 平台",
+    "source": "deepseek-flash",
+    "at": "2026-12-26T16:52:40Z"
+  },
+  "agentjido/jido": {
+    "text": "🤖 Elixir 自主代理框架，面向分布式、自主行为与动态工作流。",
+    "source": "deepseek-flash",
+    "at": "2026-12-26T16:52:40Z"
+  },
+  "agentjido/req_llm": {
+    "text": "基于 Req 和 Finch 的可组合 Elixir LLM 交互库",
+    "source": "deepseek-flash",
+    "at": "2026-12-26T16:52:40Z"
+  },
+  "google-labs-code/design.md": {
+    "text": "向编码代理描述视觉标识的格式规范。DESIGN.md 让代理持续、结构化地理解设计系统。",
+    "source": "deepseek-flash",
+    "at": "2026-12-26T16:52:40Z"
+  },
+  "k2-fsa/sherpa-onnx": {
+    "text": "基于下一代 Kaldi 与 onnxruntime 的离线语音转文字、文字转语音、说话人分离、语音增强、声源分离与 VAD。支持嵌入式系统、Android、iOS、HarmonyOS、树莓派、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、websocket 服务端/客户端，支持 12 种编程语言",
+    "source": "deepseek-flash",
+    "at": "2026-12-26T16:52:40Z"
   }
 }
