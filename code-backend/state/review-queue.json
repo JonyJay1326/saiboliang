@@ -1118,18 +1118,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "grapedjuice/ytm-rs",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "sourceUrl": "https://github.com/grapedjuice/ytm-rs"
-    },
-    "id": "94a53aceec48bd3070876c150e6d5efc8f860aa2917ac41d33aca541c0308b97",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "neo4j/neo4j",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1259,18 +1247,6 @@
     "id": "152c133eca1daad1ce3ec299bc281687173ac60c65db67678721a3db1dcc87ad",
     "status": "pending",
     "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Jakubantalik/transitions.dev",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
-      "sourceUrl": "https://github.com/Jakubantalik/transitions.dev"
-    },
-    "id": "0de2fb6eb44b5788562331b4c3818068531441da82c4ea28c4ff12ca91ca6881",
-    "status": "pending",
-    "createdAt": "2026-12-25T10:43:00Z"
   },
   {
     "kind": "github-classification",
@@ -1922,18 +1898,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "Christ9038/Ydisks-Xianyu-Helper",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
-      "sourceUrl": "https://github.com/Christ9038/Ydisks-Xianyu-Helper"
-    },
-    "id": "22143bc446672f784bc003e0a363f1c097b92bb578f239c5ef57f2e06443660f",
-    "status": "pending",
-    "createdAt": "2026-12-26T16:52:40Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "gin-gonic/gin",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -2303,5 +2267,65 @@
     "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
     "status": "pending",
     "createdAt": "2026-12-26T16:52:40Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Jakubantalik/transitions.dev",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "sourceUrl": "https://github.com/Jakubantalik/transitions.dev"
+    },
+    "id": "537c6bc78fe6c33cfaa442360f85fb9926865ace666ba8c96e6cda0139300b60",
+    "status": "pending",
+    "createdAt": "2026-12-27T10:26:38Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "margbug01/OpenBar",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+      "sourceUrl": "https://github.com/margbug01/OpenBar"
+    },
+    "id": "a70cbae106950193a13f13c53b632112aadcdbfd336fd761ad35d284db609e6b",
+    "status": "pending",
+    "createdAt": "2026-12-27T10:26:38Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "grapedjuice/aeri",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "sourceUrl": "https://github.com/grapedjuice/aeri"
+    },
+    "id": "708a4b000a00d9080abb6177ed9992585d5fb6c9d92b901618f059b5639b76ac",
+    "status": "pending",
+    "createdAt": "2026-12-27T10:26:38Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "zalexdev/strykerapp",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Magic tool for pentest from your android device!",
+      "sourceUrl": "https://github.com/zalexdev/strykerapp"
+    },
+    "id": "e39d0224c0ed1e0027316f92dc5363ca5d3beb39c4c292ec214ab6b02f7309d9",
+    "status": "pending",
+    "createdAt": "2026-12-27T10:26:38Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "aleixrodriala/newtube",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
+      "sourceUrl": "https://github.com/aleixrodriala/newtube"
+    },
+    "id": "6bfa1445b9abf3c9212f7748d0be8fc661fcfb739b716b15731c4c9276cfa139",
+    "status": "pending",
+    "createdAt": "2026-12-27T10:26:38Z"
   }
 ]

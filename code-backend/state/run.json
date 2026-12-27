@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-26T16:52:40Z",
+  "at": "2026-12-27T10:26:38Z",
   "success": [
     "tickets",
+    "models",
     "github",
     "news"
   ],
   "errors": {},
   "skipped": [
-    "models: daily sources already checked",
     "news-search: no TAVILY_API_KEY; cited/mapped links only"
   ],
-  "retired": 23
+  "retired": 3
 }
