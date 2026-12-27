@@ -114,11 +114,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
   },
-  "CherryHQ/cherry-studio": {
-    "text": "用于模型、agent 与生产力的 AI 工作区。",
-    "source": "deepseek-flash",
-    "at": "2026-12-21T10:45:34Z"
-  },
   "NVIDIA/garak": {
     "text": "LLM 漏洞扫描器",
     "source": "deepseek-flash",
@@ -164,16 +159,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-24T17:47:58Z"
   },
-  "facebookresearch/audiocraft": {
-    "text": "Audiocraft 是基于深度学习的音频处理与生成库，包含先进的 EnCodec 音频压缩器/分词器，以及支持文本与旋律条件的可控音乐生成模型 MusicGen。",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
-  "bulaofen0036-coder/TIA_Portal_Openness_MCP": {
-    "text": "通过任意 MCP 客户端驱动西门子 TIA Portal V20/V21（STEP 7、WinCC Unified）：创建项目、生成 PLC 与 HMI、编译与诊断。预构建运行时，无需编写 Openness 代码。",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
   "wondelai/skills": {
     "text": "Wondel.ai 智能体技能：源自畅销书的商业、营销、UX 与编码框架。50 项技能 + 12 条引导路径，适用于 Claude Code、Codex、Cursor 等 agentskills.io 智能体。",
     "source": "deepseek-flash",
@@ -194,21 +179,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-25T10:43:00Z"
   },
-  "QwenLM/Qwen3-VL": {
-    "text": "Qwen3-VL 是阿里巴巴集团 Qwen 团队开发的多模态大语言模型系列。",
-    "source": "deepseek-flash",
-    "at": "2026-12-25T10:43:00Z"
-  },
-  "facebookexperimental/Robyn": {
-    "text": "Robyn 是 Meta Marketing Science 推出的实验性、AI/ML 驱动的开源营销组合建模（MMM）包。其使命是普及建模知识、以创新启发行业、减少建模过程中的人为偏差，并建立强大的开源营销科学社区。",
-    "source": "deepseek-flash",
-    "at": "2026-12-25T10:43:00Z"
-  },
-  "gepa-ai/gepa": {
-    "text": "通过 AI 驱动的反思式优化来优化提示词、代码等。",
-    "source": "deepseek-flash",
-    "at": "2026-12-25T10:43:00Z"
-  },
   "The-Art-of-Hacking/h4cker": {
     "text": "由 Omar Santos（@santosomar）维护，收录数千项资源，涵盖道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。",
     "source": "deepseek-flash",
@@ -219,19 +189,59 @@
     "source": "deepseek-flash",
     "at": "2026-12-26T16:52:40Z"
   },
-  "GoogleCloudPlatform/generative-ai": {
-    "text": "Google Cloud 上生成式 AI 的示例代码与笔记本，基于 Gemini 平台",
+  "0x0funky/agent-sprite-forge": {
+    "text": "将请求转为 2D 游戏美术的 Agent 技能：角色、动作、地图，以及可在浏览器中游玩的完整游戏。",
     "source": "deepseek-flash",
-    "at": "2026-12-26T16:52:40Z"
+    "at": "2026-12-27T17:24:42Z"
   },
-  "google-labs-code/design.md": {
-    "text": "向编码代理描述视觉标识的格式规范。DESIGN.md 让代理持续、结构化地理解设计系统。",
+  "DenisSergeevitch/ex-ussr-kinship-research": {
+    "text": "面向 AI Agent（Codex、Claude Code）的证据优先家谱技能：前苏联教会簿、民事、军事、驱逐与镇压记录，用你的语言回复。",
     "source": "deepseek-flash",
-    "at": "2026-12-26T16:52:40Z"
+    "at": "2026-12-27T17:24:42Z"
   },
-  "k2-fsa/sherpa-onnx": {
-    "text": "基于下一代 Kaldi 与 onnxruntime 的离线语音转文字、文字转语音、说话人分离、语音增强、声源分离与 VAD。支持嵌入式系统、Android、iOS、HarmonyOS、树莓派、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、websocket 服务端/客户端，支持 12 种编程语言",
+  "tensorflow/tensorflow": {
+    "text": "面向所有人的开源机器学习框架",
     "source": "deepseek-flash",
-    "at": "2026-12-26T16:52:40Z"
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "vercel-labs/zerolang": {
+    "text": "用于 Agent 编写机器码的工具链",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "EKKOLearnAI/ekko-studio": {
+    "text": "Ekko Studio 是本地优先的 AI 工作区，支持多 Agent 对话、编程与可视化工作流，提供桌面端和网页端。",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "apache/hertzbeat": {
+    "text": "AI 驱动的新一代开源实时可观测性系统。",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "deepspeedai/DeepSpeed": {
+    "text": "DeepSpeed 是深度学习优化库，让分布式训练与推理简单、高效且有效。",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "pingcap/tidb": {
+    "text": "TiDB 面向不可预测增长的 Agent 工作负载，提供 ACID 保证，原生支持事务、分析与向量搜索。无数据孤岛，无噪声邻居，无基础设施上限。",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "arjun988/blender-skills": {
+    "text": "94 个面向 Cursor、Claude Code、Kiro 与 Codex 的 Blender 专家技能，经 MCP 驱动从粗模到引擎导出的生产管线。",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "Marker-Inc-Korea/AutoRAG": {
+    "text": "本地 RAG，通过端侧小模型微调（LTR + Query-LoRA）适配你的文件、邮件与聊天。可搜索 PDF、Office/HWP、音频、Slack、Discord 与编程会话，无需 Docker。",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
+  },
+  "MervinPraison/PraisonAI": {
+    "text": "开源 Python 框架，用于 AI Agent 团队。可在 Telegram、Discord、Slack 或 WhatsApp 中运行，支持定时与花费上限，或在本机完全离线运行。",
+    "source": "deepseek-flash",
+    "at": "2026-12-27T17:24:42Z"
   }
 }
