@@ -89,11 +89,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-18T16:48:49Z"
   },
-  "unitycatalog/unitycatalog": {
-    "text": "面向数据与 AI 的开放多模态目录",
-    "source": "deepseek-flash",
-    "at": "2026-12-19T09:20:58Z"
-  },
   "deepseek-ai/3FS": {
     "text": "高性能分布式文件系统，旨在应对 AI 训练和推理工作负载的挑战。",
     "source": "deepseek-flash",
@@ -154,11 +149,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-24T17:47:58Z"
   },
-  "comet-ml/opik": {
-    "text": "调试、评估并监控 LLM 应用、RAG 系统与智能体工作流，提供全面追踪、自动评估与生产级仪表盘。",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
   "wondelai/skills": {
     "text": "Wondel.ai 智能体技能：源自畅销书的商业、营销、UX 与编码框架。50 项技能 + 12 条引导路径，适用于 Claude Code、Codex、Cursor 等 agentskills.io 智能体。",
     "source": "deepseek-flash",
@@ -178,11 +168,6 @@
     "text": "Python 中的张量与动态神经网络，具备强大的 GPU 加速能力",
     "source": "deepseek-flash",
     "at": "2026-12-25T10:43:00Z"
-  },
-  "The-Art-of-Hacking/h4cker": {
-    "text": "由 Omar Santos（@santosomar）维护，收录数千项资源，涵盖道德黑客、漏洞赏金、数字取证与事件响应（DFIR）、AI 安全、漏洞研究、漏洞利用开发、逆向工程等。",
-    "source": "deepseek-flash",
-    "at": "2026-12-26T10:11:37Z"
   },
   "ghorbelhamdi/buddy-android": {
     "text": "Android AI 助手悬浮气泡：Claude Code、Codex、OpenCode、Hermes、Gemini（Antigravity CLI）或 Grok 替你操作手机：读屏、点击、输入。可用自有套餐或手机端模型。开源，无需 root，无需电脑。",
@@ -204,23 +189,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-27T17:24:42Z"
   },
-  "vercel-labs/zerolang": {
-    "text": "用于 Agent 编写机器码的工具链",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
-  "EKKOLearnAI/ekko-studio": {
-    "text": "Ekko Studio 是本地优先的 AI 工作区，支持多 Agent 对话、编程与可视化工作流，提供桌面端和网页端。",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
   "apache/hertzbeat": {
     "text": "AI 驱动的新一代开源实时可观测性系统。",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
-  "deepspeedai/DeepSpeed": {
-    "text": "DeepSpeed 是深度学习优化库，让分布式训练与推理简单、高效且有效。",
     "source": "deepseek-flash",
     "at": "2026-12-27T17:24:42Z"
   },
@@ -239,9 +209,24 @@
     "source": "deepseek-flash",
     "at": "2026-12-27T17:24:42Z"
   },
-  "MervinPraison/PraisonAI": {
-    "text": "开源 Python 框架，用于 AI Agent 团队。可在 Telegram、Discord、Slack 或 WhatsApp 中运行，支持定时与花费上限，或在本机完全离线运行。",
+  "opendatalab/MinerU": {
+    "text": "将 PDF 和 Office 等复杂文档转换为可供 LLM 使用的 markdown/JSON，用于 Agentic 工作流。",
     "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
+    "at": "2026-12-28T11:43:43Z"
+  },
+  "NVIDIA/warp": {
+    "text": "用于 GPU 加速仿真、机器人和机器学习的 Python 框架。",
+    "source": "deepseek-flash",
+    "at": "2026-12-28T11:43:43Z"
+  },
+  "lcy362/agnes-video-generator": {
+    "text": "免费 AI 视频生成器，开源且可自托管。支持文本/图像生成 4–12 秒 720P 片段和多镜头故事，含免费 TTS 旁白与字幕。无需订阅、无水印、无需 GPU。由 Agnes AI 驱动。",
+    "source": "deepseek-flash",
+    "at": "2026-12-28T11:43:43Z"
+  },
+  "GoogleCloudPlatform/generative-ai": {
+    "text": "Google Cloud 上生成式 AI 的示例代码和笔记本，使用 Gemini 平台。",
+    "source": "deepseek-flash",
+    "at": "2026-12-28T11:43:43Z"
   }
 }
