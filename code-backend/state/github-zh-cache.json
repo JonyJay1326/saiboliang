@@ -19,11 +19,6 @@
     "source": "deepseek-flash",
     "at": "2026-11-15T17:47:02Z"
   },
-  "google-labs-code/stitch-skills": {
-    "text": "配合 Stitch MCP 服务器使用的 Agent Skills 库，每个技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体",
-    "source": "deepseek-flash",
-    "at": "2026-11-15T17:47:02Z"
-  },
   "magnitudedev/magnitude": {
     "text": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
     "source": "deepseek-flash",
@@ -94,11 +89,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-19T15:56:10Z"
   },
-  "opendataloader-project/opendataloader-pdf": {
-    "text": "面向 AI 就绪数据的 PDF 解析器。开源。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
   "0xShug0/audio.cpp": {
     "text": "基于 ggml 的一体化纯 C++ 音频模型推理引擎，支持 TTS、STT、VAD、语音转换、音乐生成等，性能高度优化，无 Python 依赖。",
     "source": "deepseek-flash",
@@ -108,16 +98,6 @@
     "text": "无审查 AI 图像与视频生成器——免费 AI 图像与视频生成工作室，支持 800 多个模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤。可自托管，MIT 许可。",
     "source": "deepseek-flash",
     "at": "2026-12-20T16:11:51Z"
-  },
-  "NVIDIA/garak": {
-    "text": "LLM 漏洞扫描器",
-    "source": "deepseek-flash",
-    "at": "2026-12-22T10:23:36Z"
-  },
-  "t8y2/motty": {
-    "text": "在一个原生窗口中集成 SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 的 Go 桌面应用，基于 Viva 构建，无 webview。",
-    "source": "deepseek-flash",
-    "at": "2026-12-22T10:23:36Z"
   },
   "pascalorg/editor": {
     "text": "面向 AECO 与 scan-to-BIM 的开源 3D 建筑软件，支持 Agent、浏览器优先、MCP、CLI。",
@@ -141,11 +121,6 @@
   },
   "awslabs/aidlc-workflows": {
     "text": "面向 AI 编码智能体的 AI 驱动生命周期（AI-DLC）自适应工作流指导规则",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
-  "chiphuyen/aie-book": {
-    "text": "[进行中] AI 工程师资源，亦包含《AI Engineering》（Chip Huyen，2025）一书的配套材料",
     "source": "deepseek-flash",
     "at": "2026-12-24T17:47:58Z"
   },
@@ -181,11 +156,6 @@
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
     "text": "面向 AI Agent（Codex、Claude Code）的证据优先家谱技能：前苏联教会簿、民事、军事、驱逐与镇压记录，用你的语言回复。",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
-  "tensorflow/tensorflow": {
-    "text": "面向所有人的开源机器学习框架",
     "source": "deepseek-flash",
     "at": "2026-12-27T17:24:42Z"
   },
@@ -228,5 +198,35 @@
     "text": "Google Cloud 上生成式 AI 的示例代码和笔记本，使用 Gemini 平台。",
     "source": "deepseek-flash",
     "at": "2026-12-28T11:43:43Z"
+  },
+  "agegr/pi-web": {
+    "text": "pi 编程代理的 Web UI",
+    "source": "deepseek-flash",
+    "at": "2026-12-29T11:12:33Z"
+  },
+  "IPADS-SAI/Mobiinfer-Android": {
+    "text": "Android 端侧 AI 推理引擎，支持大规模 MoE 与多模态模型，覆盖 NPU、GPU、CPU 后端，针对高通 Hexagon NPU 优化。",
+    "source": "deepseek-flash",
+    "at": "2026-12-29T11:12:33Z"
+  },
+  "k2-fsa/sherpa-onnx": {
+    "text": "基于下一代 Kaldi 与 onnxruntime 的离线语音识别、语音合成、说话人分离、语音增强、声源分离与 VAD，支持嵌入式系统、Android、iOS、HarmonyOS、树莓派、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、websocket 服务端/客户端及 12 种编程语言",
+    "source": "deepseek-flash",
+    "at": "2026-12-29T11:12:33Z"
+  },
+  "udlbook/udlbook": {
+    "text": "《理解深度学习》——Simon J.D. Prince",
+    "source": "deepseek-flash",
+    "at": "2026-12-29T11:12:33Z"
+  },
+  "infiniflow/ragflow": {
+    "text": "RAGFlow 是面向代理的原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。",
+    "source": "deepseek-flash",
+    "at": "2026-12-29T11:12:33Z"
+  },
+  "iart-ai/motion-skills": {
+    "text": "56 个开源技能，教 AI 编程代理制作动态图形、动画与视频——动态字体、数据可视化、解说视频、TikTok/Reels、WebGL、Manim。19 个可安装包。由 iart.ai 出品。",
+    "source": "deepseek-flash",
+    "at": "2026-12-29T11:12:33Z"
   }
 }
