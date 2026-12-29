@@ -169,11 +169,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-27T17:24:42Z"
   },
-  "arjun988/blender-skills": {
-    "text": "94 个面向 Cursor、Claude Code、Kiro 与 Codex 的 Blender 专家技能，经 MCP 驱动从粗模到引擎导出的生产管线。",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
   "Marker-Inc-Korea/AutoRAG": {
     "text": "本地 RAG，通过端侧小模型微调（LTR + Query-LoRA）适配你的文件、邮件与聊天。可搜索 PDF、Office/HWP、音频、Slack、Discord 与编程会话，无需 Docker。",
     "source": "deepseek-flash",
@@ -228,5 +223,10 @@
     "text": "56 个开源技能，教 AI 编程代理制作动态图形、动画与视频——动态字体、数据可视化、解说视频、TikTok/Reels、WebGL、Manim。19 个可安装包。由 iart.ai 出品。",
     "source": "deepseek-flash",
     "at": "2026-12-29T11:12:33Z"
+  },
+  "heydamir/unslop": {
+    "text": "一个 Claude 技能，可将凭感觉编码、带有 AI 感的 UI 转为经过设计的界面",
+    "source": "deepseek-flash",
+    "at": "2026-12-29T18:54:34Z"
   }
 }
