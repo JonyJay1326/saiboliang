@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-12-30T10:52:30Z",
+  "dataUpdatedAt": "2026-12-30T18:30:25Z",
   "items": [
     {
       "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
@@ -132,6 +132,101 @@
       "category": "model",
       "eventType": "model-review",
       "addedAt": "2026-12-30T10:52:30Z",
+      "featured": true
+    },
+    {
+      "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+      "sourceUrl": "https://www.aibase.com/zh/news/43186",
+      "source": "AIBase",
+      "summary": "大模型竞争正从通用问答转向嵌进专业工作流，生命科学成了新的落点。12 月 30 日，月之暗面宣布推出&quot;Kimi生命科学&quot;套件",
+      "publishedAt": "2026-12-30T03:46:23Z",
+      "id": "0164b9bd733286bb0eebc20d405810851900c02f711b1fa39e18f6c656380ce9",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.aibase.com/zh/news/43186",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-30T18:30:25Z",
+      "featured": true
+    },
+    {
+      "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+      "sourceUrl": "https://www.aibase.com/zh/news/43185",
+      "source": "AIBase",
+      "summary": "豆包工作12月30日正式上线“创作”入口，面向电商带货、社媒营销、品牌视觉等专业创意生成场景，用户点击客户端左上角侧边栏选项即可使用。",
+      "publishedAt": "2026-12-30T03:38:39Z",
+      "id": "09b4875d8e2d5fb0cadfb54e82f8b073288e4a43a07c8faca5ab33df8ef70313",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.aibase.com/zh/news/43185",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-30T18:30:25Z",
+      "featured": true
+    },
+    {
+      "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
+      "sourceUrl": "https://www.aibase.com/zh/news/43181",
+      "source": "AIBase",
+      "summary": "冬季流感等传染病高发，健康AI蚂蚁阿福的数据显示，12月咨询流感的儿科提问占比相较10月增长至4倍。全国各大儿科门诊，也迎来就诊高峰。",
+      "publishedAt": "2026-12-30T02:43:00Z",
+      "id": "4f56eec8066122f987fd59f300396d43ba80e627af30c7ed11b79a48916e4bf5",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": null,
+      "originalUrl": null,
+      "originalVerifiedAt": null,
+      "url": "https://www.aibase.com/zh/news/43181",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-30T18:30:25Z",
+      "featured": true
+    },
+    {
+      "title": "阿里发布 qwen3-vl-embedding",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-30&model=qwen3-vl-embedding",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": "基于 Qwen3-VL 底座训练的统一多模态向量模型，支持文本、图片、视频单模态/混合模态输入，输出统一表征向量",
+      "id": "005e655b9845d39de77dbdefd0f22a0d950ec6d237d888b3fd98aecf682f69a6",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": "阿里云百炼",
+      "originalUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-30&model=qwen3-vl-embedding",
+      "originalVerifiedAt": "2026-12-30T18:30:25Z",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-30&model=qwen3-vl-embedding",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-30T18:30:25Z",
+      "featured": true
+    },
+    {
+      "title": "阿里发布 qwen3-tts-instruct-flash",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-30&model=qwen3-tts-instruct-flash",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "source": "阿里云百炼",
+      "summary": null,
+      "id": "007c9fdbac15734906086b9686e86b067fb1ba15360ffdef51f820a1062cf20f",
+      "originalTitle": null,
+      "translatedAt": null,
+      "lang": "zh",
+      "originalSource": "阿里云百炼",
+      "originalUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-30&model=qwen3-tts-instruct-flash",
+      "originalVerifiedAt": "2026-12-30T18:30:25Z",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models?date=2026-12-30&model=qwen3-tts-instruct-flash",
+      "category": "tool",
+      "eventType": "major-update",
+      "addedAt": "2026-12-30T18:30:25Z",
       "featured": true
     },
     {
@@ -14480,6 +14575,6 @@
       "featured": true
     }
   ],
-  "version": "2026-12-30T10:52:30Z",
-  "generatedAt": "2026-12-30T10:52:30Z"
+  "version": "2026-12-30T18:30:25Z",
+  "generatedAt": "2026-12-30T18:30:25Z"
 }

@@ -864,17 +864,6 @@
     "createdAt": "2026-12-30T10:52:30Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "microsoft-ai",
-    "reason": "HTTP 301",
-    "evidence": {
-      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
-    },
-    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
     "kind": "news-item",
     "objectId": "368bc04b5435137047460c7a4ad33aa956eb3aa867bc0a63e119ade4e6c575fb",
     "reason": "invalid AIBase article: AIBase article identity/title mismatch",
@@ -884,5 +873,17 @@
     "id": "5e06d19f357afa6e92c3c5adac78127b192d278a58c0c12fc4d547b0511f3a56",
     "status": "pending",
     "createdAt": "2026-12-30T10:52:30Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "apache/kafka",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "sourceUrl": "https://github.com/apache/kafka"
+    },
+    "id": "a87e3b0b983b23c4f57978e65c0387555be803581f942e8d6f80d97bcc306067",
+    "status": "pending",
+    "createdAt": "2026-12-30T18:30:25Z"
   }
 ]
