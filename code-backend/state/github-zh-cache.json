@@ -89,23 +89,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-19T15:56:10Z"
   },
-  "0xShug0/audio.cpp": {
-    "text": "基于 ggml 的一体化纯 C++ 音频模型推理引擎，支持 TTS、STT、VAD、语音转换、音乐生成等，性能高度优化，无 Python 依赖。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
-  "Anil-matcha/Open-Generative-AI": {
-    "text": "无审查 AI 图像与视频生成器——免费 AI 图像与视频生成工作室，支持 800 多个模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤。可自托管，MIT 许可。",
-    "source": "deepseek-flash",
-    "at": "2026-12-20T16:11:51Z"
-  },
   "pascalorg/editor": {
     "text": "面向 AECO 与 scan-to-BIM 的开源 3D 建筑软件，支持 Agent、浏览器优先、MCP、CLI。",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T10:33:04Z"
-  },
-  "facebookresearch/segment-anything": {
-    "text": "提供 SegmentAnything Model（SAM）推理代码、预训练模型检查点下载链接及使用示例笔记本。",
     "source": "deepseek-flash",
     "at": "2026-12-24T10:33:04Z"
   },
@@ -139,11 +124,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-25T10:43:00Z"
   },
-  "pytorch/pytorch": {
-    "text": "Python 中的张量与动态神经网络，具备强大的 GPU 加速能力",
-    "source": "deepseek-flash",
-    "at": "2026-12-25T10:43:00Z"
-  },
   "ghorbelhamdi/buddy-android": {
     "text": "Android AI 助手悬浮气泡：Claude Code、Codex、OpenCode、Hermes、Gemini（Antigravity CLI）或 Grok 替你操作手机：读屏、点击、输入。可用自有套餐或手机端模型。开源，无需 root，无需电脑。",
     "source": "deepseek-flash",
@@ -156,16 +136,6 @@
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
     "text": "面向 AI Agent（Codex、Claude Code）的证据优先家谱技能：前苏联教会簿、民事、军事、驱逐与镇压记录，用你的语言回复。",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
-  "apache/hertzbeat": {
-    "text": "AI 驱动的新一代开源实时可观测性系统。",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
-  "pingcap/tidb": {
-    "text": "TiDB 面向不可预测增长的 Agent 工作负载，提供 ACID 保证，原生支持事务、分析与向量搜索。无数据孤岛，无噪声邻居，无基础设施上限。",
     "source": "deepseek-flash",
     "at": "2026-12-27T17:24:42Z"
   },
@@ -184,33 +154,13 @@
     "source": "deepseek-flash",
     "at": "2026-12-28T11:43:43Z"
   },
-  "lcy362/agnes-video-generator": {
-    "text": "免费 AI 视频生成器，开源且可自托管。支持文本/图像生成 4–12 秒 720P 片段和多镜头故事，含免费 TTS 旁白与字幕。无需订阅、无水印、无需 GPU。由 Agnes AI 驱动。",
-    "source": "deepseek-flash",
-    "at": "2026-12-28T11:43:43Z"
-  },
-  "GoogleCloudPlatform/generative-ai": {
-    "text": "Google Cloud 上生成式 AI 的示例代码和笔记本，使用 Gemini 平台。",
-    "source": "deepseek-flash",
-    "at": "2026-12-28T11:43:43Z"
-  },
   "agegr/pi-web": {
     "text": "pi 编程代理的 Web UI",
     "source": "deepseek-flash",
     "at": "2026-12-29T11:12:33Z"
   },
-  "IPADS-SAI/Mobiinfer-Android": {
-    "text": "Android 端侧 AI 推理引擎，支持大规模 MoE 与多模态模型，覆盖 NPU、GPU、CPU 后端，针对高通 Hexagon NPU 优化。",
-    "source": "deepseek-flash",
-    "at": "2026-12-29T11:12:33Z"
-  },
   "k2-fsa/sherpa-onnx": {
     "text": "基于下一代 Kaldi 与 onnxruntime 的离线语音识别、语音合成、说话人分离、语音增强、声源分离与 VAD，支持嵌入式系统、Android、iOS、HarmonyOS、树莓派、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、websocket 服务端/客户端及 12 种编程语言",
-    "source": "deepseek-flash",
-    "at": "2026-12-29T11:12:33Z"
-  },
-  "udlbook/udlbook": {
-    "text": "《理解深度学习》——Simon J.D. Prince",
     "source": "deepseek-flash",
     "at": "2026-12-29T11:12:33Z"
   },
@@ -228,5 +178,45 @@
     "text": "一个 Claude 技能，可将凭感觉编码、带有 AI 感的 UI 转为经过设计的界面",
     "source": "deepseek-flash",
     "at": "2026-12-29T18:54:34Z"
+  },
+  "cheaper-inference/OmniRoute": {
+    "text": "每月约118亿免费token。541个提供商，78个免费，311个免费模型。单一OpenAI兼容端点，智能路由、配额感知回退、缓存、token压缩、密钥加密。MIT开源。",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
+  },
+  "shinyobjectz/raea": {
+    "text": "渲染任意引擎：告诉AI要做什么。用TypeScript、Solid和Three.js制作视频、动态图形、3D和游戏，在自有GPU上渲染。支持macOS、Linux和Windows。",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
+  },
+  "OpenBMB/VoxCPM": {
+    "text": "VoxCPM2：无分词器TTS，支持多语言语音生成、创意音色设计和逼真克隆",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
+  },
+  "Bennettxai/FounderOS": {
+    "text": "开源单人企业指挥中心：以AI辅助部门（沟通、漏斗、社交、财务、智能体、知识图谱）在一个实时仪表盘中运营一人公司。",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
+  },
+  "alphaXiv/OpenResearch": {
+    "text": "将你的编码智能体变为研究智能体",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
+  },
+  "metadist/synaplan": {
+    "text": "掌控流程：面向知识、模型和渠道的开源AI平台。可通过网页、WhatsApp、邮件、Outlook、Nextcloud和ownCloud访问。本地与云端模型并行使用。",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
+  },
+  "NVIDIA/garak": {
+    "text": "LLM漏洞扫描器",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
+  },
+  "0x4m4/hexstrike-ai": {
+    "text": "HexStrike AI MCP Agents是高级MCP服务器，让AI智能体（Claude、GPT、Copilot等）自主运行150多种网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。将LLM与现实攻击性安全能力无缝衔接。",
+    "source": "deepseek-flash",
+    "at": "2026-12-30T10:52:30Z"
   }
 }

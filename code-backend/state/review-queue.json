@@ -127,18 +127,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "bradautomates/claude-video",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
-      "sourceUrl": "https://github.com/bradautomates/claude-video"
-    },
-    "id": "a808e4c77350789286cbd7ed6eb28e6a0e779df63b6788eb52060a3f2d94cfb6",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "godotengine/godot",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -160,18 +148,6 @@
     "id": "b6edcbae08309ae5ebb50f840e2874ef865d15b7f271cf7caa2cefd623b70828",
     "status": "pending",
     "createdAt": "2026-12-05T12:07:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "andrewyng/openworker",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": null,
-      "sourceUrl": "https://github.com/andrewyng/openworker"
-    },
-    "id": "f1d584dc11355251d881068ef91f21a4444f3c2348a99a34a4ce5b46b35d5279",
-    "status": "pending",
-    "createdAt": "2026-12-06T12:04:18Z"
   },
   {
     "kind": "plans",
@@ -263,18 +239,6 @@
       "sourceUrl": "https://github.com/tailscale/tailscale"
     },
     "id": "add85ae44027d407285d42e981250e733bbe7f936e432cf5dfd13e77b0c8a35c",
-    "status": "pending",
-    "createdAt": "2026-12-15T23:19:31Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "FortoGraphy/prism-download-manager",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
-      "sourceUrl": "https://github.com/FortoGraphy/prism-download-manager"
-    },
-    "id": "b4b51fcc47a6141807fd1815e0111c7ac5e328deb72fbc18eef644de13ddcc17",
     "status": "pending",
     "createdAt": "2026-12-15T23:19:31Z"
   },
@@ -375,54 +339,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "ClickHouse/ClickHouse",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "sourceUrl": "https://github.com/ClickHouse/ClickHouse"
-    },
-    "id": "f96c7aec21888dd7261732e4c1e9dc81ce1854f946e3ebfc17b79d1c67876921",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "VlcekM/MeitouClient",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
-      "sourceUrl": "https://github.com/VlcekM/MeitouClient"
-    },
-    "id": "5b666a43a0c03b7e469e66b954438e8eba8f2513ab692400a90402bcbcdf6b72",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "builtbybel/Bloatynosy",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Windows debloater.",
-      "sourceUrl": "https://github.com/builtbybel/Bloatynosy"
-    },
-    "id": "cb9537a038a2b56f1c58d6e582c7b442961c134415adb9cd0f4bbe4fcd80c1fa",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "spring-projects/spring-boot",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
-      "sourceUrl": "https://github.com/spring-projects/spring-boot"
-    },
-    "id": "81fdde6efbce3c4d8d4a2a1b0c7d08896ce87b4fe6f515a742695ac920a24852",
-    "status": "pending",
-    "createdAt": "2026-12-20T16:11:51Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "HKUDS/Vibe-Trading",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -442,30 +358,6 @@
       "sourceUrl": "https://github.com/immich-app/immich"
     },
     "id": "99c01ab1ab9c8c5a497e708b59b82a36ce7c5dbe8c48f34cb2362d72b4eb5be6",
-    "status": "pending",
-    "createdAt": "2026-12-22T10:23:36Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "microsoft/onnxruntime",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
-      "sourceUrl": "https://github.com/microsoft/onnxruntime"
-    },
-    "id": "a38aecf98cd28d20f9ff484a3a3a461d0b0b42bf33558f003ed43cd86cb5e640",
-    "status": "pending",
-    "createdAt": "2026-12-22T10:23:36Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "bloc97/Anime4K",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A High-Quality Real Time Upscaler for Anime Video",
-      "sourceUrl": "https://github.com/bloc97/Anime4K"
-    },
-    "id": "31ecedaa7915563e3fb33c30333f1a0bd5fb518ce68406394c118f91f5665e27",
     "status": "pending",
     "createdAt": "2026-12-22T10:23:36Z"
   },
@@ -506,42 +398,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "jitsi/jitsi-meet",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
-      "sourceUrl": "https://github.com/jitsi/jitsi-meet"
-    },
-    "id": "ac71635325dc04ceb85dca655602ce06a407b7c43890d81d44f0cdbc21f871a3",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "podman-container-tools/podman",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Podman: A tool for managing OCI containers and pods.",
-      "sourceUrl": "https://github.com/podman-container-tools/podman"
-    },
-    "id": "7cc351408a3da3648855c4d17aac26f7a6c7cd77dcf7099d510b1aaa803d9c55",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "mui/material-ui",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-      "sourceUrl": "https://github.com/mui/material-ui"
-    },
-    "id": "726e343e9f68f7a863e33a72512fc6185958f876876b1e2f09c85fb8e08c6bf6",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ruvnet/RuView",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -554,90 +410,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "apache/kafka",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Apache Kafka - A distributed event streaming platform",
-      "sourceUrl": "https://github.com/apache/kafka"
-    },
-    "id": "a87e3b0b983b23c4f57978e65c0387555be803581f942e8d6f80d97bcc306067",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "nextcloud/server",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "☁️ Nextcloud server, a safe home for all your data",
-      "sourceUrl": "https://github.com/nextcloud/server"
-    },
-    "id": "9d97d35e2bff60b8c5e21ebded9ad79bb58816c8658001e30d8e9908a2f24fdd",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "livebook-dev/livebook",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
-      "sourceUrl": "https://github.com/livebook-dev/livebook"
-    },
-    "id": "d940e899101ad0909a9b39672bbcfca7a931b4b8928faf1425679a435b23c315",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "honojs/hono",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Web framework built on Web Standards",
-      "sourceUrl": "https://github.com/honojs/hono"
-    },
-    "id": "5358290b47eb85805d205197f923055d4dd1d5da770368eff7e2a64d596535e7",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "juanfont/headscale",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "sourceUrl": "https://github.com/juanfont/headscale"
-    },
-    "id": "1f500a9726c5bdb479d45153206a11a7adf0ce7765f7e4ab8d201485c103ac9d",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "throneproj/Throne",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-      "sourceUrl": "https://github.com/throneproj/Throne"
-    },
-    "id": "7768d51bf9dd4a63a0e64d1e68b24180e11b79440c7f11e74b5e9c474f0b0e0a",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ShareX/ShareX",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
-      "sourceUrl": "https://github.com/ShareX/ShareX"
-    },
-    "id": "9cbee9e42167b945e2c4ee970e2fd66a622a75516d23380f1f4e0ffeef78b15b",
-    "status": "pending",
-    "createdAt": "2026-12-24T10:33:04Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "kubernetes/kubernetes",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -645,150 +417,6 @@
       "sourceUrl": "https://github.com/kubernetes/kubernetes"
     },
     "id": "dc1656ee4348085bf0f48510546a6d2402d8d47c9098bf550b739632b86a564a",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "cockroachdb/cockroach",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
-      "sourceUrl": "https://github.com/cockroachdb/cockroach"
-    },
-    "id": "eda83000309e3ef69713bd9bf9c9089a6e433715c7863ed3327030804f176f3a",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "hashicorp/terraform",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
-      "sourceUrl": "https://github.com/hashicorp/terraform"
-    },
-    "id": "c4c261396e857dc9deb2a2b42882f275e1f935f98e991bca556bd3d71bc6135b",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "golang/go",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Go programming language",
-      "sourceUrl": "https://github.com/golang/go"
-    },
-    "id": "67e5c4d0e8453bf0980db3f852486ffea667a9e1fc4428b35839f909eb70219c",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "etcd-io/etcd",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-      "sourceUrl": "https://github.com/etcd-io/etcd"
-    },
-    "id": "e498c40b1f5e965da88d8efac39ca755a5477e4421ccc212012717af8bb0a253",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "electron/electron",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "sourceUrl": "https://github.com/electron/electron"
-    },
-    "id": "39fc65863c1d7aeef5ffe9be5e70611e003e2eb7e714e1f3a3499b90fa193c86",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "dmlc/xgboost",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-      "sourceUrl": "https://github.com/dmlc/xgboost"
-    },
-    "id": "c6ea018d03003f4ad2a29c16a56d07fb3baef02320da8b61287fadcc1bae0cb9",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "mongodb/mongo",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The MongoDB Database",
-      "sourceUrl": "https://github.com/mongodb/mongo"
-    },
-    "id": "d08002d73ab78c0fc01e85fcb58d7158282dc690d8630904b40103788a041610",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "greensock/GSAP",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "sourceUrl": "https://github.com/greensock/GSAP"
-    },
-    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "oven-sh/bun",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "sourceUrl": "https://github.com/oven-sh/bun"
-    },
-    "id": "20c58dd10cf02a9a7fb36479256c4fe8291d97720189d1ee9099771661d3af0d",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "rust-lang/rust",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Empowering everyone to build reliable and efficient software.",
-      "sourceUrl": "https://github.com/rust-lang/rust"
-    },
-    "id": "1a855e1f24fca2414d72b77b48df790bfdf98ecef7ca8e0a2067f53bf4faf1cd",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "bagisto/bagisto",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
-      "sourceUrl": "https://github.com/bagisto/bagisto"
-    },
-    "id": "841875745f3011679b2555930fbf197e1b67e1aaa72768b86287e67989f45329",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "FreshRSS/FreshRSS",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A free, self-hostable news aggregator…",
-      "sourceUrl": "https://github.com/FreshRSS/FreshRSS"
-    },
-    "id": "a5a6fb9d6f00407f83cfa5a130b95548694d4519575ed91b8d8968e9c11f11cb",
     "status": "pending",
     "createdAt": "2026-12-24T17:47:58Z"
   },
@@ -830,18 +458,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "gohugoio/hugo",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The world’s fastest framework for building websites.",
-      "sourceUrl": "https://github.com/gohugoio/hugo"
-    },
-    "id": "9178bdf56feda5f51ecfc565516624e4d60ba26a83acc544d581bb2a076bbb76",
-    "status": "pending",
-    "createdAt": "2026-12-25T10:43:00Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ccch1mneyyy/dsh-Go",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -866,18 +482,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "solidjs/solid",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-      "sourceUrl": "https://github.com/solidjs/solid"
-    },
-    "id": "a0d99660d3189716d8f9f9039060c05b2f116f5273b030536fc3379fecad97bf",
-    "status": "pending",
-    "createdAt": "2026-12-26T16:52:40Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "misakano7545/workbuddy2api-panel",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -885,30 +489,6 @@
       "sourceUrl": "https://github.com/misakano7545/workbuddy2api-panel"
     },
     "id": "bbb218ba2048cf32e86023610abe51451b3751e754e3a4634099057934c5fd2a",
-    "status": "pending",
-    "createdAt": "2026-12-26T16:52:40Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "gin-gonic/gin",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
-      "sourceUrl": "https://github.com/gin-gonic/gin"
-    },
-    "id": "ea0b284c7b53fabe5931bbeeef48932df47bba2eb28a3aa29b8729d416c84521",
-    "status": "pending",
-    "createdAt": "2026-12-26T16:52:40Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "hugo2046/QuantsPlaybook",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "量化研究-券商金工研报复现",
-      "sourceUrl": "https://github.com/hugo2046/QuantsPlaybook"
-    },
-    "id": "e5a0925e8c14649b24b0e6047fd4992435f60d0b25a34b60df86512e7378a8c9",
     "status": "pending",
     "createdAt": "2026-12-26T16:52:40Z"
   },
@@ -986,18 +566,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "jpmorganchase/python-training",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Python training for business analysts and traders",
-      "sourceUrl": "https://github.com/jpmorganchase/python-training"
-    },
-    "id": "5a0dbf8a76e9f30ffdb2750a12d110abc2a03c3924b57cca2c4178f1827607fe",
-    "status": "pending",
-    "createdAt": "2026-12-27T17:24:42Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "google-gemini/demolab",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1005,18 +573,6 @@
       "sourceUrl": "https://github.com/google-gemini/demolab"
     },
     "id": "b89f7fb8e275edec4e42cc7a2ea20c82c219c69d1168cb70b75c1ec3d6332e60",
-    "status": "pending",
-    "createdAt": "2026-12-27T17:24:42Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "vercel/next.js",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The React Framework",
-      "sourceUrl": "https://github.com/vercel/next.js"
-    },
-    "id": "8087ac37fdea5c6a0ab0f1c1da3dee3a60c0524f93175977fe0abc6cd6e30bdf",
     "status": "pending",
     "createdAt": "2026-12-27T17:24:42Z"
   },
@@ -1046,18 +602,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "imputnet/helium",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Private, fast, and honest web browser",
-      "sourceUrl": "https://github.com/imputnet/helium"
-    },
-    "id": "5e70f9fcf593c2ba9304d921a31259f6eeb7ecb390cf23a6d5893f329dbaf4c3",
-    "status": "pending",
-    "createdAt": "2026-12-27T17:24:42Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "Gamer92000/echo-dot-assist",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1065,18 +609,6 @@
       "sourceUrl": "https://github.com/Gamer92000/echo-dot-assist"
     },
     "id": "5930331089c8a1a29ef9163964bb15b74f3a0745bb30197de80a7bcec879e9d9",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "nestjs/nest",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
-      "sourceUrl": "https://github.com/nestjs/nest"
-    },
-    "id": "28dbe1d43814f31dc417c71a7eea0657049ce960d05aad14113319c0e9a82594",
     "status": "pending",
     "createdAt": "2026-12-28T11:43:43Z"
   },
@@ -1118,42 +650,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "jaegertracing/jaeger",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "CNCF Jaeger, a Distributed Tracing Platform",
-      "sourceUrl": "https://github.com/jaegertracing/jaeger"
-    },
-    "id": "53453c20aafb59ca949a75dbf4de781313611f2572b19fbaf6ae6d94c6a03a9f",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "rancher/rancher",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Complete container management platform",
-      "sourceUrl": "https://github.com/rancher/rancher"
-    },
-    "id": "054e5b0609024c46ce550d336fdb621abe3b22528f1c399ce3936046a0e250d6",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "pulumi/pulumi",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
-      "sourceUrl": "https://github.com/pulumi/pulumi"
-    },
-    "id": "b4e7e10543012120aa66822438d158eaeae69f0ef3f2b40d2c7e0f117481db68",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "google/filament",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1166,66 +662,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "react/react-native",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A framework for building native applications using React",
-      "sourceUrl": "https://github.com/react/react-native"
-    },
-    "id": "6c9332336eca96982eb9a2b9a813140ad312fb9da1a2814d3b66a197ef822a1d",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "microsoft/OmniParser",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A simple screen parsing tool towards pure vision based GUI agent",
-      "sourceUrl": "https://github.com/microsoft/OmniParser"
-    },
-    "id": "93c4df6875270cbd3a5c69cdfcb7e6a8ebc9c161be79167840292daa668a4d6f",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "google-gemini/cookbook",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Examples and guides for using the Gemini API",
-      "sourceUrl": "https://github.com/google-gemini/cookbook"
-    },
-    "id": "82d2bc36be90563588f1cf49ebf3a49b44b839e7ea3a5670bdb9e3baafe09f6b",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "webpack/webpack",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
-      "sourceUrl": "https://github.com/webpack/webpack"
-    },
-    "id": "add49568d353cb0374820e3d62b394706032b7873e832829d62762974796c6d8",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "chartjs/Chart.js",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Simple HTML5 Charts using the <canvas> tag",
-      "sourceUrl": "https://github.com/chartjs/Chart.js"
-    },
-    "id": "ec83f32525981a83eff3091706e244eeccf26c05bf3381c32591e7899910c1be",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "HeyPuter/everything",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1233,162 +669,6 @@
       "sourceUrl": "https://github.com/HeyPuter/everything"
     },
     "id": "8106540538c9d9d15989ecb6f8eb8506204ceca91aa4f818f0a482299e72e4c2",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "dotnet/aspnetcore",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
-      "sourceUrl": "https://github.com/dotnet/aspnetcore"
-    },
-    "id": "0f01724e1c4496d82adbaa955436f98b456eceb6bd488e1c249d7367cf1b7dd6",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "dotnet/runtime",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
-      "sourceUrl": "https://github.com/dotnet/runtime"
-    },
-    "id": "5023748c28c3d3e8ccbdfaa4e651516becd325284d42e4c72262ef2f25c3a18c",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "bitwarden/server",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
-      "sourceUrl": "https://github.com/bitwarden/server"
-    },
-    "id": "ed295ccb5c06daedb72bcb212fb953c1584e77788475b6323846cb0816bc358a",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "spring-projects/spring-framework",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Spring Framework",
-      "sourceUrl": "https://github.com/spring-projects/spring-framework"
-    },
-    "id": "dc4a9b090c5d48a6cc66de8cd590070fe642657d17e054cce9590a285ec18b8d",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "apache/cassandra",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
-      "sourceUrl": "https://github.com/apache/cassandra"
-    },
-    "id": "a7a22f6190d69e17c1b1c282d0c131b8caac36222d884a9f425f090ddcfd5966",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "neo4j/neo4j",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Graphs for Everyone",
-      "sourceUrl": "https://github.com/neo4j/neo4j"
-    },
-    "id": "71bcf412ea3173a5920b658ff0236e1a5bc6cc830bd658b7351447ba9b531cb9",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "libgdx/libgdx",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Desktop/Android/HTML5/iOS Java game development framework",
-      "sourceUrl": "https://github.com/libgdx/libgdx"
-    },
-    "id": "d552469305909e36febda0c89ee37835177a0394a24f6800c4a6923a0bf2aaf8",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "symfony/symfony",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Symfony PHP framework",
-      "sourceUrl": "https://github.com/symfony/symfony"
-    },
-    "id": "ae05209f1df07b1dd690b3764a667cdb49686b6113ad5adfb28b2f7df0d1ac09",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "MoeKoeMusic/MoeKoeMusic",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Windows / macOS / Linux / Web",
-      "sourceUrl": "https://github.com/MoeKoeMusic/MoeKoeMusic"
-    },
-    "id": "b2c117634cd9d8c010e55b91e5744b0b8e08b19ab4a3bc0bf656613d6be28fad",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "inovector/mixpost",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.",
-      "sourceUrl": "https://github.com/inovector/mixpost"
-    },
-    "id": "39a779532a75893b9919497a4fe084b05a075048859a1aedb81e251d720421a2",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "docmirror/dev-sidecar",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
-      "sourceUrl": "https://github.com/docmirror/dev-sidecar"
-    },
-    "id": "65dc4911aee291d65c8cafaba72e974893140e771241d255b80d6e73af49307b",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "elixir-lang/elixir",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Simple from zero to scale",
-      "sourceUrl": "https://github.com/elixir-lang/elixir"
-    },
-    "id": "8e79c8f2112342f1bb2ebe30304e84ecfdb1818b0c37465dd899383089b4d8cc",
-    "status": "pending",
-    "createdAt": "2026-12-28T11:43:43Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "teslamate-org/teslamate",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer= @JakobLichterfeld ]",
-      "sourceUrl": "https://github.com/teslamate-org/teslamate"
-    },
-    "id": "6cfc86cfd0793c1854e226b0342d14d38c75904c1368520112bbc7b89a9cdcb7",
     "status": "pending",
     "createdAt": "2026-12-28T11:43:43Z"
   },
@@ -1418,674 +698,191 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "ionic-team/ionic-framework",
+    "objectId": "ccch1mneyyy/dsh-TUI",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.",
-      "sourceUrl": "https://github.com/ionic-team/ionic-framework"
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "sourceUrl": "https://github.com/ccch1mneyyy/dsh-TUI"
     },
-    "id": "b4f856330403be7c4bc87295572bbbe685aa989e390a4b7a54cc8f80bc4a7150",
+    "id": "93efaaf2655b1880ecfe04625604cb316c06fe5b23f6a2f159f7d470ce12db8e",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "wagtail/wagtail",
+    "objectId": "meta/astryx",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "A Django content management system focused on flexibility and user experience",
-      "sourceUrl": "https://github.com/wagtail/wagtail"
+      "description": "An open source design system that's fully customizable and agent ready",
+      "sourceUrl": "https://github.com/meta/astryx"
     },
-    "id": "443cf2b365042f5bc96065b14b7dfdb1d4210a17c931615d42fa971ac2d0820e",
+    "id": "94e90321eee181fe168b8f705c4b0ff6ffb3f1d0e7d9c14ff6a08d6214ebf307",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "go-gorm/gorm",
+    "objectId": "bytedance/deer-flow",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
-      "sourceUrl": "https://github.com/go-gorm/gorm"
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "sourceUrl": "https://github.com/bytedance/deer-flow"
     },
-    "id": "7ec83b5126f2509a80fbfb9b5b5123012fafc533d660171f6630adc22d1403fa",
+    "id": "127c4ace0d0badaf92ecae4173274d51b65f96b27beadfacccff8ffeef960994",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "evanw/esbuild",
+    "objectId": "HuskerMinion/techo5-dot",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "An extremely fast bundler for the web",
-      "sourceUrl": "https://github.com/evanw/esbuild"
+      "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
+      "sourceUrl": "https://github.com/HuskerMinion/techo5-dot"
     },
-    "id": "d317a175f730a490a79cf096a085f56e7b530234c8b7cddefb9b002ecde02f8d",
+    "id": "1b223d02611d6f319b7dfca103cdcb7c3adf6780ba94e5be9d301525c00a5cdb",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "telegramdesktop/tdesktop",
+    "objectId": "Jakeschincariol/youtube-agent-skill",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Telegram Desktop messaging app",
-      "sourceUrl": "https://github.com/telegramdesktop/tdesktop"
+      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill"
     },
-    "id": "19412b41ee45830ef1e9d43a184c9f36383ea9a41d78ace74187eaa7e5212352",
+    "id": "2f5894428edf1935d5f13e3a5ec6097b84b9397f941406c9b60c35f8a32e57e5",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "GoogleCloudPlatform/python-docs-samples",
+    "objectId": "Christ9038/Ydisks-Xianyu-Helper",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Code samples used on cloud.google.com",
-      "sourceUrl": "https://github.com/GoogleCloudPlatform/python-docs-samples"
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "sourceUrl": "https://github.com/Christ9038/Ydisks-Xianyu-Helper"
     },
-    "id": "15ddec6e769b9542c9e137bea98aeafc0327786ceff77f7a84a95f0e71b15d5a",
+    "id": "22143bc446672f784bc003e0a363f1c097b92bb578f239c5ef57f2e06443660f",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "apache/hamilton",
+    "objectId": "superplanehq/superplane",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Apache Hamilton helps data scientists and engineers define testable, modular, self-documenting dataflows, that encode lineage/tracing and metadata. Runs and scales everywhere python does.",
-      "sourceUrl": "https://github.com/apache/hamilton"
+      "description": "Open source workflow engine for building your software factory.",
+      "sourceUrl": "https://github.com/superplanehq/superplane"
     },
-    "id": "ef07ee93f86eda1f7d0c2b83a16647e1c02f8076e647a1acc8b6d361a93ea011",
+    "id": "f560c5cda8de2a122f81bb0dced4c0ded5329ac8c043aa73fa5f6b9e1a2ab6a3",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "playcanvas/engine",
+    "objectId": "InukaAsith/TwinDesk",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Open-source web graphics engine built on WebGPU and WebGL2",
-      "sourceUrl": "https://github.com/playcanvas/engine"
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "sourceUrl": "https://github.com/InukaAsith/TwinDesk"
     },
-    "id": "a923491aa7b5c4902cb90169dd3439e75e61a3331b84791fe04a75b4807c696b",
+    "id": "02393b5e3e5317070ddf15f6ae90f7e6d51b8cddb0d0862be378a037ef2e1482",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "Azure/azure-powershell",
+    "objectId": "rorygallagher2024/glasshouse",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Microsoft Azure PowerShell",
-      "sourceUrl": "https://github.com/Azure/azure-powershell"
+      "description": "Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.",
+      "sourceUrl": "https://github.com/rorygallagher2024/glasshouse"
     },
-    "id": "33c8219e682e569c17666c31a6a3aeb96d638f975c6379e684287e1feb89ff3f",
+    "id": "c612b28243c7605f3d70e2824d52c413ee1cb3daaf2af8975b426eaa6f012004",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "MUnique/OpenMU",
+    "objectId": "2dust/v2rayN",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "This project aims to create an easy to use, extendable and customizable server for a MMORPG called \"MU Online\".",
-      "sourceUrl": "https://github.com/MUnique/OpenMU"
+      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+      "sourceUrl": "https://github.com/2dust/v2rayN"
     },
-    "id": "5bb209431888ae10011549b2bce71e7169a5b91dbed5ba29e8e19c38fecabdc1",
+    "id": "abc30e2541590dc20bb11d7fafadfee310a86b4da3f07ba0f0e78af78b65842a",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "space-wizards/space-station-14",
+    "objectId": "thisnick/agent-wechat",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.",
-      "sourceUrl": "https://github.com/space-wizards/space-station-14"
+      "description": "Paused. Updates: thisnick.me/updates",
+      "sourceUrl": "https://github.com/thisnick/agent-wechat"
     },
-    "id": "2b371d674beca2ca238fb57f74b1b3fb14c7649cb93a346bec14cc4195afb011",
+    "id": "2fa3ac673543b9a6edb97aabda6894a1bcf439d3817039f28113570c026769d0",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
-    "objectId": "dotnet/efcore",
+    "objectId": "physicsdolphin/nv-uefi-unlocker",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.",
-      "sourceUrl": "https://github.com/dotnet/efcore"
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "sourceUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker"
     },
-    "id": "c96242c9a1973820aa05ed19d1d450c7df9e6996246fc11ac11fae401ed67946",
+    "id": "14ee8479141a01f3eacb798aafbdbedaa5800b730a11c54f315f07daab997861",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "NVIDIA/cuda-rust",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
-      "sourceUrl": "https://github.com/NVIDIA/cuda-rust"
-    },
-    "id": "a52162f88ce10d434a08b319bf33502ac8f75cb494d9508b3fdfc39e684e765b",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "influxdata/influxdb",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Scalable datastore for metrics, events, and real-time analytics",
-      "sourceUrl": "https://github.com/influxdata/influxdb"
-    },
-    "id": "9471851485229cd206f08968fbade418c6095fbce46004f9cc03e021cae6578e",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "quarkusio/quarkus",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Quarkus: Supersonic Subatomic Java.",
-      "sourceUrl": "https://github.com/quarkusio/quarkus"
-    },
-    "id": "edaf9075d9a6fe02014c86e87fca03588e7a076af0d38d177d0eef2f519ab4d6",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "apache/seatunnel",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
-      "sourceUrl": "https://github.com/apache/seatunnel"
-    },
-    "id": "c76aeba73b2b4bffd219502f5fb4c6dc4ff6468ac1ba813f9c7deab8646c0010",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "checkstyle/checkstyle",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
-      "sourceUrl": "https://github.com/checkstyle/checkstyle"
-    },
-    "id": "33fb13c503b5502390efc172ee647e68f39ec9ac2e09c4574982b6e80871bb76",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "DIGI-UW/OpenELIS-Global-2",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.",
-      "sourceUrl": "https://github.com/DIGI-UW/OpenELIS-Global-2"
-    },
-    "id": "ee50a71124e5e6e8064417c035e4b316327b28e12a968c066230e65eb42a97af",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "apache/skywalking",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "APM, Application Performance Monitoring System",
-      "sourceUrl": "https://github.com/apache/skywalking"
-    },
-    "id": "d8859019081a60a27be04eec5af56f233b534148c8263ddeb2091bf73d96d14b",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "apache/druid",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Apache Druid: a high performance real-time analytics database.",
-      "sourceUrl": "https://github.com/apache/druid"
-    },
-    "id": "ec3d13f3d85fd45004dc71e12f0e7d3881e93a64fe65cf334c31cdbf8a841d8f",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "apache/paimon",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
-      "sourceUrl": "https://github.com/apache/paimon"
-    },
-    "id": "a46d2fb195cddfd1b87d81e683754bd9f0963e468fe2bf79639ec4fe821203c2",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "apache/pulsar",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Apache Pulsar - distributed pub-sub messaging system",
-      "sourceUrl": "https://github.com/apache/pulsar"
-    },
-    "id": "61589fa392fe2144f2f87b111d0fcad80febcf1d94eeed2142aaf85d7339982a",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "openhab/openhab-addons",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Add-ons for openHAB",
-      "sourceUrl": "https://github.com/openhab/openhab-addons"
-    },
-    "id": "40679e8058f77978ae2c2267af54ab6119a31bd740099a53c55f11993a5081c6",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "opencart/opencart",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A free shopping cart system. OpenCart is an open source PHP-based online e-commerce solution.",
-      "sourceUrl": "https://github.com/opencart/opencart"
-    },
-    "id": "2401df0ed1ec5a8cb628d57ce5c14b16efd12a88f301f76d7dd8c4a986b3b5d2",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ChurchCRM/CRM",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.",
-      "sourceUrl": "https://github.com/ChurchCRM/CRM"
-    },
-    "id": "5da47b86cec98afd06dc1370b313fab30150de92e2a074117d06091a2a1f3748",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "PrestaShop/PrestaShop",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "PrestaShop is the universal open-source software platform to build your e-commerce solution.",
-      "sourceUrl": "https://github.com/PrestaShop/PrestaShop"
-    },
-    "id": "185efc553c195dd903dab4cae1926b6546b17a982c8153a065f5b9b01cca2430",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "roundcube/roundcubemail",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Roundcube Webmail suite",
-      "sourceUrl": "https://github.com/roundcube/roundcubemail"
-    },
-    "id": "4e839dbff84b69b470a784c9fa241ed3d305942a05276805c0b784023a260ce8",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "RSS-Bridge/rss-bridge",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The RSS feed for websites missing it",
-      "sourceUrl": "https://github.com/RSS-Bridge/rss-bridge"
-    },
-    "id": "63f8e50b7cd616bdf1229cb8436c1dc2e22ed7d6518f6bdd7d50ef872cf1a0a5",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "twigphp/Twig",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Twig, the flexible, fast, and secure template language for PHP",
-      "sourceUrl": "https://github.com/twigphp/Twig"
-    },
-    "id": "ac6ad3c5b6f860a287a2f6137bad7047313b9294ad2decb81baf5bba3c446557",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "woocommerce/woocommerce",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
-      "sourceUrl": "https://github.com/woocommerce/woocommerce"
-    },
-    "id": "437660ce675380110abcd3a113ec5711395b0ec6f12d68890a22663f365cd437",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Automattic/sensei",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Sensei LMS - Online Courses, Quizzes, & Learning",
-      "sourceUrl": "https://github.com/Automattic/sensei"
-    },
-    "id": "dd5dd16ccc691c40914917203bf3793fef09f3a9e468a69f1e793d207fe36c82",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "kimai/kimai",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more... Web-based multi-user application, available as On-Premise or SaaS version: https://www.kimai.org",
-      "sourceUrl": "https://github.com/kimai/kimai"
-    },
-    "id": "40181e32513a87d6a2adb2785622d20bda07638c57c9440497a46dd674f5dd88",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "freescout-help-desk/freescout",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)",
-      "sourceUrl": "https://github.com/freescout-help-desk/freescout"
-    },
-    "id": "efb75d2bec1b93eb4d8698a53a9a1a3de1f7769697bef48bb33ebd003dc0c3a8",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "vimeo/psalm",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications",
-      "sourceUrl": "https://github.com/vimeo/psalm"
-    },
-    "id": "ee48faafaa69ef9ff134e0943cba1aa531e496350ee92844cefb86285c822f45",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "grokability/snipe-it",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A free open source IT asset/license management system",
-      "sourceUrl": "https://github.com/grokability/snipe-it"
-    },
-    "id": "112f1afba99d6cf125a19da6be2d0c7bbc733d5aeb46a998ce26919cba580a7b",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "RikkaApps/websites",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Websites for Rikka apps.",
-      "sourceUrl": "https://github.com/RikkaApps/websites"
-    },
-    "id": "eb17f6aac2fb04e50c91631d82ec0fd046118650771544c1138870d5098d0709",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "wrapper-offline/wrapper-offline",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A project with the purpose of providing a way to use the Legacy Video Maker from GoAnimate / Vyond.",
-      "sourceUrl": "https://github.com/wrapper-offline/wrapper-offline"
-    },
-    "id": "d7945490c76fba755cd781e3eb0865009ff420f05b63bf56fa6e57783862fa9a",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "frappe/helpdesk",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Modern, Streamlined, Free and Open Source Customer Service Software",
-      "sourceUrl": "https://github.com/frappe/helpdesk"
-    },
-    "id": "4335f66ab40a3d05359d9f83bb5417dcdac5b63b7077a3f5339a69a131f6ed71",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ruxailab/RUXAILAB",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "RUXAILAB - The Remote User eXperience Artificial Intelligence LAB",
-      "sourceUrl": "https://github.com/ruxailab/RUXAILAB"
-    },
-    "id": "176e7597ccb6fb90b8f1aeafed6665be54990418cb23a92ca1c2278121196289",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "iview/iview",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A high quality UI Toolkit built on Vue.js 2.0",
-      "sourceUrl": "https://github.com/iview/iview"
-    },
-    "id": "f31e46eaabefeacb4a4ad90df28749c6a311dc215d7bedcd58bced29ab669ecd",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "nextcloud-libraries/nextcloud-vue",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "🍱 Vue.js components for Nextcloud app development ✌ https://npmjs.org/@nextcloud/vue",
-      "sourceUrl": "https://github.com/nextcloud-libraries/nextcloud-vue"
-    },
-    "id": "c8d1182cd57d26168275ff4391a6e389e7f32428f77647769f3789d3b21f60e3",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "wux1an/wxapkg",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具",
-      "sourceUrl": "https://github.com/wux1an/wxapkg"
-    },
-    "id": "6dc13d1e3f845cd202f948d1d4cd9163797d6d641eeb4d51ac5040ab95ea4c36",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "primefaces/primevue",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Next Generation Vue UI Component Library",
-      "sourceUrl": "https://github.com/primefaces/primevue"
-    },
-    "id": "33bb9f0f0f686e716da69064262306b66149c2e120c0a7c07064c5c870a11b3e",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ElemeFE/element",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A Vue.js 2.0 UI Toolkit for Web",
-      "sourceUrl": "https://github.com/ElemeFE/element"
-    },
-    "id": "7092fa757cbc0607bbb201d370373aa653d7f1fd1a17ea98f66148daa04efa5e",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "vueComponent/ant-design-vue",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "🌈 An enterprise-class UI components based on Ant Design and Vue. 🐜",
-      "sourceUrl": "https://github.com/vueComponent/ant-design-vue"
-    },
-    "id": "65807ab09c4d50e4e4b3b4bcbe0a3e99413c0828ba125cca5b61c08b493193b8",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Tencent/tdesign-miniprogram",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Wechat MiniProgram and Uniapp UI components lib for TDesign",
-      "sourceUrl": "https://github.com/Tencent/tdesign-miniprogram"
-    },
-    "id": "543867285d0f5fa529e882b974e81087a79ca09ff6097336090905b5a721e400",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "vuejs/docs",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "📄 Documentation for Vue 3",
-      "sourceUrl": "https://github.com/vuejs/docs"
-    },
-    "id": "ecea95656db3f7c9a1d9dc90036a07ed222e78979be26e26ef8fa31de6ea46d0",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "chaitin/xray",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "一款长亭自研的完善的安全评估工具，支持常见 web 安全问题扫描和自定义 poc | 使用之前务必先阅读文档",
-      "sourceUrl": "https://github.com/chaitin/xray"
-    },
-    "id": "4b40ba1c0aaac6de87342fc1eef75372de784b50a80791d3be3236293a4cbd36",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "firezone/firezone",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Blazing-fast remote access",
-      "sourceUrl": "https://github.com/firezone/firezone"
-    },
-    "id": "7dbc9aa00d3044ecceb60e4d67244efb7ab1b1e048b3ebeeaaedbbe98b68f475",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "AFK-surf/Comma",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
-      "sourceUrl": "https://github.com/AFK-surf/Comma"
-    },
-    "id": "1e50bdb267c5ba4e61cde6de6db92de8559c6062803ebe1cbd93f37671f05858",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "phoenixframework/phoenix",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Peace of mind from prototype to production",
-      "sourceUrl": "https://github.com/phoenixframework/phoenix"
-    },
-    "id": "eef577cf65a2839e8ba614e0faea63e3859e94d7033f15913d8a9456676a9529",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "glific/glific",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The Main application that provides the core interface via the glific APIs",
-      "sourceUrl": "https://github.com/glific/glific"
-    },
-    "id": "2b484cf891e578e86878459a35d7f2561a5a3ee4eeda391745cdae604ec3d65a",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "phoenixframework/phoenix_live_view",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Rich, real-time user experiences with server-rendered HTML",
-      "sourceUrl": "https://github.com/phoenixframework/phoenix_live_view"
-    },
-    "id": "a3962b9b958fad32454836aafe37ebc2aab07e74d9bf533049d713a45ecbb03b",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "mtrudel/bandit",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Bandit is a pure Elixir HTTP server for Plug & WebSock applications",
-      "sourceUrl": "https://github.com/mtrudel/bandit"
-    },
-    "id": "2e45148d3ebc2395721c2b06eaf0aa279071f7cc94a357aa246e8a0519de6eb8",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "operately/operately",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open source company operating system that brings goals, projects, and KPIs together.",
-      "sourceUrl": "https://github.com/operately/operately"
-    },
-    "id": "292d5f38d602d0da9745e2607d538e1c4e8f42a5976bfc58fad7d9c00bd5829f",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
   },
   {
     "kind": "github-classification",
     "objectId": "ardia-browser/ardia",
     "reason": "AI applicability uncertain",
     "evidence": {
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "sourceUrl": "https://github.com/ardia-browser/ardia"
     },
-    "id": "c74c82db4b2776c5f264d320bfb843aa675ce95bfa4e2a9dae1986506c193fc0",
+    "id": "7c543a9811f9a3f144bf26c05d38686fc8f6d35b68c168108b2746cc6a083da3",
     "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
+    "createdAt": "2026-12-30T10:52:30Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "8566f1a6cac66a04bef5519c282a4cb8a4d98198192a269b93e9aff123671a98",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "67afa8c2fb006786fd8e1fbb6963b30e24ef2715281c06d00a2679faafef4b69",
+    "status": "pending",
+    "createdAt": "2026-12-30T10:52:30Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "microsoft-ai",
+    "reason": "HTTP 301",
+    "evidence": {
+      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
+    },
+    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
+    "status": "pending",
+    "createdAt": "2026-12-30T10:52:30Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "368bc04b5435137047460c7a4ad33aa956eb3aa867bc0a63e119ade4e6c575fb",
+    "reason": "invalid AIBase article: AIBase article identity/title mismatch",
+    "evidence": {
+      "source": "AIBase"
+    },
+    "id": "5e06d19f357afa6e92c3c5adac78127b192d278a58c0c12fc4d547b0511f3a56",
+    "status": "pending",
+    "createdAt": "2026-12-30T10:52:30Z"
   }
 ]
