@@ -793,18 +793,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "jpmorganchase/python-training",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Python training for business analysts and traders",
-      "sourceUrl": "https://github.com/jpmorganchase/python-training"
-    },
-    "id": "5a0dbf8a76e9f30ffdb2750a12d110abc2a03c3924b57cca2c4178f1827607fe",
-    "status": "pending",
-    "createdAt": "2026-12-31T11:09:58Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "physicsdolphin/nv-uefi-unlocker",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -812,18 +800,6 @@
       "sourceUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker"
     },
     "id": "db9df7063e9c56ffc49ec5fba990f3758d0fd152031a0c1fbf8d3bbe93e43adb",
-    "status": "pending",
-    "createdAt": "2026-12-31T11:09:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "TeamNewPipe/NewPipe",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A libre lightweight streaming front-end for Android.",
-      "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
-    },
-    "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
     "status": "pending",
     "createdAt": "2026-12-31T11:09:58Z"
   },
@@ -851,14 +827,38 @@
     "createdAt": "2026-12-31T11:09:58Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "microsoft-ai",
-    "reason": "HTTP 301",
+    "kind": "github-classification",
+    "objectId": "throneproj/Throne",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
+      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
+      "sourceUrl": "https://github.com/throneproj/Throne"
     },
-    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
+    "id": "7768d51bf9dd4a63a0e64d1e68b24180e11b79440c7f11e74b5e9c474f0b0e0a",
     "status": "pending",
-    "createdAt": "2026-12-31T11:09:58Z"
+    "createdAt": "2026-12-31T18:51:35Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "ShareX/ShareX",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "sourceUrl": "https://github.com/ShareX/ShareX"
+    },
+    "id": "9cbee9e42167b945e2c4ee970e2fd66a622a75516d23380f1f4e0ffeef78b15b",
+    "status": "pending",
+    "createdAt": "2026-12-31T18:51:35Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "zhipu-news",
+    "reason": "network error: URLError",
+    "evidence": {
+      "url": "https://www.zhipuai.cn/zh/news"
+    },
+    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
+    "status": "pending",
+    "createdAt": "2026-12-31T18:51:35Z"
   }
 ]
