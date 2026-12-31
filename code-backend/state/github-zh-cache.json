@@ -9,11 +9,6 @@
     "source": "deepseek-flash",
     "at": "2026-10-27T16:42:38Z"
   },
-  "anthropics/skills": {
-    "text": "Agent Skills 的公开仓库",
-    "source": "deepseek-flash",
-    "at": "2026-10-30T17:02:06Z"
-  },
   "mvanhorn/last30days-skill": {
     "text": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
     "source": "deepseek-flash",
@@ -89,23 +84,8 @@
     "source": "deepseek-flash",
     "at": "2026-12-19T15:56:10Z"
   },
-  "pascalorg/editor": {
-    "text": "面向 AECO 与 scan-to-BIM 的开源 3D 建筑软件，支持 Agent、浏览器优先、MCP、CLI。",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T10:33:04Z"
-  },
   "earendil-works/pi": {
     "text": "AI 智能体工具包：统一 LLM API、智能体循环、TUI、编码智能体 CLI",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
-  "google/skills": {
-    "text": "适用于 Google 产品与技术的智能体技能",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
-  "awslabs/aidlc-workflows": {
-    "text": "面向 AI 编码智能体的 AI 驱动生命周期（AI-DLC）自适应工作流指导规则",
     "source": "deepseek-flash",
     "at": "2026-12-24T17:47:58Z"
   },
@@ -136,11 +116,6 @@
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
     "text": "面向 AI Agent（Codex、Claude Code）的证据优先家谱技能：前苏联教会簿、民事、军事、驱逐与镇压记录，用你的语言回复。",
-    "source": "deepseek-flash",
-    "at": "2026-12-27T17:24:42Z"
-  },
-  "Marker-Inc-Korea/AutoRAG": {
-    "text": "本地 RAG，通过端侧小模型微调（LTR + Query-LoRA）适配你的文件、邮件与聊天。可搜索 PDF、Office/HWP、音频、Slack、Discord 与编程会话，无需 Docker。",
     "source": "deepseek-flash",
     "at": "2026-12-27T17:24:42Z"
   },
@@ -213,5 +188,35 @@
     "text": "HexStrike AI MCP Agents是高级MCP服务器，让AI智能体（Claude、GPT、Copilot等）自主运行150多种网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。将LLM与现实攻击性安全能力无缝衔接。",
     "source": "deepseek-flash",
     "at": "2026-12-30T10:52:30Z"
+  },
+  "future-agi/future-agi": {
+    "text": "开源端到端平台，用于评估、观测和改进 LLM 与 AI 智能体应用。追踪·评估·模拟·数据集·网关·护栏。可自托管。Apache 2.0。",
+    "source": "deepseek-flash",
+    "at": "2026-12-31T11:09:58Z"
+  },
+  "bex-co/bex": {
+    "text": "开源 Render 替代方案，AI 原生。Git push → 构建 → 部署到自有基础设施；智能体是一等用户。",
+    "source": "deepseek-flash",
+    "at": "2026-12-31T11:09:58Z"
+  },
+  "IPADS-SAI/Mobiinfer-Android": {
+    "text": "Android 端侧 AI 推理引擎，支持大规模 MoE 与多模态模型，覆盖 NPU、GPU 和 CPU 后端，针对高通 Hexagon NPU 优化。",
+    "source": "deepseek-flash",
+    "at": "2026-12-31T11:09:58Z"
+  },
+  "microsoft/BitNet": {
+    "text": "1-bit LLM 官方推理框架",
+    "source": "deepseek-flash",
+    "at": "2026-12-31T11:09:58Z"
+  },
+  "HKUDS/AI-Trader": {
+    "text": "AI-Trader：从交易智能体到金融智能。构建自主交易智能体，探索集体智能，验证金融推理。",
+    "source": "deepseek-flash",
+    "at": "2026-12-31T11:09:58Z"
+  },
+  "krakenfx/kraken-cli": {
+    "text": "在终端或 AI 智能体中交易 Kraken 的加密货币、代币化股票、外汇和期货。内置 MCP 服务器，支持 Claude、Codex 和 Cursor，JSON 输出，实时价格模拟交易。",
+    "source": "deepseek-flash",
+    "at": "2026-12-31T11:09:58Z"
   }
 }

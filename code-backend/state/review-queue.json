@@ -422,30 +422,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "anthropics/sandbox-runtime",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "sourceUrl": "https://github.com/anthropics/sandbox-runtime"
-    },
-    "id": "af8f4d823ef6465385537bcdc0596711764278ec44e623348e770a90646fe986",
-    "status": "pending",
-    "createdAt": "2026-12-25T10:43:00Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Ikaleio/dubias",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
-      "sourceUrl": "https://github.com/Ikaleio/dubias"
-    },
-    "id": "93ab19cb930651914b40bfbe904eb2737cd979dd51958c6eefc1a1d1a4e15249",
-    "status": "pending",
-    "createdAt": "2026-12-25T10:43:00Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "google/GNM",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -527,18 +503,6 @@
     "id": "a70cbae106950193a13f13c53b632112aadcdbfd336fd761ad35d284db609e6b",
     "status": "pending",
     "createdAt": "2026-12-27T10:26:38Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "openhackai/OpenHack",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "The #1 Open Source Pentest Harness",
-      "sourceUrl": "https://github.com/openhackai/OpenHack"
-    },
-    "id": "4bcb048268dc2b76ed284117fc7ed6ef00fac6c5d474b6ee146dbf693a565c6d",
-    "status": "pending",
-    "createdAt": "2026-12-27T17:24:42Z"
   },
   {
     "kind": "github-classification",
@@ -710,18 +674,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "meta/astryx",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open source design system that's fully customizable and agent ready",
-      "sourceUrl": "https://github.com/meta/astryx"
-    },
-    "id": "94e90321eee181fe168b8f705c4b0ff6ffb3f1d0e7d9c14ff6a08d6214ebf307",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "bytedance/deer-flow",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -741,42 +693,6 @@
       "sourceUrl": "https://github.com/HuskerMinion/techo5-dot"
     },
     "id": "1b223d02611d6f319b7dfca103cdcb7c3adf6780ba94e5be9d301525c00a5cdb",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Jakeschincariol/youtube-agent-skill",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill"
-    },
-    "id": "2f5894428edf1935d5f13e3a5ec6097b84b9397f941406c9b60c35f8a32e57e5",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "Christ9038/Ydisks-Xianyu-Helper",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
-      "sourceUrl": "https://github.com/Christ9038/Ydisks-Xianyu-Helper"
-    },
-    "id": "22143bc446672f784bc003e0a363f1c097b92bb578f239c5ef57f2e06443660f",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "superplanehq/superplane",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Open source workflow engine for building your software factory.",
-      "sourceUrl": "https://github.com/superplanehq/superplane"
-    },
-    "id": "f560c5cda8de2a122f81bb0dced4c0ded5329ac8c043aa73fa5f6b9e1a2ab6a3",
     "status": "pending",
     "createdAt": "2026-12-30T10:52:30Z"
   },
@@ -818,30 +734,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "thisnick/agent-wechat",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Paused. Updates: thisnick.me/updates",
-      "sourceUrl": "https://github.com/thisnick/agent-wechat"
-    },
-    "id": "2fa3ac673543b9a6edb97aabda6894a1bcf439d3817039f28113570c026769d0",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "physicsdolphin/nv-uefi-unlocker",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "sourceUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker"
-    },
-    "id": "14ee8479141a01f3eacb798aafbdbedaa5800b730a11c54f315f07daab997861",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ardia-browser/ardia",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -864,17 +756,6 @@
     "createdAt": "2026-12-30T10:52:30Z"
   },
   {
-    "kind": "news-item",
-    "objectId": "368bc04b5435137047460c7a4ad33aa956eb3aa867bc0a63e119ade4e6c575fb",
-    "reason": "invalid AIBase article: AIBase article identity/title mismatch",
-    "evidence": {
-      "source": "AIBase"
-    },
-    "id": "5e06d19f357afa6e92c3c5adac78127b192d278a58c0c12fc4d547b0511f3a56",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
     "kind": "github-classification",
     "objectId": "apache/kafka",
     "reason": "AI applicability uncertain",
@@ -885,5 +766,99 @@
     "id": "a87e3b0b983b23c4f57978e65c0387555be803581f942e8d6f80d97bcc306067",
     "status": "pending",
     "createdAt": "2026-12-30T18:30:25Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "goldmansachs/gs-quant",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Python toolkit for quantitative finance",
+      "sourceUrl": "https://github.com/goldmansachs/gs-quant"
+    },
+    "id": "17757003823ef39a380415c4a65ee4b917a7237477b1c2ab3176c8945d75ee91",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "89luca89/distrobox",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
+      "sourceUrl": "https://github.com/89luca89/distrobox"
+    },
+    "id": "f0d5dc2e0053a0649cca56e3b6e8978070a2e8ba303bfdb2fda23dec67ebb552",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "jpmorganchase/python-training",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Python training for business analysts and traders",
+      "sourceUrl": "https://github.com/jpmorganchase/python-training"
+    },
+    "id": "5a0dbf8a76e9f30ffdb2750a12d110abc2a03c3924b57cca2c4178f1827607fe",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "physicsdolphin/nv-uefi-unlocker",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "sourceUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    "id": "db9df7063e9c56ffc49ec5fba990f3758d0fd152031a0c1fbf8d3bbe93e43adb",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "TeamNewPipe/NewPipe",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A libre lightweight streaming front-end for Android.",
+      "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
+    },
+    "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "greensock/GSAP",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "sourceUrl": "https://github.com/greensock/GSAP"
+    },
+    "id": "d00fd87bb9888d91f91dfddaffa5569a5153501dcdea96dc6a0da2fa043c4274",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "2496b04d798c4b7a56b24ab224ce11ad4db9245970b0833c821650605c24f8d3",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "2fa02bb0366e58630569d8b735a76d0a41557b71b85a8051b545bbcbf0b1fcae",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "microsoft-ai",
+    "reason": "HTTP 301",
+    "evidence": {
+      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
+    },
+    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
+    "status": "pending",
+    "createdAt": "2026-12-31T11:09:58Z"
   }
 ]
