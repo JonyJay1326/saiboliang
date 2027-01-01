@@ -1,9 +1,4 @@
 {
-  "vercel-labs/skills": {
-    "text": "开放的智能体技能工具 - npx skills",
-    "source": "deepseek-flash",
-    "at": "2026-10-14T15:50:52Z"
-  },
   "multica-ai/multica": {
     "text": "让人类与 AI 智能体作为一个团队协作——开源且可自托管。",
     "source": "deepseek-flash",
@@ -79,16 +74,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-18T16:48:49Z"
   },
-  "deepseek-ai/3FS": {
-    "text": "高性能分布式文件系统，旨在应对 AI 训练和推理工作负载的挑战。",
-    "source": "deepseek-flash",
-    "at": "2026-12-19T15:56:10Z"
-  },
-  "earendil-works/pi": {
-    "text": "AI 智能体工具包：统一 LLM API、智能体循环、TUI、编码智能体 CLI",
-    "source": "deepseek-flash",
-    "at": "2026-12-24T17:47:58Z"
-  },
   "wondelai/skills": {
     "text": "Wondel.ai 智能体技能：源自畅销书的商业、营销、UX 与编码框架。50 项技能 + 12 条引导路径，适用于 Claude Code、Codex、Cursor 等 agentskills.io 智能体。",
     "source": "deepseek-flash",
@@ -96,11 +81,6 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "text": "为跨平台构建专业 UI/UX 提供设计智能的 AI 技能。",
-    "source": "deepseek-flash",
-    "at": "2026-12-25T10:43:00Z"
-  },
-  "mlflow/mlflow": {
-    "text": "面向智能体、LLM 和 ML 模型的开源 AI 工程平台，支持调试、评估、监控和优化生产级 AI 应用，并控制成本、管理模型与数据访问。",
     "source": "deepseek-flash",
     "at": "2026-12-25T10:43:00Z"
   },
@@ -189,16 +169,6 @@
     "source": "deepseek-flash",
     "at": "2026-12-30T10:52:30Z"
   },
-  "future-agi/future-agi": {
-    "text": "开源端到端平台，用于评估、观测和改进 LLM 与 AI 智能体应用。追踪·评估·模拟·数据集·网关·护栏。可自托管。Apache 2.0。",
-    "source": "deepseek-flash",
-    "at": "2026-12-31T11:09:58Z"
-  },
-  "bex-co/bex": {
-    "text": "开源 Render 替代方案，AI 原生。Git push → 构建 → 部署到自有基础设施；智能体是一等用户。",
-    "source": "deepseek-flash",
-    "at": "2026-12-31T11:09:58Z"
-  },
   "IPADS-SAI/Mobiinfer-Android": {
     "text": "Android 端侧 AI 推理引擎，支持大规模 MoE 与多模态模型，覆盖 NPU、GPU 和 CPU 后端，针对高通 Hexagon NPU 优化。",
     "source": "deepseek-flash",
@@ -214,14 +184,34 @@
     "source": "deepseek-flash",
     "at": "2026-12-31T11:09:58Z"
   },
-  "agegr/pi-web": {
-    "text": "pi 编程代理的 Web UI",
+  "pbakaus/impeccable": {
+    "text": "面向编码代理的设计词汇。用 polish 和 bolder 引导，用 critique 和 audit 审查，在发布前发现 AI 劣质内容。",
     "source": "deepseek-flash",
-    "at": "2026-12-31T18:51:35Z"
+    "at": "2027-01-01T11:16:15Z"
   },
-  "awslabs/aidlc-workflows": {
-    "text": "面向 AI 编程代理的 AI 驱动生命周期（AI-DLC）自适应工作流引导规则",
+  "DavidHDev/react-bits": {
+    "text": "最大的开源动画、交互式、可定制 React 与 Next.js 组件库，用于构建出众的网页产品与体验。为人类和 AI 代理打造。",
     "source": "deepseek-flash",
-    "at": "2026-12-31T18:51:35Z"
+    "at": "2027-01-01T11:16:15Z"
+  },
+  "hatchet-dev/hatchet": {
+    "text": "🪓 面向后台任务、AI 代理和持久化工作流的编排引擎",
+    "source": "deepseek-flash",
+    "at": "2027-01-01T11:16:15Z"
+  },
+  "neuphonic/neutts": {
+    "text": "Neuphonic 的端侧 TTS 模型",
+    "source": "deepseek-flash",
+    "at": "2027-01-01T11:16:15Z"
+  },
+  "apache/hertzbeat": {
+    "text": "AI 驱动的新一代开源实时可观测性系统。",
+    "source": "deepseek-flash",
+    "at": "2027-01-01T11:16:15Z"
+  },
+  "pascalorg/editor": {
+    "text": "面向 AECO 的开源 3D 建筑软件，支持 scan-to-BIM。对代理友好，浏览器优先，支持 MCP 与 CLI。",
+    "source": "deepseek-flash",
+    "at": "2027-01-01T11:16:15Z"
   }
 }

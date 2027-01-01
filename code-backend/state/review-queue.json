@@ -79,18 +79,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "p-e-w/heretic",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "sourceUrl": "https://github.com/p-e-w/heretic"
-    },
-    "id": "9dff1a43c08bdefc2c427ec9d33df9b8774e63d8382674ff97ff36be22a806ae",
-    "status": "pending",
-    "createdAt": "2026-12-04T16:00:34Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "stablyai/orca",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -410,30 +398,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "kubernetes/kubernetes",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Production-Grade Container Scheduling and Management",
-      "sourceUrl": "https://github.com/kubernetes/kubernetes"
-    },
-    "id": "dc1656ee4348085bf0f48510546a6d2402d8d47c9098bf550b739632b86a564a",
-    "status": "pending",
-    "createdAt": "2026-12-24T17:47:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "google/GNM",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "sourceUrl": "https://github.com/google/GNM"
-    },
-    "id": "d26ed62e7e40dadc529afc5cd89fd81de52c63e3f2af0f2ca302cc0bea05bea6",
-    "status": "pending",
-    "createdAt": "2026-12-25T10:43:00Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ccch1mneyyy/dsh-Go",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -465,18 +429,6 @@
       "sourceUrl": "https://github.com/misakano7545/workbuddy2api-panel"
     },
     "id": "bbb218ba2048cf32e86023610abe51451b3751e754e3a4634099057934c5fd2a",
-    "status": "pending",
-    "createdAt": "2026-12-26T16:52:40Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "nautechsystems/nautilus_trader",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "sourceUrl": "https://github.com/nautechsystems/nautilus_trader"
-    },
-    "id": "ab592a52af65babb43349acf08a6158763364d63e48809cc76cb165aab9d9d97",
     "status": "pending",
     "createdAt": "2026-12-26T16:52:40Z"
   },
@@ -650,30 +602,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "NVIDIA/NOCA",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "sourceUrl": "https://github.com/NVIDIA/NOCA"
-    },
-    "id": "76fda90166b4649f8ab809225b1147db24123a28eaf8654d4a6c52e39f6d4ae3",
-    "status": "pending",
-    "createdAt": "2026-12-29T11:12:33Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "ccch1mneyyy/dsh-TUI",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "sourceUrl": "https://github.com/ccch1mneyyy/dsh-TUI"
-    },
-    "id": "93efaaf2655b1880ecfe04625604cb316c06fe5b23f6a2f159f7d470ce12db8e",
-    "status": "pending",
-    "createdAt": "2026-12-30T10:52:30Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "bytedance/deer-flow",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -757,18 +685,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "apache/kafka",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Apache Kafka - A distributed event streaming platform",
-      "sourceUrl": "https://github.com/apache/kafka"
-    },
-    "id": "a87e3b0b983b23c4f57978e65c0387555be803581f942e8d6f80d97bcc306067",
-    "status": "pending",
-    "createdAt": "2026-12-30T18:30:25Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "goldmansachs/gs-quant",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -776,18 +692,6 @@
       "sourceUrl": "https://github.com/goldmansachs/gs-quant"
     },
     "id": "17757003823ef39a380415c4a65ee4b917a7237477b1c2ab3176c8945d75ee91",
-    "status": "pending",
-    "createdAt": "2026-12-31T11:09:58Z"
-  },
-  {
-    "kind": "github-classification",
-    "objectId": "89luca89/distrobox",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
-      "sourceUrl": "https://github.com/89luca89/distrobox"
-    },
-    "id": "f0d5dc2e0053a0649cca56e3b6e8978070a2e8ba303bfdb2fda23dec67ebb552",
     "status": "pending",
     "createdAt": "2026-12-31T11:09:58Z"
   },
@@ -828,18 +732,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "throneproj/Throne",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-      "sourceUrl": "https://github.com/throneproj/Throne"
-    },
-    "id": "7768d51bf9dd4a63a0e64d1e68b24180e11b79440c7f11e74b5e9c474f0b0e0a",
-    "status": "pending",
-    "createdAt": "2026-12-31T18:51:35Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "ShareX/ShareX",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -851,14 +743,344 @@
     "createdAt": "2026-12-31T18:51:35Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "zhipu-news",
-    "reason": "network error: URLError",
+    "kind": "github-classification",
+    "objectId": "cloudflare/kitesurf",
+    "reason": "AI applicability uncertain",
     "evidence": {
-      "url": "https://www.zhipuai.cn/zh/news"
+      "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
+      "sourceUrl": "https://github.com/cloudflare/kitesurf"
     },
-    "id": "8ab8784bda59ef76991bd46cf94c3d78fa64fd3c2200c9769a568102554f9d78",
+    "id": "03960e30fc54f1cb0d9f220877c4b20f16cfb47fef9b8aaa76f4b7f1db943c52",
     "status": "pending",
-    "createdAt": "2026-12-31T18:51:35Z"
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "openai/whisper",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "sourceUrl": "https://github.com/openai/whisper"
+    },
+    "id": "843cd285b179b364c8a5ff658f3828e35c3f1245df0773f8348bdea14213e728",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Jakeschincariol/youtube-agent-skill",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+      "sourceUrl": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    },
+    "id": "2f5894428edf1935d5f13e3a5ec6097b84b9397f941406c9b60c35f8a32e57e5",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "huggingface/speech-to-speech",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Build voice agents with open-source models",
+      "sourceUrl": "https://github.com/huggingface/speech-to-speech"
+    },
+    "id": "3b742633fed0750749456eeee05d3dea0312da1488a95051619fce2eddddbab7",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "google/langextract",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "sourceUrl": "https://github.com/google/langextract"
+    },
+    "id": "a0e69513b88da937c1c0506e63bc17c273dad9af617ff42b44138b2fca0d92a7",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "meshery/meshery",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Meshery, the cloud native manager",
+      "sourceUrl": "https://github.com/meshery/meshery"
+    },
+    "id": "ed4f83a88f7b8583a17e17e959ed34333f524ee5b2cc7531f723a10c1691db12",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "google/osv-scanner",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "sourceUrl": "https://github.com/google/osv-scanner"
+    },
+    "id": "1bd490368e24f0e4c1bf5d4b2e05e9b958abbe30e07c1712c578a0a9489ad783",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "google-gemini/gemini-api-cli",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "An (experimental) CLI for the Gemini API",
+      "sourceUrl": "https://github.com/google-gemini/gemini-api-cli"
+    },
+    "id": "27891c0cee84dbe973a5c1b39c80e50df4c9ed4b1c29173bfcaa48db9f2cee92",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "superplanehq/superplane",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Open source workflow engine for building your software factory.",
+      "sourceUrl": "https://github.com/superplanehq/superplane"
+    },
+    "id": "f560c5cda8de2a122f81bb0dced4c0ded5329ac8c043aa73fa5f6b9e1a2ab6a3",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "keepvaibin/nebula",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
+      "sourceUrl": "https://github.com/keepvaibin/nebula"
+    },
+    "id": "d96dc4dd05d96b1e51fea80ce3ccf71892314c6acd0567ca3ba5bb6cffe39db4",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "NVIDIA-NeMo/Nemotron",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
+      "sourceUrl": "https://github.com/NVIDIA-NeMo/Nemotron"
+    },
+    "id": "dc9b95b3f47fd8358ef86e37bfaaf6c4fb9455b9024c3acc954c9021d4dfc7cd",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "jpmorganchase/python-training",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Python training for business analysts and traders",
+      "sourceUrl": "https://github.com/jpmorganchase/python-training"
+    },
+    "id": "5a0dbf8a76e9f30ffdb2750a12d110abc2a03c3924b57cca2c4178f1827607fe",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "RxinnotRstar/Rxinns-video-museum",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "收录某些奇怪的视频。",
+      "sourceUrl": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+    },
+    "id": "ab38d25e6f44de5fb83d7db9a24163cacc247a2c0326c7943b52671d49886895",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Sonarr/Sonarr",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Smart PVR for newsgroup and bittorrent users.",
+      "sourceUrl": "https://github.com/Sonarr/Sonarr"
+    },
+    "id": "7d6015c4b0a6e2796a580961fac54bab171b4318a110bf4a9e2bbd9529fe9214",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "PowerShell/PowerShell",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "PowerShell for every system!",
+      "sourceUrl": "https://github.com/PowerShell/PowerShell"
+    },
+    "id": "99d7787b55b07f96a264524f789582687c0068f8702fc75bb9807d1bdd4a58e8",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Devolutions/UniGetUI",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+      "sourceUrl": "https://github.com/Devolutions/UniGetUI"
+    },
+    "id": "522f84650360b38294ddff9498567f21c2e2ab877e087328b6367d3ff3d40095",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "TeamNewPipe/NewPipe",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "A libre lightweight streaming front-end for Android.",
+      "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
+    },
+    "id": "37d5e8a05b29b04e1b27729d09744026754c798279637fd29c097b8522bb4a31",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "artemnovitckii/claude-animation-skills",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+      "sourceUrl": "https://github.com/artemnovitckii/claude-animation-skills"
+    },
+    "id": "4b1653f9a8049dc50b9aa2b8844106f0f85f0f87075a101f1d5314c5bc847cd7",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "bookorbit/bookorbit",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "BookOrbit: Your Reading Space",
+      "sourceUrl": "https://github.com/bookorbit/bookorbit"
+    },
+    "id": "9f16f2716558cf06b4b89a46ee2c0b9e351789cf5250cbbb94f670dd6d2fd665",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "openai/skills",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Skills Catalog for Codex",
+      "sourceUrl": "https://github.com/openai/skills"
+    },
+    "id": "39a0354e4f9adce9599975b6183368c5df98f7c2f92ca2de54557bc8af8ed402",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "qbittorrent/qBittorrent",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "qBittorrent BitTorrent client",
+      "sourceUrl": "https://github.com/qbittorrent/qBittorrent"
+    },
+    "id": "c99cc9a760ee99bca3a477e2d1fde53b192f2602abd7c641fe10b7dbd03801ff",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "andrewyng/openworker",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": null,
+      "sourceUrl": "https://github.com/andrewyng/openworker"
+    },
+    "id": "f1d584dc11355251d881068ef91f21a4444f3c2348a99a34a4ce5b46b35d5279",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "4199fd02471d87c54b07cfccb2f4cc4c518a53e36a3885b075cbd3e02420a06d",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "ac667b6ebb1198ad15acb006855b61de5554ec5c6251c66ebf254e5b6208c7f0",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "ddcbda59e5408a91b095e059d1b9af9e314efe101f27a3cc4ef1f1d1280f5812",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "728a8924deb9c413b79ec11169a4ece78c568585733bd6e280d45c3c68982555",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "cbc814f1a6ffe09b3f42be65255375aa9bd7fc26a8f571b8e28a708671364e20",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "aaa27eaa8977ea7ed683edffa08a8d85bae982ce39c0649148b25ebb4c298510",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "f58d44a1f0031867aa291875eeaffcdc86f3f5daa2621d59c1eb2d563b057f3b",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "321744cafe828b5070019b4fe307fa8e29f6168e12a0d03fc250753ebc906702",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "417a043a8e658cf7c8f2337d3c4912d9b50f3dfd152927926781a8f6dfbd695a",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "2f5c0f9081d73194e4d8e0870756085240ebf70c008a27096840a9b5ddfb1af5",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "news-item",
+    "objectId": "878f74e951982553b0e2d10435f2a4366c341def68119058c9ca249848d20a31",
+    "reason": "Seed article structure changed",
+    "evidence": {
+      "source": "字节 Seed"
+    },
+    "id": "fc3ac4b4b3202292097e9500d27b96a7ab2e3b7a162f4180317f56e5274edfd8",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "news-source",
+    "objectId": "microsoft-ai",
+    "reason": "HTTP 301",
+    "evidence": {
+      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
+    },
+    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
+    "status": "pending",
+    "createdAt": "2027-01-01T11:16:15Z"
   }
 ]
