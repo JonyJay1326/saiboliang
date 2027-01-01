@@ -1082,5 +1082,17 @@
     "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
     "status": "pending",
     "createdAt": "2027-01-01T11:16:15Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "BaaRai/ARTEX",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "sourceUrl": "https://github.com/BaaRai/ARTEX"
+    },
+    "id": "cc08ce6bde34345e954030bdfd701332b050788a56f19d9dc7ffde7bfd537c9c",
+    "status": "pending",
+    "createdAt": "2027-01-01T18:55:29Z"
   }
 ]

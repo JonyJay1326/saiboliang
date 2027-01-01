@@ -1,24 +1,15 @@
 {
   "source": "github-trending",
-  "dataUpdatedAt": "2027-01-01T11:16:15Z",
+  "dataUpdatedAt": "2027-01-01T18:55:29Z",
   "week": {
     "period": "weekly",
     "sourceUrl": "https://github.com/trending?since=weekly",
-    "fetchedAt": "2027-01-01T11:16:15Z",
+    "fetchedAt": "2027-01-01T18:55:29Z",
     "items": [
-      {
-        "repo": "BaaRai/ARTEX",
-        "sourceRank": 5,
-        "stars": 61327,
-        "periodStars": 9366,
-        "language": "Go",
-        "description": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
-        "url": "https://github.com/BaaRai/ARTEX"
-      },
       {
         "repo": "0x0funky/agent-sprite-forge",
         "sourceRank": 1,
-        "stars": 16350,
+        "stars": 16586,
         "periodStars": 8531,
         "language": "Python",
         "description": "将请求转为 2D 游戏美术的 Agent 技能：角色、动作、地图，以及可在浏览器中游玩的完整游戏。",
@@ -27,7 +18,7 @@
       {
         "repo": "Panniantong/Agent-Reach",
         "sourceRank": 6,
-        "stars": 131951,
+        "stars": 132116,
         "periodStars": 8475,
         "language": "Python",
         "description": "给 AI Agent 装上「看全网」的眼睛：一个 CLI 读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书，无需 API 费用。",
@@ -36,7 +27,7 @@
       {
         "repo": "Thysrael/Horizon",
         "sourceRank": 2,
-        "stars": 25115,
+        "stars": 25221,
         "periodStars": 8402,
         "language": "Python",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
@@ -45,7 +36,7 @@
       {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "sourceRank": 7,
-        "stars": 177628,
+        "stars": 177842,
         "periodStars": 8164,
         "language": "Python",
         "description": "为跨平台构建专业 UI/UX 提供设计智能的 AI 技能。",
@@ -54,7 +45,7 @@
       {
         "repo": "opendatalab/MinerU",
         "sourceRank": 3,
-        "stars": 90860,
+        "stars": 90961,
         "periodStars": 4706,
         "language": "Python",
         "description": "将 PDF 和 Office 等复杂文档转换为可供 LLM 使用的 markdown/JSON，用于 Agentic 工作流。",
@@ -63,7 +54,7 @@
       {
         "repo": "heygen-com/hyperframes",
         "sourceRank": 10,
-        "stars": 117865,
+        "stars": 118086,
         "periodStars": 4361,
         "language": "TypeScript",
         "description": "开源 AI 视频编辑器：编辑自己的素材，或用 Claude Code、Codex 或免费 Studio 应用创建和重制任意视频。编写 HTML，渲染 MP4。由 HeyGen 出品。",
@@ -72,7 +63,7 @@
       {
         "repo": "pbakaus/impeccable",
         "sourceRank": 5,
-        "stars": 134853,
+        "stars": 135026,
         "periodStars": 4241,
         "language": "Rust",
         "description": "面向编码代理的设计词汇。用 polish 和 bolder 引导，用 critique 和 audit 审查，在发布前发现 AI 劣质内容。",
@@ -81,7 +72,7 @@
       {
         "repo": "anhao/ai-pose-gallery-zh",
         "sourceRank": 1,
-        "stars": 13861,
+        "stars": 13970,
         "periodStars": 2643,
         "language": "TypeScript",
         "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
@@ -90,7 +81,7 @@
       {
         "repo": "OpenBMB/VoxCPM",
         "sourceRank": 9,
-        "stars": 47175,
+        "stars": 47227,
         "periodStars": 2554,
         "language": "Python",
         "description": "VoxCPM2：无分词器TTS，支持多语言语音生成、创意音色设计和逼真克隆",
@@ -99,7 +90,7 @@
       {
         "repo": "shinyobjectz/raea",
         "sourceRank": 2,
-        "stars": 10030,
+        "stars": 10202,
         "periodStars": 2488,
         "language": "TypeScript",
         "description": "渲染任意引擎：告诉AI要做什么。用TypeScript、Solid和Three.js制作视频、动态图形、3D和游戏，在自有GPU上渲染。支持macOS、Linux和Windows。",
@@ -108,7 +99,7 @@
       {
         "repo": "cheaper-inference/OmniRoute",
         "sourceRank": 5,
-        "stars": 98575,
+        "stars": 98750,
         "periodStars": 2401,
         "language": "TypeScript",
         "description": "每月约118亿免费token。541个提供商，78个免费，311个免费模型。单一OpenAI兼容端点，智能路由、配额感知回退、缓存、token压缩、密钥加密。MIT开源。",
@@ -117,7 +108,7 @@
       {
         "repo": "alibaba/open-code-review",
         "sourceRank": 1,
-        "stars": 62456,
+        "stars": 62472,
         "periodStars": 1872,
         "language": "Go",
         "description": "阿里大规模实战检验的代码审查工具：确定性流水线 + LLM Agent 混合架构，行级精确评论，内置多语言规则集（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI / Anthropic。",
@@ -126,7 +117,7 @@
       {
         "repo": "infiniflow/ragflow",
         "sourceRank": 3,
-        "stars": 97499,
+        "stars": 97520,
         "periodStars": 1656,
         "language": "Go",
         "description": "RAGFlow 是面向代理的原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。",
@@ -135,7 +126,7 @@
       {
         "repo": "NVIDIA/warp",
         "sourceRank": 11,
-        "stars": 9028,
+        "stars": 9059,
         "periodStars": 1529,
         "language": "Python",
         "description": "用于 GPU 加速仿真、机器人和机器学习的 Python 框架。",
@@ -144,16 +135,25 @@
       {
         "repo": "DavidHDev/react-bits",
         "sourceRank": 7,
-        "stars": 56094,
+        "stars": 56452,
         "periodStars": 1076,
         "language": "JavaScript",
         "description": "最大的开源动画、交互式、可定制 React 与 Next.js 组件库，用于构建出众的网页产品与体验。为人类和 AI 代理打造。",
         "url": "https://github.com/DavidHDev/react-bits"
       },
       {
+        "repo": "agegr/pi-web",
+        "sourceRank": 11,
+        "stars": 9973,
+        "periodStars": 1063,
+        "language": "TypeScript",
+        "description": "pi 编程代理的 Web UI",
+        "url": "https://github.com/agegr/pi-web"
+      },
+      {
         "repo": "Bennettxai/FounderOS",
         "sourceRank": 7,
-        "stars": 3357,
+        "stars": 3447,
         "periodStars": 982,
         "language": "TypeScript",
         "description": "开源单人企业指挥中心：以AI辅助部门（沟通、漏斗、社交、财务、智能体、知识图谱）在一个实时仪表盘中运营一人公司。",
@@ -162,7 +162,7 @@
       {
         "repo": "alphaXiv/OpenResearch",
         "sourceRank": 6,
-        "stars": 9894,
+        "stars": 9917,
         "periodStars": 807,
         "language": "Rust",
         "description": "将你的编码智能体变为研究智能体",
@@ -171,7 +171,7 @@
       {
         "repo": "DenisSergeevitch/ex-ussr-kinship-research",
         "sourceRank": 13,
-        "stars": 3994,
+        "stars": 3999,
         "periodStars": 589,
         "language": "Python",
         "description": "面向 AI Agent（Codex、Claude Code）的证据优先家谱技能：前苏联教会簿、民事、军事、驱逐与镇压记录，用你的语言回复。",
@@ -180,7 +180,7 @@
       {
         "repo": "78/xiaozhi-esp32",
         "sourceRank": 3,
-        "stars": 35543,
+        "stars": 35571,
         "periodStars": 510,
         "language": "C++",
         "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
@@ -189,7 +189,7 @@
       {
         "repo": "rasbt/LLMs-from-scratch",
         "sourceRank": 9,
-        "stars": 110872,
+        "stars": 110905,
         "periodStars": 422,
         "language": "Jupyter Notebook",
         "description": "用 PyTorch 从零开始、逐步实现类 ChatGPT 的大语言模型",
@@ -198,7 +198,7 @@
       {
         "repo": "IPADS-SAI/Mobiinfer-Android",
         "sourceRank": 10,
-        "stars": 1517,
+        "stars": 1536,
         "periodStars": 407,
         "language": "C++",
         "description": "Android 端侧 AI 推理引擎，支持大规模 MoE 与多模态模型，覆盖 NPU、GPU 和 CPU 后端，针对高通 Hexagon NPU 优化。",
@@ -207,7 +207,7 @@
       {
         "repo": "hatchet-dev/hatchet",
         "sourceRank": 13,
-        "stars": 8890,
+        "stars": 9048,
         "periodStars": 390,
         "language": "Go",
         "description": "🪓 面向后台任务、AI 代理和持久化工作流的编排引擎",
@@ -216,7 +216,7 @@
       {
         "repo": "neuphonic/neutts",
         "sourceRank": 16,
-        "stars": 7003,
+        "stars": 7020,
         "periodStars": 389,
         "language": "C++",
         "description": "Neuphonic 的端侧 TTS 模型",
@@ -225,7 +225,7 @@
       {
         "repo": "microsoft/BitNet",
         "sourceRank": 13,
-        "stars": 43251,
+        "stars": 43257,
         "periodStars": 313,
         "language": "C++",
         "description": "1-bit LLM 官方推理框架",
@@ -243,7 +243,7 @@
       {
         "repo": "ghorbelhamdi/buddy-android",
         "sourceRank": 2,
-        "stars": 880,
+        "stars": 909,
         "periodStars": 214,
         "language": "Java",
         "description": "Android AI 助手悬浮气泡：Claude Code、Codex、OpenCode、Hermes、Gemini（Antigravity CLI）或 Grok 替你操作手机：读屏、点击、输入。可用自有套餐或手机端模型。开源，无需 root，无需电脑。",
@@ -252,7 +252,7 @@
       {
         "repo": "k2-fsa/sherpa-onnx",
         "sourceRank": 5,
-        "stars": 17078,
+        "stars": 17089,
         "periodStars": 213,
         "language": "C++",
         "description": "基于下一代 Kaldi 与 onnxruntime 的离线语音识别、语音合成、说话人分离、语音增强、声源分离与 VAD，支持嵌入式系统、Android、iOS、HarmonyOS、树莓派、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、websocket 服务端/客户端及 12 种编程语言",
@@ -261,7 +261,7 @@
       {
         "repo": "HKUDS/AI-Trader",
         "sourceRank": 2,
-        "stars": 23899,
+        "stars": 23906,
         "periodStars": 186,
         "language": "JavaScript",
         "description": "AI-Trader：从交易智能体到金融智能。构建自主交易智能体，探索集体智能，验证金融推理。",
@@ -270,7 +270,7 @@
       {
         "repo": "apache/hertzbeat",
         "sourceRank": 3,
-        "stars": 7722,
+        "stars": 7723,
         "periodStars": 138,
         "language": "Java",
         "description": "AI 驱动的新一代开源实时可观测性系统。",
@@ -281,21 +281,12 @@
   "month": {
     "period": "monthly",
     "sourceUrl": "https://github.com/trending?since=monthly",
-    "fetchedAt": "2027-01-01T11:16:15Z",
+    "fetchedAt": "2027-01-01T18:55:29Z",
     "items": [
-      {
-        "repo": "BaaRai/ARTEX",
-        "sourceRank": 1,
-        "stars": 61327,
-        "periodStars": 34539,
-        "language": "Go",
-        "description": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现。Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
-        "url": "https://github.com/BaaRai/ARTEX"
-      },
       {
         "repo": "heygen-com/hyperframes",
         "sourceRank": 5,
-        "stars": 117865,
+        "stars": 118086,
         "periodStars": 24932,
         "language": "TypeScript",
         "description": "开源 AI 视频编辑器：编辑自己的素材，或用 Claude Code、Codex 或免费 Studio 应用创建和重制任意视频。编写 HTML，渲染 MP4。由 HeyGen 出品。",
@@ -304,7 +295,7 @@
       {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "sourceRank": 10,
-        "stars": 177628,
+        "stars": 177842,
         "periodStars": 21694,
         "language": "Python",
         "description": "为跨平台构建专业 UI/UX 提供设计智能的 AI 技能。",
@@ -313,7 +304,7 @@
       {
         "repo": "magnitudedev/magnitude",
         "sourceRank": 14,
-        "stars": 26437,
+        "stars": 26488,
         "periodStars": 17221,
         "language": "Rust",
         "description": "开源推理引擎，将模型分布到 GPU、内存和 SSD，使其能在普通 Mac 和 PC 上运行，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。",
@@ -322,7 +313,7 @@
       {
         "repo": "Panniantong/Agent-Reach",
         "sourceRank": 19,
-        "stars": 131952,
+        "stars": 132116,
         "periodStars": 16162,
         "language": "Python",
         "description": "给 AI Agent 装上「看全网」的眼睛：一个 CLI 读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书，无需 API 费用。",
@@ -331,7 +322,7 @@
       {
         "repo": "tt-a1i/archify",
         "sourceRank": 6,
-        "stars": 116489,
+        "stars": 116702,
         "periodStars": 14972,
         "language": "JavaScript",
         "description": "将任意想法、计划或代码库转为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频与 PR 走查。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
@@ -340,7 +331,7 @@
       {
         "repo": "heydamir/unslop",
         "sourceRank": 10,
-        "stars": 36161,
+        "stars": 36275,
         "periodStars": 11971,
         "language": "JavaScript",
         "description": "一个 Claude 技能，可将凭感觉编码、带有 AI 感的 UI 转为经过设计的界面",
@@ -349,7 +340,7 @@
       {
         "repo": "mvanhorn/last30days-skill",
         "sourceRank": 21,
-        "stars": 89251,
+        "stars": 89310,
         "periodStars": 11549,
         "language": "Python",
         "description": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网络研究任意话题，并生成有依据的摘要",
@@ -358,7 +349,7 @@
       {
         "repo": "Thysrael/Horizon",
         "sourceRank": 4,
-        "stars": 25115,
+        "stars": 25221,
         "periodStars": 9553,
         "language": "Python",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
@@ -367,7 +358,7 @@
       {
         "repo": "0x0funky/agent-sprite-forge",
         "sourceRank": 2,
-        "stars": 16350,
+        "stars": 16586,
         "periodStars": 9413,
         "language": "Python",
         "description": "将请求转为 2D 游戏美术的 Agent 技能：角色、动作、地图，以及可在浏览器中游玩的完整游戏。",
@@ -376,7 +367,7 @@
       {
         "repo": "shanraisshan/claude-code-best-practice",
         "sourceRank": 21,
-        "stars": 77444,
+        "stars": 77518,
         "periodStars": 8042,
         "language": "HTML",
         "description": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 更完美",
@@ -385,7 +376,7 @@
       {
         "repo": "opendatalab/MinerU",
         "sourceRank": 18,
-        "stars": 90860,
+        "stars": 90961,
         "periodStars": 6554,
         "language": "Python",
         "description": "将 PDF 和 Office 等复杂文档转换为可供 LLM 使用的 markdown/JSON，用于 Agentic 工作流。",
@@ -394,7 +385,7 @@
       {
         "repo": "MengTo/Skills",
         "sourceRank": 20,
-        "stars": 14892,
+        "stars": 14955,
         "periodStars": 6148,
         "language": "HTML",
         "description": "面向使用 Codex、Claude、Cursor 等 AI 编程代理的设计师与构建者的代理技能",
@@ -403,7 +394,7 @@
       {
         "repo": "citrolabs/ego-lite",
         "sourceRank": 15,
-        "stars": 30853,
+        "stars": 30893,
         "periodStars": 5784,
         "language": "JavaScript",
         "description": "面向 AI 智能体运行浏览器自动化的最快浏览器，专为与 Codex 或 Claude Code 等 AI 智能体共享已登录浏览器状态而设计，不打扰你。零成本、零配置。",
@@ -412,7 +403,7 @@
       {
         "repo": "koala73/worldmonitor",
         "sourceRank": 7,
-        "stars": 96703,
+        "stars": 96736,
         "periodStars": 5622,
         "language": "TypeScript",
         "description": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——实时地缘政治、冲突、航运咽喉点、市场与国家风险。",
@@ -421,16 +412,25 @@
       {
         "repo": "ggml-org/llama.cpp",
         "sourceRank": 11,
-        "stars": 141499,
+        "stars": 141546,
         "periodStars": 5327,
         "language": "C++",
         "description": "用 C/C++ 实现的大模型推理引擎。",
         "url": "https://github.com/ggml-org/llama.cpp"
       },
       {
+        "repo": "arjun988/blender-skills",
+        "sourceRank": 8,
+        "stars": 10643,
+        "periodStars": 5110,
+        "language": "TypeScript",
+        "description": "94 个面向 Cursor、Claude Code、Kiro 与 Codex 的 Blender 专业技能，基于 MCP 的生产管线，从粗模到引擎导出。",
+        "url": "https://github.com/arjun988/blender-skills"
+      },
+      {
         "repo": "THU-MAIC/OpenMAIC",
-        "sourceRank": 13,
-        "stars": 49877,
+        "sourceRank": 14,
+        "stars": 49905,
         "periodStars": 4829,
         "language": "TypeScript",
         "description": "Open Multi-Agent Interactive Classroom — 一键获得沉浸式多智能体学习体验",
@@ -439,7 +439,7 @@
       {
         "repo": "multica-ai/multica",
         "sourceRank": 17,
-        "stars": 62632,
+        "stars": 62653,
         "periodStars": 4345,
         "language": "Go",
         "description": "让人类与 AI 智能体作为一个团队协作——开源且可自托管。",
@@ -448,7 +448,7 @@
       {
         "repo": "0x4m4/hexstrike-ai",
         "sourceRank": 17,
-        "stars": 17603,
+        "stars": 17639,
         "periodStars": 3614,
         "language": "Python",
         "description": "HexStrike AI MCP Agents是高级MCP服务器，让AI智能体（Claude、GPT、Copilot等）自主运行150多种网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。将LLM与现实攻击性安全能力无缝衔接。",
@@ -457,7 +457,7 @@
       {
         "repo": "NVIDIA/garak",
         "sourceRank": 12,
-        "stars": 13840,
+        "stars": 13851,
         "periodStars": 3609,
         "language": "Python",
         "description": "LLM漏洞扫描器",
@@ -465,8 +465,8 @@
       },
       {
         "repo": "KeygraphHQ/shannon",
-        "sourceRank": 9,
-        "stars": 56185,
+        "sourceRank": 10,
+        "stars": 56327,
         "periodStars": 3533,
         "language": "TypeScript",
         "description": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具。它分析源代码，识别攻击向量，并执行真实利用以在上线前证明漏洞。",
@@ -475,7 +475,7 @@
       {
         "repo": "DavidHDev/react-bits",
         "sourceRank": 14,
-        "stars": 56094,
+        "stars": 56452,
         "periodStars": 3083,
         "language": "JavaScript",
         "description": "最大的开源动画、交互式、可定制 React 与 Next.js 组件库，用于构建出众的网页产品与体验。为人类和 AI 代理打造。",
@@ -484,7 +484,7 @@
       {
         "repo": "infiniflow/ragflow",
         "sourceRank": 2,
-        "stars": 97499,
+        "stars": 97520,
         "periodStars": 2731,
         "language": "Go",
         "description": "RAGFlow 是面向代理的原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。",
@@ -493,7 +493,7 @@
       {
         "repo": "jundot/omlx",
         "sourceRank": 11,
-        "stars": 26667,
+        "stars": 26676,
         "periodStars": 2633,
         "language": "Python",
         "description": "为 Apple Silicon 打造的 LLM 推理服务：连续批处理 + SSD 缓存，可从 macOS 菜单栏管理。",
@@ -502,7 +502,7 @@
       {
         "repo": "incoai/splash",
         "sourceRank": 5,
-        "stars": 5576,
+        "stars": 5611,
         "periodStars": 2447,
         "language": "C++",
         "description": "面向 Apple silicon 的本地推理引擎，围绕模型构建。",
@@ -511,7 +511,7 @@
       {
         "repo": "wondelai/skills",
         "sourceRank": 18,
-        "stars": 5013,
+        "stars": 5056,
         "periodStars": 2060,
         "language": "Shell",
         "description": "Wondel.ai 智能体技能：源自畅销书的商业、营销、UX 与编码框架。50 项技能 + 12 条引导路径，适用于 Claude Code、Codex、Cursor 等 agentskills.io 智能体。",
@@ -520,7 +520,7 @@
       {
         "repo": "Zaneris/passenger",
         "sourceRank": 3,
-        "stars": 2664,
+        "stars": 2668,
         "periodStars": 1754,
         "language": "C#",
         "description": "基于 Avalonia 的开源 C# 与 .NET IDE，支持 Windows、macOS 和 Linux：Roslyn 编辑器、自带调试器与热重载、CPU 和内存分析器、Avalonia 与 WPF 的 XAML 工具，以及面向编码代理的 MCP 服务器。",
@@ -529,7 +529,7 @@
       {
         "repo": "rasbt/LLMs-from-scratch",
         "sourceRank": 8,
-        "stars": 110872,
+        "stars": 110905,
         "periodStars": 1712,
         "language": "Jupyter Notebook",
         "description": "用 PyTorch 从零开始、逐步实现类 ChatGPT 的大语言模型",
@@ -538,7 +538,7 @@
       {
         "repo": "iart-ai/motion-skills",
         "sourceRank": 7,
-        "stars": 4015,
+        "stars": 4026,
         "periodStars": 1561,
         "language": "JavaScript",
         "description": "56 个开源技能，教 AI 编程代理制作动态图形、动画与视频——动态字体、数据可视化、解说视频、TikTok/Reels、WebGL、Manim。19 个可安装包。由 iart.ai 出品。",
@@ -546,8 +546,8 @@
       },
       {
         "repo": "pascalorg/editor",
-        "sourceRank": 14,
-        "stars": 27153,
+        "sourceRank": 15,
+        "stars": 27164,
         "periodStars": 1326,
         "language": "TypeScript",
         "description": "面向 AECO 的开源 3D 建筑软件，支持 scan-to-BIM。对代理友好，浏览器优先，支持 MCP 与 CLI。",
@@ -555,6 +555,6 @@
       }
     ]
   },
-  "version": "2027-01-01T11:16:15Z",
-  "generatedAt": "2027-01-01T11:16:15Z"
+  "version": "2027-01-01T18:55:29Z",
+  "generatedAt": "2027-01-01T18:55:29Z"
 }
