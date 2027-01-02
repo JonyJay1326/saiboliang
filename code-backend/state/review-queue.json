@@ -697,18 +697,6 @@
   },
   {
     "kind": "github-classification",
-    "objectId": "physicsdolphin/nv-uefi-unlocker",
-    "reason": "AI applicability uncertain",
-    "evidence": {
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "sourceUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker"
-    },
-    "id": "db9df7063e9c56ffc49ec5fba990f3758d0fd152031a0c1fbf8d3bbe93e43adb",
-    "status": "pending",
-    "createdAt": "2026-12-31T11:09:58Z"
-  },
-  {
-    "kind": "github-classification",
     "objectId": "greensock/GSAP",
     "reason": "AI applicability uncertain",
     "evidence": {
@@ -1073,17 +1061,6 @@
     "createdAt": "2027-01-01T11:16:15Z"
   },
   {
-    "kind": "news-source",
-    "objectId": "microsoft-ai",
-    "reason": "HTTP 301",
-    "evidence": {
-      "url": "https://blogs.microsoft.com/blog/tag/ai/feed/"
-    },
-    "id": "3d795cd96b2a0b7258bf7dd8989b0a2091bbf44a41c23b7dcc1496f2ab588905",
-    "status": "pending",
-    "createdAt": "2027-01-01T11:16:15Z"
-  },
-  {
     "kind": "github-classification",
     "objectId": "BaaRai/ARTEX",
     "reason": "AI applicability uncertain",
@@ -1094,5 +1071,41 @@
     "id": "cc08ce6bde34345e954030bdfd701332b050788a56f19d9dc7ffde7bfd537c9c",
     "status": "pending",
     "createdAt": "2027-01-01T18:55:29Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Ikaleio/dubias",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
+      "sourceUrl": "https://github.com/Ikaleio/dubias"
+    },
+    "id": "93ab19cb930651914b40bfbe904eb2737cd979dd51958c6eefc1a1d1a4e15249",
+    "status": "pending",
+    "createdAt": "2027-01-02T10:30:37Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "Silo-Server/silo-server",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "sourceUrl": "https://github.com/Silo-Server/silo-server"
+    },
+    "id": "789114c5ad9e8fc6031aa4cb9f97642978890e4b4cc18d844dd9661f07611b26",
+    "status": "pending",
+    "createdAt": "2027-01-02T10:30:37Z"
+  },
+  {
+    "kind": "github-classification",
+    "objectId": "physicsdolphin/nv-uefi-unlocker",
+    "reason": "AI applicability uncertain",
+    "evidence": {
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+      "sourceUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    "id": "09fb8701586db4cff1c606cf0b79b7ac9fe8b6bcebb88f9734a3f2aee3898cc2",
+    "status": "pending",
+    "createdAt": "2027-01-02T10:30:37Z"
   }
 ]
